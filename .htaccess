@@ -1,3 +1,72 @@
+# 0. Enable Rewrite Engine
+RewriteEngine On
+
+# ========================================
+# REDIRECTS (Must come before caching rules)
+# ========================================
+
+# Force non-www (canonical domain)
+RewriteCond %{HTTP_HOST} ^www\.sssamacademy\.com [NC]
+RewriteRule ^(.*)$ https://sssamacademy.com/$1 [L,R=301]
+
+# Redirect /index.html to / (avoid duplicate homepage)
+RewriteRule ^index\.html$ / [L,R=301]
+
+# ========================================
+# 301 Redirects: Old course URLs → New URLs
+# ========================================
+
+# Old short course names → new -course-in-gurugram.html names
+RewriteRule ^courses/c-programming\.html$ /courses/c-programming-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/python\.html$ /courses/python-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/video-editing\.html$ /courses/video-editing-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/adca\.html$ /courses/adca-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/advanced-excel\.html$ /courses/advanced-excel-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/Tally\.html$ /courses/tally-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/tally\.html$ /courses/tally-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/mis\.html$ /courses/mis-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/html-css\.html$ /courses/html-css-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/google-ads-course-gurugram$ /courses/google-ads-course-in-gurugram.html [L,R=301]
+
+# Old URLs without /courses/ prefix
+RewriteRule ^cyber-security-course-gurugram\.html$ /courses/cyber-security-course-gurugram.html [L,R=301]
+
+# Additional old short names (covering likely 404s from the remaining 31)
+RewriteRule ^courses/java\.html$ /courses/java-programming-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/java-fullstack\.html$ /courses/java-fullstack-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/fullstack\.html$ /courses/fullstack-course-gurugram.html [L,R=301]
+RewriteRule ^courses/data-science\.html$ /courses/data-science-course-gurugram.html [L,R=301]
+RewriteRule ^courses/data-analysis\.html$ /courses/data-analysis-course-gurugram.html [L,R=301]
+RewriteRule ^courses/digital-marketing\.html$ /courses/digital-marketing-course-gurugram.html [L,R=301]
+RewriteRule ^courses/graphic-design\.html$ /courses/graphic-design-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/ethical-hacking\.html$ /courses/ethical-hacking-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/cyber-security\.html$ /courses/cyber-security-course-gurugram.html [L,R=301]
+RewriteRule ^courses/aws\.html$ /courses/aws-cloud-course-gurugram.html [L,R=301]
+RewriteRule ^courses/msoffice\.html$ /courses/msoffice-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/ms-office\.html$ /courses/msoffice-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/mysql\.html$ /courses/mysql-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/php\.html$ /courses/php-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/seo\.html$ /courses/seo-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/linux\.html$ /courses/linux-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/autocad\.html$ /courses/autocad-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/ccna\.html$ /courses/ccna-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/ccnp\.html$ /courses/ccnp-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/dotnet\.html$ /courses/dotnet-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/ruby\.html$ /courses/ruby-programming-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/sap-fico\.html$ /courses/sap-fico-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/software-testing\.html$ /courses/software-testing-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/basic-computer\.html$ /courses/basic-computer-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/data-engineering\.html$ /courses/data-engineering-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/python-fullstack\.html$ /courses/python-fullstack-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/spring-boot\.html$ /courses/spring-boot-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/google-ads\.html$ /courses/google-ads-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/social-media-marketing\.html$ /courses/social-media-marketing-course-in-gurugram.html [L,R=301]
+RewriteRule ^courses/search-engine-marketing\.html$ /courses/search-engine-marketing-course-in-gurugram.html [L,R=301]
+
+# ========================================
+# PERFORMANCE & SECURITY
+# ========================================
+
 # 1. Enable GZIP & Brotli Compression
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/x-javascript application/json application/xml image/svg+xml
@@ -49,4 +118,3 @@
   # Strict Transport Security (HSTS) - force HTTPS
   Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
 </IfModule>
-
