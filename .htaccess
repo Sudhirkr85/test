@@ -12,6 +12,9 @@ RewriteRule ^(.*)$ https://sssamacademy.com/$1 [L,R=301]
 # Redirect /index.html to / (avoid duplicate homepage)
 RewriteRule ^index\.html$ / [L,R=301]
 
+# Redirect /courses (directory) to /courses.html (fixes 403)
+RewriteRule ^courses/?$ /courses.html [L,R=301]
+
 # ========================================
 # 301 Redirects: Old course URLs → New URLs
 # ========================================
