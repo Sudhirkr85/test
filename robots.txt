@@ -18,3 +18,5 @@ User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://sssamacademy.com/sitemap.xml
+Sitemap: https://sssamacademy.com/sitemap-local-seo.xml
+Sitemap: https://sssamacademy.com/sitemap_index.xml

@@ -1,4 +1,9 @@
 {
+  "name": "sssam-academy-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "generate:seo": "node scripts/generate_seo_pages.js"
+  },
   "dependencies": {
     "pdf-lib": "^1.17.1"
   }

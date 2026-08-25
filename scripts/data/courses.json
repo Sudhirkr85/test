@@ -1,0 +1,2082 @@
+[
+  {
+    "slug": "adca-course",
+    "rawSlug": "adca",
+    "name": "ADCA Advanced Diploma in Computer Applications Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "6 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/adca.webp",
+    "overview": "Build strong computer skills with the practical ADCA Course  at SSSAM Academy. This job-oriented program is designed for students, beginners, and working professionals who want to learn essential computer applications used in modern offices and businesses. Our training center in Old DLF, Sector 14, Gurugram provides hands-on learning with real projects, helping you develop practical skills in MS Office, internet applications, data handling, and basic programming concepts.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Advanced Computer Fundamentals, OS Architecture & Hardware\r\n               2 Weeks",
+        "content": "Main Topic 1: Computer Hardware & OS Architecture — Motherboards, CPUs, RAM, Storage Types (SSD vs HDD), BIOS/UEFI Setup, Windows 11 Config Main Topic 2: Network & File Management — File Systems (NTFS/FAT32), Control Panel Admin Tools, Local Networking & Cloud Drive Syncing Practical Capstone: Assembling a PC Specification & Installing System Operating Software"
+      },
+      {
+        "title": "Module 02\r\n              Microsoft Office Suite (Word, Advanced Excel & PowerPoint)\r\n               4 Weeks",
+        "content": "Main Topic 1: MS Word & PowerPoint Design — Mail Merge, Document Styles, Indexing, Animated Slide Decks, Master Slides Main Topic 2: Advanced Excel Data Analytics — VLOOKUP, XLOOKUP, Pivot Tables, Conditional Formatting & IF Formulas Practical Capstone: Building an Automated Office Billing & Monthly Sales Presentation Suite"
+      },
+      {
+        "title": "Module 03\r\n              Tally Prime Accounting, GST Compliance & Internet Publishing\r\n               4 Weeks",
+        "content": "Main Topic 1: Financial Accounting in Tally Prime — Ledger Creation, Voucher Entry, GST Returns (GSTR-1, GSTR-3B), Inventory Control Main Topic 2: Graphic Publishing & Web Basics — Photoshop Banner Design Basics, Web Browsing Security, Email Etiquette Practical Capstone: Managing Complete Annual Company Accounts & GST Filing in Tally Prime"
+      },
+      {
+        "title": "Module 07\r\n              MS PowerPoint & Internet Applications - Part 1\r\n               1-2 Weeks",
+        "content": "Creating professional presentations Designing slides with graphics and animations Using templates and presentation themes"
+      },
+      {
+        "title": "Module 08\r\n              MS PowerPoint & Internet Applications - Part 2\r\n               1-2 Weeks",
+        "content": "Internet browsing and email communication Online research and digital productivity tools Safe internet practices and online communication"
+      }
+    ]
+  },
+  {
+    "slug": "advanced-excel-course",
+    "rawSlug": "advanced-excel",
+    "name": "Advanced Excel Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/advanced-excel.webp",
+    "overview": "Build strong data analysis and reporting skills with the Advanced Excel Course at SSSAM Academy, a trusted computer institute . Located near Old DLF, Sector 14, our practical training program helps students and professionals master advanced Excel formulas, pivot tables, dashboards, and business reporting techniques used in modern companies.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Advanced Excel Lookup Formulas & Logic Engineering\r\n               2 Weeks",
+        "content": "Main Topic 1: Dynamic Lookup Formulas — VLOOKUP, HLOOKUP, XLOOKUP, Double INDEX-MATCH, INDIRECT, OFFSET Main Topic 2: Logical & Text Functions — Nested IF-ELSE, AND/OR, IFERROR, ISBLANK, CONCATENATE, TEXTJOIN Practical Capstone: Building a Dynamic Automated Payroll & Commission Lookup System"
+      },
+      {
+        "title": "Module 02\r\n              Data Summarization, Pivot Tables, Slicers & Conditional Rules\r\n               2 Weeks",
+        "content": "Main Topic 1: Advanced Pivot Tables — Calculated Fields, Custom Items, Value Summarization (Running Totals, % of Total) Main Topic 2: Data Validation & Conditional Formatting — Custom Formula Validation Rules, Heatmap Formatting, Icon Sets Practical Capstone: Constructing an Interactive E-Commerce Sales & Inventory Summarization Table"
+      },
+      {
+        "title": "Module 03\r\n              Interactive Business Dashboards & Financial Modeling\r\n               2 Weeks",
+        "content": "Main Topic 1: Executive Dashboard Design — Slicers, Timelines, Dynamic Charts, Form Controls (Spin Buttons, Option Buttons) Main Topic 2: Financial What-If Analysis — Data Tables, Scenario Manager, Goal Seek, PMT, IPMT Interest Functions Practical Capstone: Executive Financial KPI Dashboard with Dynamic Dropdown Controls"
+      },
+      {
+        "title": "Module 04\r\n              Excel VBA Macros & Power Query Data Transformation\r\n               2 Weeks",
+        "content": "Main Topic 1: Power Query ETL — Importing Multiple Files, Unpivoting Columns, Merging Queries & Data Cleaning Main Topic 2: Introduction to Excel VBA Macros — Macro Recorder, Developer Tab, Writing Subroutines & Automation Buttons Practical Capstone: One-Click Automated Monthly MIS Report Generation Macro"
+      },
+      {
+        "title": "Module 07\r\n              Dashboards & Reporting Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Excel dashboard design principles Creating interactive charts KPI and performance dashboards MIS reporting techniques"
+      },
+      {
+        "title": "Module 08\r\n              Dashboards & Reporting Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Sales and business reporting templates Automated report generation Data visualization best practices Final dashboard project presentation"
+      }
+    ]
+  },
+  {
+    "slug": "aiml-course",
+    "rawSlug": "aiml",
+    "name": "AI & Machine Learning with Python Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ai-ml.webp",
+    "overview": "Build a future-ready career with the AI &amp; Machine Learning Course at SSSAM Academy, a trusted computer institute . This practical training program in Old DLF, Sector 14, Gurugram helps you learn Python, Machine Learning algorithms, data analysis, and AI model development through real-world projects and mentor-guided sessions.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Python Programming, Linear Algebra & Mathematics for AI\r\n               3 Weeks",
+        "content": "Main Topic 1: Advanced Python & Vectorization — NumPy Matrix Operations, Tensor Structures, Pandas DataFrames & Scipy Main Topic 2: Linear Algebra & Calculus — Vectors, Matrices, Eigenvalues, Gradient Descent, Partial Derivatives Sub-topic: Probability & Statistics — Bayes Theorem, Probability Distributions, Maximum Likelihood Estimation (MLE) Practical Capstone: Implementing Gradient Descent algorithm from scratch in Python"
+      },
+      {
+        "title": "Module 02\r\n              Supervised & Unsupervised Machine Learning Models\r\n               3 Weeks",
+        "content": "Main Topic 1: Regression & Classification — Linear/Polynomial Regression, Logistic Regression, Support Vector Machines (SVM) Main Topic 2: Ensemble Learning Algorithms — Decision Trees, Random Forests, XGBoost, LightGBM, Gradient Boosting Sub-topic: Clustering & Dimensionality Reduction — K-Means, Hierarchical Clustering, PCA, t-SNE Practical Capstone: Building a Predictive Customer Churn & Fraud Detection Model"
+      },
+      {
+        "title": "Module 03\r\n              Deep Learning with TensorFlow, Keras & Neural Networks\r\n               3 Weeks",
+        "content": "Main Topic 1: Artificial Neural Networks (ANN) — Perceptrons, Activation Functions (ReLU, Softmax), Backpropagation, Loss Functions Main Topic 2: Convolutional Neural Networks (CNN) — Image Processing, Convolutional Layers, Max Pooling, Transfer Learning (ResNet, VGG) Sub-topic: Recurrent Neural Networks (RNN) — Sequence Modeling, LSTM, GRU networks for Time Series Forecasting Practical Capstone: Computer Vision Medical Image Classification System with CNN"
+      },
+      {
+        "title": "Module 04\r\n              Generative AI, Large Language Models (LLMs) & Prompt Engineering\r\n               2 Weeks",
+        "content": "Main Topic 1: Natural Language Processing (NLP) — Tokenization, TF-IDF, Word Embeddings (Word2Vec, GloVe), Transformers Main Topic 2: Generative AI & RAG Architecture — Open AI APIs, LangChain, LlamaIndex, Vector Databases (Pinecone, ChromaDB), Prompting Practical Capstone: Enterprise Custom RAG AI Chatbot Deployed with LangChain & OpenAI"
+      },
+      {
+        "title": "Module 06\r\n              Machine Learning Algorithms - Part 2\r\n               1-2 Weeks",
+        "content": "Model evaluation and performance metrics Feature engineering and data preprocessing Model optimization and validation techniques Practical implementation using machine learning libraries"
+      },
+      {
+        "title": "Module 07\r\n              AI Projects &amp; Model Development - Part 1\r\n               1-2 Weeks",
+        "content": "Building real-world machine learning projects Predictive model development using datasets Data-driven decision systems End-to-end AI workflow implementation"
+      }
+    ]
+  },
+  {
+    "slug": "angular-course",
+    "rawSlug": "angular",
+    "name": "Best Angular 18 Enterprise Frontend Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/javascript.webp",
+    "overview": "Master TypeScript 5, Angular 18 Standalone Components, Signals Reactivity, RxJS Observables, Dependency Injection, Reactive Forms, Guards & NgRx State Management at SSSAM Academy, Sector 14, Gurugram. Hands-on enterprise UI projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              TypeScript 5 Syntax, Standalone Components & Directives\r\n               2 Weeks",
+        "content": "Main Topic 1: TypeScript Essentials — Interfaces, Generics, Decorators, Enums, Strict Null Checks Main Topic 2: Angular 18 Component Architecture — Standalone Components, Data Binding, `@if` / `@for` Control Flow, Directives & Custom Pipes Practical Capstone: Building a Dynamic Enterprise Employee Directory UI with Angular 18"
+      },
+      {
+        "title": "Module 02\r\n              Angular Signals, RxJS Observables & Reactive Forms\r\n               3 Weeks",
+        "content": "Main Topic 1: Angular Signals & RxJS — Signal State, Writable & Computed Signals, RxJS Observables, `map`, `switchMap`, `catchError` Main Topic 2: Services & Reactive Forms — Dependency Injection, FormBuilder, Custom Form Validators, HttpClient & Interceptors Practical Capstone: Developing an Interactive Multi-Step Banking Application Form with Custom Validation"
+      },
+      {
+        "title": "Module 03\r\n              Angular Router Guards, NgRx State & Production Build\r\n               3 Weeks",
+        "content": "Main Topic 1: Lazy Loading & Router Guards — Modular Routing, `canActivate` Auth Guards, Resolvers, Preloading Strategies Main Topic 2: NgRx State & AOT Compilation — Store, Actions, Reducers, Effects, Angular CLI Ahead-of-Time (AOT) Build Optimization Practical Capstone: Building & Deploying a Production-Grade NgRx Enterprise SaaS Dashboard"
+      }
+    ]
+  },
+  {
+    "slug": "artificial-intelligence-course",
+    "rawSlug": "artificial-intelligence",
+    "name": "Best Artificial Intelligence & Deep Learning Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ai-ml.webp",
+    "overview": "Master Artificial Intelligence, Artificial Neural Networks (ANN), Convolutional Neural Networks (CNN), Recurrent Networks (RNN), TensorFlow 2, PyTorch & Computer Vision at SSSAM Academy, Sector 14, Gurugram. 100% practical AI project training & job assistance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Python for AI, Linear Algebra & Artificial Neural Networks (ANN)\r\n               3 Weeks",
+        "content": "Main Topic 1: AI Mathematics & NumPy/SciPy — Vectors, Matrices, Matrix Multiplication, Calculus (Gradient Descent), NumPy/Pandas Main Topic 2: Neural Networks Architecture (ANN) — Perceptron, Forward Propagation, Backpropagation, Activation Functions (ReLU, Sigmoid, Softmax) Practical Capstone: Building a Multi-Layer Neural Network from Scratch in Pure Python & NumPy"
+      },
+      {
+        "title": "Module 02\r\n              Computer Vision with CNNs (OpenCV, TensorFlow & PyTorch)\r\n               3 Weeks",
+        "content": "Main Topic 1: OpenCV Image Processing & CNNs — Image Filters, Edge Detection, Convolutional Layers, Pooling Layers, Dropout Main Topic 2: Pre-Trained Models & Object Detection — Transfer Learning (ResNet, VGG16), YOLO Object Detection & PyTorch Framework Practical Capstone: Developing a Real-Time Facial Recognition & Object Detection System with OpenCV & PyTorch"
+      },
+      {
+        "title": "Module 03\r\n              Natural Language Processing (NLP), Transformers & AI Model Deployment\r\n               2 Weeks",
+        "content": "Main Topic 1: NLP & RNN/LSTM Networks — Tokenization, NLTK/spaCy, Word2Vec, Recurrent Neural Networks (RNN), LSTMs, Attention Main Topic 2: Transformer Models & MLOps Deployment — BERT, Hugging Face Pipelines, FastAPI REST Endpoints, Docker AI Containerization Practical Capstone: Deploying an NLP Sentiment Analysis REST API with FastAPI & Docker"
+      }
+    ]
+  },
+  {
+    "slug": "autocad-course",
+    "rawSlug": "autocad",
+    "name": "AutoCAD CAD Design & Drafting Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/autocad.webp",
+    "overview": "Learn professional CAD design with the AutoCAD Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This industry-focused training program helps students, engineering aspirants, and professionals master AutoCAD tools for architectural drawings, mechanical drafting, and technical design used in real engineering and construction projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              2D Architectural & Mechanical Drafting, Layers & Precision Tools\r\n               3 Weeks",
+        "content": "Main Topic 1: Drawing Commands & Coordinate Systems — Line, Polyline, Circle, Arc, Rectangle, Snap Modes, Ortho & Polar Tracking Main Topic 2: Modify Tools & Layer Management — Move, Copy, Rotate, Scale, Trim, Extend, Fillet, Chamfer, Layer Properties & Line Weights Practical Capstone: Drafting a 2D Residential Building Floor Plan & Elevation Blueprint"
+      },
+      {
+        "title": "Module 02\r\n              3D Solid Modeling, Surfaces & Rendering in AutoCAD\r\n               3 Weeks",
+        "content": "Main Topic 1: 3D Modeling Fundamentals — Extrude, Revolve, Sweep, Loft, Presspull, Boolean Operations (Union, Subtract, Intersect) Main Topic 2: Materials & Photorealistic Rendering — Applying Textures, Sun & Sky Lighting Setup, Camera Views, Render Engines Practical Capstone: Constructing a 3D Mechanical Component & Rendered Architectural Model"
+      },
+      {
+        "title": "Module 06\r\n              Dimensioning & Annotation - Part 2\r\n               1-2 Weeks",
+        "content": "Leaders and callouts in technical drawings Drawing scale and layout management Creating professional documentation drawings Preparing drawings for printing and plotting"
+      },
+      {
+        "title": "Module 07\r\n              3D Basics & Practical CAD Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to AutoCAD 3D workspace Basic 3D modeling commands Creating simple 3D objects and shapes Viewing and navigating 3D models"
+      },
+      {
+        "title": "Module 08\r\n              3D Basics & Practical CAD Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Converting 2D drawings into 3D models Architectural floor plan drafting Mechanical component drawing Final project and drawing presentation"
+      }
+    ]
+  },
+  {
+    "slug": "automation-testing-course",
+    "rawSlug": "automation-testing",
+    "name": "Best Software Automation Testing Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/software-testing.webp",
+    "overview": "Learn Selenium WebDriver (Java/Python), Cypress.io, Playwright, API Automation with Postman & RestAssured, Cucumber BDD Frameworks & CI/CD Jenkins at SSSAM Academy, Sector 14, Gurugram. Practical live testing projects & job assistance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Selenium WebDriver, Locators & Page Object Model (POM) Framework\r\n               3 Weeks",
+        "content": "Main Topic 1: Locators & WebDriver Sync — XPath (Relative/Absolute), CSS Selectors, Explicit/Implicit Waits, Dynamic Web Elements Main Topic 2: TestNG & Page Object Model (POM) — TestNG Annotations, Data-Driven Testing (Apache POI Excel), Hybrid Frameworks Practical Capstone: Building a Data-Driven Page Object Model Framework for an E-Commerce Application"
+      },
+      {
+        "title": "Module 02\r\n              Modern Web Automation: Cypress.io & Playwright Frameworks\r\n               3 Weeks",
+        "content": "Main Topic 1: Cypress.io Test Automation — JavaScript Cypress Syntax, Custom Commands, Fixtures, Network Intercepts & Dashboards Main Topic 2: Playwright Multi-Browser Testing — Auto-Waiting, Parallel Execution, Video Recording, WebKit/Chromium Cross-Browser Runs Practical Capstone: Developing Parallel Execution Test Suites in Playwright & Cypress"
+      },
+      {
+        "title": "Module 03\r\n              REST API Testing (Postman & RestAssured), BDD Cucumber & CI/CD\r\n               2 Weeks",
+        "content": "Main Topic 1: REST API Automation — Postman Collections, RestAssured Java, JSON Schema Validation, OAuth2 Tokens Main Topic 2: Cucumber BDD & Jenkins CI/CD — Gherkin Feature Files, Step Definitions, Extent Reports, Jenkins Nightly Test Execution Practical Capstone: Automated API & UI BDD Regression Suite Integrated into Jenkins Pipeline"
+      }
+    ]
+  },
+  {
+    "slug": "aws-cloud-course",
+    "rawSlug": "aws-cloud",
+    "name": "Best AWS Cloud Computing | Job Oriented Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/aws.webp",
+    "overview": "Learn AWS Cloud Services, EC2, S3, IAM, VPC, Cloud Deployment and DevOps Fundamentals at SSSAM Academy, a trusted IT training institute in Old DLF, Sector 14, Gurugram. Our practical course includes live projects, certification preparation and career support to help you become job-ready in cloud technologies.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              AWS Infrastructure, Identity (IAM) & Core Compute (EC2)\r\n               3 Weeks",
+        "content": "Main Topic 1: AWS Global Architecture & IAM — Regions, Availability Zones, Edge Locations, IAM Users, Roles & Policies Main Topic 2: Elastic Compute Cloud (EC2) — Instance Types, AMI Custom Images, Key Pairs, User Data Bootstrap Scripts Sub-topic: Load Balancing & Scaling — Application Load Balancer (ALB), Target Groups & Auto Scaling Groups (ASG) Practical Capstone: Provisioning a High-Availability Auto-Scaling Web Application on EC2"
+      },
+      {
+        "title": "Module 02\r\n              Virtual Private Cloud (VPC) Networking & Cloud Security\r\n               3 Weeks",
+        "content": "Main Topic 1: Custom VPC Architecture — Public/Private Subnets, Internet Gateways, NAT Gateways, Route Tables Main Topic 2: Network Access Control & Isolation — Security Groups vs Network ACLs, Bastion Host Setup, VPC Peering Practical Capstone: Building a secure multi-tier enterprise VPC infrastructure with NAT Isolation"
+      },
+      {
+        "title": "Module 03\r\n              AWS Cloud Storage (S3, EBS, EFS) & Databases (RDS, DynamoDB)\r\n               2 Weeks",
+        "content": "Main Topic 1: S3 Object Storage & EBS Volumes — Buckets, Lifecycle Rules, Versioning, Glacier Archives, Provisioned IOPS Main Topic 2: Managed Cloud Databases — Amazon RDS (MySQL/PostgreSQL) Multi-AZ, Read Replicas, DynamoDB NoSQL Practical Capstone: Configuring multi-region automated database backups & static S3 website hosting"
+      },
+      {
+        "title": "Module 04\r\n              Serverless Computing (Lambda), DevOps Automation & AWS Solutions Architect Exam\r\n               2 Weeks",
+        "content": "Main Topic 1: Serverless & Infrastructure as Code — AWS Lambda Event Triggers, API Gateway, CloudFormation / Terraform Main Topic 2: CloudWatch Monitoring & Certification Prep — Alarms, Metrics, CloudTrail Audit Logs & AWS Solutions Architect Associate Exam Review Practical Capstone: Deploying a Serverless Event-Driven Application with AWS Lambda & S3"
+      },
+      {
+        "title": "Module 08\r\n              AWS Networking (VPC, Subnets, Routing, Security) - Part 2\r\n               1-2 Weeks",
+        "content": "Connecting applications securely in AWS Networking concepts for cloud deployment"
+      },
+      {
+        "title": "Module 09\r\n              AWS Security and Identity Management (IAM) - Part 1\r\n               1-2 Weeks",
+        "content": "IAM users, roles, policies and permissions Multi-factor authentication and access control Secure AWS architecture practices"
+      }
+    ]
+  },
+  {
+    "slug": "azure-cloud-course",
+    "rawSlug": "azure-cloud",
+    "name": "Best Microsoft Azure Cloud Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/azure.webp",
+    "overview": "Learn Microsoft Azure Virtual Machines, Virtual Networks (VNets), Entra ID (Azure AD), Azure Storage, App Services & AZ-104 Certification at SSSAM Academy, Sector 14, Gurugram. Live labs, real project scenarios & 100% career guidance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Microsoft Azure Architecture, Entra ID (Azure AD) & RBAC\r\n               2 Weeks",
+        "content": "Main Topic 1: Azure Subscriptions & Resource Groups — Azure Portal, Subscriptions, Management Groups, Resource Manager (ARM) Templates Main Topic 2: Identity & Access Management (Entra ID) — User & Group Management, Role-Based Access Control (RBAC), MFA, Self-Service Password Reset Practical Capstone: Configuring Enterprise Identity Access & RBAC Policies in Microsoft Entra ID"
+      },
+      {
+        "title": "Module 02\r\n              Azure Virtual Machines (VMs), App Services & Blob Storage\r\n               3 Weeks",
+        "content": "Main Topic 1: Azure Compute Services — Windows/Linux Virtual Machines, Availability Sets, VM Scale Sets, Azure App Services Main Topic 2: Storage Accounts & Data Security — Blob Storage, Azure Files, Disk Storage, Lifecycle Management, Storage Explorer Practical Capstone: Deploying Scalable Web Applications on Azure VMs & App Services with Load Balancing"
+      },
+      {
+        "title": "Module 03\r\n              Azure Virtual Networking (VNet), VPN Gateways & AZ-104 Exam Prep\r\n               3 Weeks",
+        "content": "Main Topic 1: Azure VNet & Load Balancing — Subnets, VNet Peering, Network Security Groups (NSGs), Azure Load Balancer, Application Gateway Main Topic 2: Hybrid Connectivity & AZ-104 Prep — VPN Gateway, ExpressRoute, Azure Monitor, Backup & Recovery Vaults, AZ-104 Mock Exams Practical Capstone: Configuring Hybrid VNet Peering & Disaster Recovery Vaults in Azure"
+      }
+    ]
+  },
+  {
+    "slug": "basic-computer-course",
+    "rawSlug": "basic-computer",
+    "name": "Basic Computer Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/basic-computer.webp",
+    "overview": "Start your digital journey with the Basic Computer Course at SSSAM Academy, a trusted computer institute  located in Old DLF, Sector 14, Haryana. This beginner-friendly training program helps students, job seekers, and working professionals learn essential computer skills such as operating systems, MS Office, internet usage, and digital productivity required in modern workplaces.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Computer Hardware, Windows OS Navigation & Keyboard Speed\r\n               2 Weeks",
+        "content": "Main Topic 1: Computer Fundamentals & Hardware — CPU, RAM, Storage (SSD/HDD), Input/Output Devices, System Settings Main Topic 2: Windows OS & Typing Skills — File Explorer, Task Manager, Control Panel, Touch Typing Speed Drills & Shortcuts Practical Capstone: Setting up & Customizing a Business Workstation in Windows 11"
+      },
+      {
+        "title": "Module 02\r\n              MS Office (Word Formatting, Excel Formulas & PowerPoint Decks)\r\n               3 Weeks",
+        "content": "Main Topic 1: Document & Presentation Creation — MS Word Letterhead Formatting, Tables, Headers/Footers, PowerPoint Slide Design Main Topic 2: Excel Basics & Data Entry — Cell Formatting, SUM, AVERAGE, COUNT, AutoFilter, Data Sorting & Pie Charts Practical Capstone: Creating a Professional Business Proposal Document & Financial Expense Sheet"
+      },
+      {
+        "title": "Module 03\r\n              Internet Browsing, Email Communication & Cyber Security Basics\r\n               1 Week",
+        "content": "Main Topic 1: Web Navigation & Email Etiquette — Google Chrome, Search Operators, Gmail Professional Messaging, Attachments Main Topic 2: Online Security & Cloud Drive — Google Drive Cloud Storage, Phishing Awareness, Two-Factor Authentication Practical Capstone: Managing Cloud Files & Drafting Executive Email Campaigns"
+      },
+      {
+        "title": "Module 07\r\n              Internet, Email & Digital Skills - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to the internet and web browsers Searching information online effectively Creating and managing email accounts Sending attachments and professional emails"
+      },
+      {
+        "title": "Module 08\r\n              Internet, Email & Digital Skills - Part 2\r\n               1-2 Weeks",
+        "content": "Online safety and cybersecurity basics Using cloud storage and online tools Introduction to digital services and online forms Practical tasks for everyday computer use"
+      }
+    ]
+  },
+  {
+    "slug": "c-programming-course",
+    "rawSlug": "c-programming",
+    "name": "C &amp; C++ Programming Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/c-cpp.webp",
+    "overview": "Build strong programming fundamentals with the C &amp; C++ Programming Course at SSSAM Academy, a trusted computer institute  located near Old DLF, Sector 14. This beginner-friendly course helps students and aspiring developers understand core programming concepts, problem-solving techniques, and structured coding practices used in real software development.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              C Language Syntax, Data Types, Control Flow & Loops\r\n               2 Weeks",
+        "content": "Main Topic 1: Environment Setup & Core Syntax — GCC Compiler, Variables, Data Types (int, float, char, double), Format Specifiers Main Topic 2: Control Logic & Iterations — IF-ELSE, Switch-Case, FOR, WHILE, DO-WHILE Loops, Break & Continue Practical Capstone: Developing a Console Matrix Calculator & Mathematical Series Generator"
+      },
+      {
+        "title": "Module 02\r\n              Functions, Arrays & String Handling\r\n               2 Weeks",
+        "content": "Main Topic 1: Functions & Recursion — Function Prototypes, Call by Value vs Call by Reference, Recursive Functions Main Topic 2: Array Manipulation & String Functions — 1D & 2D Arrays, String.h Library (`strlen`, `strcpy`, `strcat`, `strcmp`) Practical Capstone: Building a Student Grade & Sorting System in C"
+      },
+      {
+        "title": "Module 03\r\n              Pointers, Memory Management (Dynamic Allocation) & Structures\r\n               2-3 Weeks",
+        "content": "Main Topic 1: Pointers & Memory Addresses — Pointer Arithmetic, Double Pointers, Function Pointers Main Topic 2: Dynamic Memory Allocation & Structs — `malloc()`, `calloc()`, `realloc()`, `free()`, Structures & Unions Practical Capstone: Building a Dynamic Linked List Data Structure from Scratch"
+      },
+      {
+        "title": "Module 04\r\n              File I/O Streams & Low-Level Data Storage Projects\r\n               2 Weeks",
+        "content": "Main Topic 1: File Operations — `fopen()`, `fclose()`, `fprintf()`, `fscanf()`, `fread()`, `fwrite()` Binary File Streams Practical Capstone: Command-Line Database Management System with Persistent Binary Storage"
+      },
+      {
+        "title": "Module 07\r\n              C++ Programming &amp; Object-Oriented Concepts - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to C++ language Classes and objects Constructors and destructors Inheritance and polymorphism"
+      },
+      {
+        "title": "Module 08\r\n              C++ Programming &amp; Object-Oriented Concepts - Part 2\r\n               1-2 Weeks",
+        "content": "Encapsulation and abstraction Function overloading and operator overloading Introduction to standard template library Mini projects and coding practice"
+      }
+    ]
+  },
+  {
+    "slug": "ccna-course",
+    "rawSlug": "ccna",
+    "name": "CCNA Cisco Networking Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ccna.webp",
+    "overview": "Learn professional networking with the CCNA Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This beginner-friendly Cisco networking program helps students, freshers, and professionals understand network fundamentals, IP addressing, routing, switching, and real-world network infrastructure used in modern IT environments.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              OSI/TCP Model, IPv4/IPv6 Subnetting & Cisco Packet Tracer\r\n               3 Weeks",
+        "content": "Main Topic 1: Network Architectures & Cables — OSI 7 Layers vs TCP/IP Model, Ethernet Standards, Fiber vs Copper Cabling Main Topic 2: VLSM Subnetting & Cisco Packet Tracer — CIDR Notation, Variable Length Subnet Masking (VLSM), CLI Initial Configuration Practical Capstone: Building a Multi-Department Enterprise Network Topology in Cisco Packet Tracer"
+      },
+      {
+        "title": "Module 02\r\n              Switching (VLANs, Trunking, STP) & Routing (OSPFv2, EIGRP)\r\n               4 Weeks",
+        "content": "Main Topic 1: Switching Technologies — VLAN Configuration, 802.1Q Trunking, Inter-VLAN Routing, Spanning Tree Protocol (STP), EtherChannel Main Topic 2: IP Routing Protocols — Static Routing, Default Routes, OSPFv2 Single/Multi-Area Configuration, Neighbor Adjacencies Practical Capstone: Configuring OSPF Multi-Area Routing Across Enterprise Cisco Switches & Routers"
+      },
+      {
+        "title": "Module 03\r\n              IP Services (DHCP, NAT, ACLs), Security & CCNA 200-301 Exam\r\n               3 Weeks",
+        "content": "Main Topic 1: Network Security & Services — Standard/Extended ACLs, Static/Dynamic NAT/PAT, DHCP Relay, Port Security, WPA3 Main Topic 2: Automation & Certification Prep — Cisco DNA Center, REST APIs, Ansible Basics & CCNA 200-301 Official Exam Review Practical Capstone: Securing Enterprise Network Perimeters with ACLs & NAT Translation"
+      },
+      {
+        "title": "Module 06\r\n              Switching Technologies - Part 2\r\n               1-2 Weeks",
+        "content": "Switch configuration basics MAC address tables and switching logic Switch security fundamentals Troubleshooting switch networks"
+      },
+      {
+        "title": "Module 07\r\n              Routing & Network Connectivity - Part 1\r\n               1-2 Weeks",
+        "content": "Router configuration basics Static and dynamic routing Routing protocols overview Inter-VLAN routing"
+      },
+      {
+        "title": "Module 08\r\n              Routing & Network Connectivity - Part 2\r\n               1-2 Weeks",
+        "content": "NAT and network address translation WAN technologies overview Router troubleshooting methods Practical routing configuration"
+      }
+    ]
+  },
+  {
+    "slug": "ccnp-course",
+    "rawSlug": "ccnp",
+    "name": "CCNP Cisco Enterprise Networking Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ccnp.webp",
+    "overview": "Advance your networking expertise with the CCNP Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This professional networking program helps students, freshers, and IT professionals master Cisco enterprise networking, advanced routing protocols, switching technologies, and real-world network troubleshooting used in modern IT infrastructure.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Advanced Enterprise Architecture, Dual-Stack IPv4/IPv6 & Virtualization\r\n               3 Weeks",
+        "content": "Main Topic 1: Enterprise Infrastructure & SD-Access — Cisco SD-WAN, Cisco DNA Center Fabric, Overlay Networks, VXLAN Architecture Main Topic 2: Virtualization & Hypervisors — GRE Tunnels, VRF-Lite, Device Virtualization (VSS & StackWise) Practical Capstone: Designing an Enterprise Campus SD-WAN Controller Architecture"
+      },
+      {
+        "title": "Module 02\r\n              Advanced Routing Protocols (OSPFv3, BGP-4 & EIGRP Named Mode)\r\n               4 Weeks",
+        "content": "Main Topic 1: BGP Routing & Path Selection — EBGP vs IBGP Peering, BGP Attributes (AS-Path, Local Pref, MED), Route Filtering Main Topic 2: Advanced OSPF & Route Redistribution — Multi-Area OSPF LSA Types, Stubby Areas, Mutual Redistribution & Route Maps Practical Capstone: Configuring BGP Dual-Homed ISP Connectivity for Enterprise Failover"
+      },
+      {
+        "title": "Module 03\r\n              Enterprise Infrastructure Security, Automation (Python/NETCONF) & ENCOR 350-401\r\n               3 Weeks",
+        "content": "Main Topic 1: Network Security & High Availability — Cisco TrustSec, 802.1X, AAA/RADIUS, CoPP (Control Plane Policing), HSRP/VRRP Main Topic 2: Network Programmability & ENCOR Prep — Python Requests, RESTCONF/NETCONF, YANG Data Models, ENCOR 350-401 Exam Review Practical Capstone: Automating Cisco Router Configurations with Python & RESTCONF APIs"
+      },
+      {
+        "title": "Module 07\r\n              Enterprise Network Security and Automation - Part 1\r\n               1-2 Weeks",
+        "content": "Network security fundamentals Access control lists (ACLs) Network device hardening techniques VPN concepts and secure connectivity"
+      },
+      {
+        "title": "Module 08\r\n              Enterprise Network Security and Automation - Part 2\r\n               1-2 Weeks",
+        "content": "Network monitoring and management Automation concepts in networking Configuration management practices Troubleshooting enterprise network security issues"
+      }
+    ]
+  },
+  {
+    "slug": "cloud-computing-course",
+    "rawSlug": "cloud-computing",
+    "name": "Best Cloud Computing Master Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/aws.webp",
+    "overview": "Master Multi-Cloud Architecture across AWS, Microsoft Azure & GCP. Learn Virtualization, Cloud Storage, Virtual Networks, IAM Security, Serverless & Cloud DevOps at SSSAM Academy, Sector 14, Gurugram. Live cloud labs & 100% placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Cloud Fundamentals, IaaS/PaaS/SaaS & AWS Cloud Infrastructure\r\n               3 Weeks",
+        "content": "Main Topic 1: Cloud Concepts & Models — Public/Private/Hybrid Cloud, IaaS, PaaS, SaaS, Virtualization (Hypervisors) Main Topic 2: AWS Core Services — AWS IAM, EC2 Compute Instances, S3 Storage, EBS Volumes, Load Balancers & Auto Scaling Practical Capstone: Architecting High-Availability Web Servers on AWS EC2 with Auto Scaling"
+      },
+      {
+        "title": "Module 02\r\n              Microsoft Azure Cloud Admin & Virtual Networking (VNet)\r\n               3 Weeks",
+        "content": "Main Topic 1: Azure Compute & Storage — Azure Portal, Azure VMs, App Services, Blob Storage Accounts & Entra ID (Azure AD) Main Topic 2: Virtual Networking & Security — VPC vs VNet, Subnets, Network Security Groups (NSGs), VPN Gateways, Cloud Security Policies Practical Capstone: Configuring Cross-Cloud Secure VPN Tunnels Between AWS & Azure"
+      },
+      {
+        "title": "Module 03\r\n              Serverless Computing, Cloud DevOps Basics & Certifications\r\n               2 Weeks",
+        "content": "Main Topic 1: Serverless & Container Cloud — AWS Lambda, Azure Functions, Docker Containers on AWS ECS / Azure AKS Main Topic 2: Cloud Certifications Prep — AWS Solutions Architect Associate & Azure Administrator AZ-104 Exam Dumps Practical Capstone: Building an Event-Driven Serverless Application with AWS Lambda & S3"
+      }
+    ]
+  },
+  {
+    "slug": "content-writing-course",
+    "rawSlug": "content-writing",
+    "name": "Best Content Writing & SEO Copywriting Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/seo.webp",
+    "overview": "Master SEO Blog Writing, Persuasive Ad Copywriting, Technical Documentation, Keyword Research, E-E-A-T SEO Content Strategy, Email Newsletter Campaigns & AI Writing Tools (ChatGPT/Grammarly) at SSSAM Academy, Sector 14, Gurugram.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              SEO Fundamentals, Keyword Research & Long-Form Blog Writing\r\n               2 Weeks",
+        "content": "Main Topic 1: Keyword Research & Search Intent — Google Search Console, SEMrush, Ahrefs Keyword Research, Long-Tail Keywords & Search Intent Mapping Main Topic 2: Long-Form SEO Blog Writing — AIDA Framework, E-E-A-T Authority Signals, Content Clusters, Internal Linking Strategy, On-Page Optimization Practical Capstone: Publishing a Google Rank-Ready 3000-Word SEO Blog Article on a Real Niche"
+      },
+      {
+        "title": "Module 02\r\n              Persuasive Ad Copywriting, UX Writing & Landing Pages\r\n               2 Weeks",
+        "content": "Main Topic 1: Google & Meta Ad Copywriting — Responsive Search Ads (RSA), Headlines vs Descriptions, Benefit-Focused vs Feature-Focused Copy, A/B Testing Main Topic 2: Landing Pages & UX Microcopy — Above-Fold Hero Copy, CTA Buttons, Form Labels, Error Messages, Trust Signals Practical Capstone: Writing a High-Converting Landing Page Copy for a SaaS Product Launch"
+      },
+      {
+        "title": "Module 03\r\n              Email Marketing Copywriting, Technical Writing & AI Content Tools\r\n               2 Weeks",
+        "content": "Main Topic 1: Email Sequence Campaigns — Welcome Emails, Drip Sequences, Subject Line Formulas, Open Rate Optimization (Mailchimp) Main Topic 2: AI Writing Workflow & Portfolio — ChatGPT Prompt Templates for Content, Grammarly Editing, Building a Freelance Writing Portfolio Practical Capstone: Creating a Full 7-Email Nurture Sequence for a D2C Brand"
+      }
+    ]
+  },
+  {
+    "slug": "cyber-security-course",
+    "rawSlug": "cyber-security",
+    "name": "Best Cyber Security | Job Oriented Ethical Hacking Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/cyber-security.webp",
+    "overview": "Learn Ethical Hacking, Network Security, Penetration Testing and Cyber Defense at SSSAM Academy, a trusted computer institute  located in Old DLF, Sector 14, Haryana. Our practical training includes live projects, certification and career guidance to help you become job-ready.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Ethical Hacking, Footprinting & Network Reconnaissance\r\n               3 Weeks",
+        "content": "Main Topic 1: Ethical Hacking Principles & OSINT — Information Gathering, Shodan, Google Dorking, WHOIS, DNS Reconnaissance Main Topic 2: Network Scanning & Vulnerability Assessment — Port Scanning with Nmap, Wireshark Packet Analysis, Nessus Scans Sub-topic: Network Security Protocols — TCP/IP Model, Subnetting, Firewalls, VPNs, IDS/IPS Architecture Practical Capstone: Conducting full network vulnerability scanning audit on test targets"
+      },
+      {
+        "title": "Module 02\r\n              Web Application Security & OWASP Top 10 Exploitation\r\n               3 Weeks",
+        "content": "Main Topic 1: OWASP Vulnerabilities — SQL Injection (SQLi), Cross-Site Scripting (XSS), CSRF, Broken Auth, IDOR Main Topic 2: Web PenTesting Tools (Burp Suite) — Intercepting Proxies, Repeater, Intruder Brute Force, Web Fuzzing Sub-topic: System Exploitation with Metasploit — Payload Generation, Privilege Escalation, Post-Exploitation Practical Capstone: Exploiting OWASP vulnerabilities on DVWA & TryHackMe vulnerable servers"
+      },
+      {
+        "title": "Module 03\r\n              Linux Terminal Security & Wireless Network Penetration\r\n               2 Weeks",
+        "content": "Main Topic 1: Kali Linux & Bash Security Scripting — Permissions, Systemd, File Systems, Automating Hacking Workflows Main Topic 2: Wireless Security & Social Engineering — WPA2/WPA3 Cracking with Aircrack-ng, Phishing Kits, MITM Attacks Practical Capstone: Securing enterprise Wi-Fi networks and establishing SIEM log monitoring"
+      },
+      {
+        "title": "Module 04\r\n              SOC Operations, Incident Response & CEH Certification Prep\r\n               2 Weeks",
+        "content": "Main Topic 1: SOC Monitoring & Threat Intelligence — Splunk SIEM dashboards, Malware Analysis basics, Digital Forensics Main Topic 2: Compliance & CEH Exam Preparation — ISO 27001, GDPR, CEH v12 Mock Interviews & Vulnerability Assessment Report Writing Practical Capstone: Drafting a professional Penetration Testing Audit Report for corporate clients"
+      },
+      {
+        "title": "Module 08\r\n              Linux, System Security and Tools - Part 2\r\n               1-2 Weeks",
+        "content": "Password security and access control Practical lab-based learning"
+      },
+      {
+        "title": "Module 09\r\n              Web Security, Cloud Basics and Incident Response - Part 1\r\n               1-2 Weeks",
+        "content": "OWASP Top vulnerabilities and secure coding awareness Cloud security fundamentals and risk management Incident response process and cyber forensics basics"
+      }
+    ]
+  },
+  {
+    "slug": "data-analysis-course",
+    "rawSlug": "data-analysis",
+    "name": "Best Data Analytics | Job Oriented Data Analyst with Excel, Power BI & SQL Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-analytics.webp",
+    "overview": "Learn Data Analysis, Advanced Excel, Power BI Dashboarding, SQL, and Python for Data Analytics at SSSAM Academy — a trusted, job-oriented data analytics institute in Old DLF, Sector 14, Gurugram, Haryana. Our industry-focused training includes live projects, real datasets, certification, and career support to help you become a skilled Data Analyst and get placed faster.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Advanced Excel for Business Analytics & Executive Reporting\r\n               2 Weeks",
+        "content": "Main Topic 1: Advanced Functions & Data Lookup — VLOOKUP, XLOOKUP, INDEX/MATCH, HLOOKUP, Dynamic Array Formulas Sub-topic: Logical & Text Functions — Nested IF-ELSE, AND/OR conditions, CONCATENATE, TEXTJOIN, TRIM, and Data Validation Main Topic 2: Summarization & Dashboard Creation — Pivot Tables, Pivot Charts, Slicers, Calculated Fields, and Conditional Formatting Practical Capstone: Constructing an interactive corporate Sales & Financial KPI Dashboard"
+      },
+      {
+        "title": "Module 02\r\n              Relational Database Engineering & Advanced SQL Queries\r\n               2-3 Weeks",
+        "content": "Main Topic 1: SQL Fundamentals & Data Querying — SELECT, WHERE, GROUP BY, HAVING, ORDER BY, Aggregations (SUM, AVG, COUNT) Main Topic 2: Relational Joins & Data Merging — INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, Self Joins Sub-topic: Advanced Window Functions & CTEs — RANK(), DENSE_RANK(), ROW_NUMBER(), Common Table Expressions (CTEs), Subqueries Practical Capstone: E-Commerce customer churn & transactional funnel SQL query project"
+      },
+      {
+        "title": "Module 03\r\n              Python Programming for Exploratory Data Analysis (EDA)\r\n               2-3 Weeks",
+        "content": "Main Topic 1: Python Core & Data Structures — Variables, Lists, Dictionaries, Functions, Control Flow & PEP-8 standards Main Topic 2: Data Manipulation with NumPy & Pandas — DataFrames, Series, Data Cleaning, Null Value Imputation, GroupBy Sub-topic: Visual Analytics with Seaborn & Matplotlib — Histograms, Box Plots (Outliers), Scatter Plots, Correlation Heatmaps Practical Capstone: Performing full Exploratory Data Analysis (EDA) on real-world retail datasets"
+      },
+      {
+        "title": "Module 04\r\n              Business Intelligence & Interactive Dashboarding with Power BI\r\n               2 Weeks",
+        "content": "Main Topic 1: Power Query ETL & Data Modeling — Data Transformation, Star Schema vs Snowflake Schema, Relationship Cardinality Main Topic 2: DAX Formulas & Calculations — Writing Calculated Columns, Custom Measures, Time Intelligence (YTD, QTD, MTD) Sub-topic: Enterprise Dashboard Publishing — Interactive Slicers, Bookmark Navigation, Power BI Service Cloud Publishing Practical Capstone: End-to-End Executive HR & Regional Operations Dashboard"
+      },
+      {
+        "title": "Module 09\r\n              Python for Data Analysis (Pandas + NumPy) - Part 1\r\n               1-2 Weeks",
+        "content": "Python basics for Data Analysts Pandas for data handling and analysis NumPy for numerical operations"
+      },
+      {
+        "title": "Module 10\r\n              Python for Data Analysis (Pandas + NumPy) - Part 2\r\n               1-2 Weeks",
+        "content": "Exploratory Data Analysis (EDA) Data cleaning and transformation on real datasets"
+      }
+    ]
+  },
+  {
+    "slug": "data-engineering-course",
+    "rawSlug": "data-engineering",
+    "name": "Data Engineering Big Data & Data Pipeline Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-engineering.webp",
+    "overview": "Learn modern data infrastructure with the Data Engineering Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This career-focused program helps students, freshers, and working professionals master Python for data engineering, SQL, data pipelines, ETL workflows, and data warehousing used in real industry environments.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Data Engineering Foundations, PySpark & Parquet File Storage\r\n               3 Weeks",
+        "content": "Main Topic 1: Big Data Architecture & PySpark — RDDs, DataFrames, Spark SQL, Spark Submit, Distributed Computing Main Topic 2: Columnar Data Storage Formats — Parquet vs ORC vs Avro, Compression (Snappy/Gzip), Partitioning Strategies Practical Capstone: Building a Distributed Data Ingestion Engine with PySpark"
+      },
+      {
+        "title": "Module 02\r\n              Data Warehousing (Snowflake & AWS Redshift) & Data Modeling\r\n               3 Weeks",
+        "content": "Main Topic 1: Dimensional Data Modeling — Star Schema vs Snowflake Schema, Fact Tables, Dimension Tables, SCD Type 1 & 2 Main Topic 2: Cloud Data Warehouses — Snowflake Virtual Warehouses, AWS Redshift Spectrum, COPY Commands, Staging Practical Capstone: Designing an Enterprise Cloud Data Warehouse in Snowflake"
+      },
+      {
+        "title": "Module 03\r\n              ETL Pipeline Orchestration with Apache Airflow & Kafka Streaming\r\n               4 Weeks",
+        "content": "Main Topic 1: Apache Airflow DAGs — Workflow Orchestration, Operators, Tasks, Scheduling, XComs, Backfilling Main Topic 2: Real-Time Streaming with Apache Kafka — Producers, Consumers, Topics, Kafka Connect, Streaming Analytics Practical Capstone: End-to-End Real-Time ETL Pipeline Orchestrated via Apache Airflow & Kafka"
+      },
+      {
+        "title": "Module 06\r\n              SQL & Database Management - Part 2\r\n               1-2 Weeks",
+        "content": "Database schema design Indexing and performance optimization Data normalization and integrity Working with large datasets in databases"
+      },
+      {
+        "title": "Module 07\r\n              ETL Pipelines & Data Warehousing - Part 1\r\n               1-2 Weeks",
+        "content": "ETL concepts (Extract, Transform, Load) Building automated data pipelines Data transformation techniques Data warehousing fundamentals"
+      },
+      {
+        "title": "Module 08\r\n              ETL Pipelines & Data Warehousing - Part 2\r\n               1-2 Weeks",
+        "content": "Star and snowflake schema design Batch and streaming data processing Introduction to big data processing frameworks Data pipeline monitoring and maintenance"
+      }
+    ]
+  },
+  {
+    "slug": "data-science-course",
+    "rawSlug": "data-science",
+    "name": "Master Data Science & Machine Learning Course",
+    "category": "Data Science & AI",
+    "duration": "6 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-science.webp",
+    "overview": "Acquire the skills to analyze complex datasets, build machine learning models, and derive actionable business insights. SSSAM Academy offers a comprehensive, practical training program designed for both beginners and career switchers.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Python Core & Advanced Programming for Data Science\r\n               3 Weeks",
+        "content": "Main Topic 1: Python Syntax & Data Structures — Variables, Control Flow, List Comprehensions, Dictionaries, Lambda Functions Main Topic 2: Object-Oriented Programming (OOP) — Classes, Objects, Inheritance, Encapsulation, Custom Modules Sub-topic: File Handling & Formats — Parsing CSV, JSON, Excel, Exception Handling & Virtual Environments Practical Capstone: Building a modular automated data ingestion pipeline in Python"
+      },
+      {
+        "title": "Module 02\r\n              Mathematical Foundations: Statistics, Probability & A/B Testing\r\n               2-3 Weeks",
+        "content": "Main Topic 1: Descriptive Statistics & Probability — Mean, Median, Variance, Standard Deviation, Normal & Binomial Distributions Main Topic 2: Inferential Statistics & Hypothesis Testing — Z-test, T-test, ANOVA, Chi-Square, p-values, Confidence Intervals Sub-topic: Business A/B Testing — Designing experiments, sample size estimation, and conversion rate analysis Practical Capstone: Statistical hypothesis testing report on e-commerce user behavior"
+      },
+      {
+        "title": "Module 03\r\n              Data Wrangling & Analysis with NumPy, Pandas & SQL\r\n               3 Weeks",
+        "content": "Main Topic 1: Multi-Dimensional Data Arrays (NumPy) — Matrix operations, indexing, vectorization & broadcast rules Main Topic 2: Advanced Pandas Data Manipulations — DataFrames, Missing Value Imputation, GroupBy, Merging, Pivot Tables Sub-topic: Database Querying with SQL — Joins, Subqueries, CTEs, Window Functions (`RANK`, `DENSE_RANK`) Practical Capstone: Cleaning and wrangling large scale financial transaction datasets"
+      },
+      {
+        "title": "Module 04\r\n              Data Visualization & BI Dashboards (Matplotlib, Seaborn, Power BI)\r\n               2 Weeks",
+        "content": "Main Topic 1: Exploratory Visual Analytics — Line plots, Histograms, Box plots, Scatter charts, Heatmaps (Seaborn) Main Topic 2: Interactive BI Dashboards with Power BI — Power Query ETL, Star Schema Modeling, DAX Measures Practical Capstone: Creating an interactive executive dashboard published to Power BI Cloud"
+      },
+      {
+        "title": "Module 05\r\n              Machine Learning Algorithms, Pipelines & MLOps Deployment\r\n               4 Weeks",
+        "content": "Main Topic 1: Supervised ML Algorithms — Linear & Logistic Regression, Decision Trees, Random Forests, XGBoost, SVM Main Topic 2: Unsupervised Learning & Dimensionality Reduction — K-Means Clustering, Principal Component Analysis (PCA) Sub-topic: Feature Engineering & Tuning — One-Hot Encoding, StandardScaler, GridSearchCV, Cross-Validation Sub-topic: MLOps Deployment & REST APIs — Serving models via FastAPI/Flask REST endpoints & Streamlit Web Apps Practical Capstone: End-to-End Predictive Machine Learning Application Deployed on Cloud"
+      }
+    ]
+  },
+  {
+    "slug": "devops-course",
+    "rawSlug": "devops",
+    "name": "Best DevOps Master Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/devops.webp",
+    "overview": "Master Docker Containers, Kubernetes Orchestration, Jenkins CI/CD Automation, Terraform Infrastructure as Code, Ansible, GitOps & Cloud DevOps at SSSAM Academy, Sector 14, Gurugram. Hands-on labs, live industry projects & 100% placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Linux CLI, Git Version Control & Docker Containerization\r\n               3 Weeks",
+        "content": "Main Topic 1: Linux Admin & Git Workflows — Bash Scripting, SSH Key Hardening, Git Branching Strategies (GitFlow, Trunk-Based), Pull Requests Main Topic 2: Docker & Docker Compose — Dockerfiles, Multi-Stage Builds, Container Networking, Volumes, Microservices Architecture Practical Capstone: Containerizing a Multi-Tier Web Application with Docker & Compose"
+      },
+      {
+        "title": "Module 02\r\n              Jenkins CI/CD Automation Pipelines & Kubernetes (K8s) Orchestration\r\n               4 Weeks",
+        "content": "Main Topic 1: Jenkins CI/CD Pipelines — Jenkinsfile Scripted & Declarative Pipelines, Webhooks, SonarQube Code Quality & Artifact Repos (Nexus) Main Topic 2: Kubernetes Cluster Admin — Pods, Deployments, Services, Ingress Controllers, Helm Charts, ConfigMaps & Secrets Practical Capstone: Building a Zero-Downtime Automated CI/CD Pipeline to a Production Kubernetes Cluster"
+      },
+      {
+        "title": "Module 03\r\n              Terraform IaC, Ansible Config Management & Prometheus/Grafana Monitoring\r\n               3 Weeks",
+        "content": "Main Topic 1: Terraform & Ansible Automation — Declarative Infrastructure Provisioning on AWS, HCL Syntax, Terraform Modules, Ansible Playbooks Main Topic 2: Observability & Monitoring — Prometheus Metrics Collection, Grafana Dashboard Visualization, ELK Stack Logging Practical Capstone: Provisioning AWS Infrastructure with Terraform & Configuring Live Prometheus Alerting"
+      }
+    ]
+  },
+  {
+    "slug": "digital-marketing-course",
+    "rawSlug": "digital-marketing",
+    "name": "Best Digital Marketing | Job Oriented SEO, Google Ads & Social Media Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/digital-marketing.webp",
+    "overview": "Learn SEO, Google Ads, Social Media Marketing, Content Marketing & Performance Marketing at SSSAM Academy — a trusted, job-oriented digital marketing institute in Old DLF, Sector 14, Gurugram, Haryana. Our industry-focused training includes live projects, real ad campaigns, certifications, and career guidance to help you get placed faster.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Search Engine Optimization (SEO: On-Page, Off-Page & Technical)\r\n               3 Weeks",
+        "content": "Main Topic 1: Keyword Research & On-Page SEO — Search Intent, Ahrefs/SEMrush Keyword Research, Meta Titles, Headers, Content Strategy Main Topic 2: Technical SEO & Site Performance — Robots.txt, XML Sitemaps, Canonical Tags, Core Web Vitals, Schema.org JSON-LD Sub-topic: Off-Page & Local SEO — Backlink Acquisition, Guest Posting, Google Business Profile (GBP) Local Optimization Practical Capstone: Ranking a local business website on Google Page 1"
+      },
+      {
+        "title": "Module 02\r\n              Google Ads (PPC), Display & Performance Max Campaigns\r\n               3 Weeks",
+        "content": "Main Topic 1: Google Search & Shopping Ads — Campaign Structures, Quality Score Optimization, Ad Extensions, Negative Keywords Main Topic 2: Bidding Strategies & Conversion Tracking — Target CPA, Target ROAS, Google Tag Manager (GTM) Integration Sub-topic: Remarketing & Performance Max — Retargeting Audiences, YouTube Video Ads & Shopping Campaign Management Practical Capstone: Launching a live Google Ads Lead Generation Campaign with real budget"
+      },
+      {
+        "title": "Module 03\r\n              Social Media Marketing (Meta Ads: Facebook & Instagram)\r\n               2 Weeks",
+        "content": "Main Topic 1: Meta Business Suite & Audience Targeting — Custom Audiences, Lookalike Audiences, Interest Targeting Main Topic 2: Ad Creatives & Funnel Campaigns — Lead Ads, Carousel Ads, Instagram Reels Ads, Meta Pixel Conversion API Practical Capstone: Scaling an E-Commerce brand revenue using Instagram & Facebook Ads"
+      },
+      {
+        "title": "Module 04\r\n              Google Analytics 4 (GA4), Data Reporting & Content Marketing\r\n               2 Weeks",
+        "content": "Main Topic 1: GA4 Setup & Event Tracking — Custom Events, Exploration Reports, Conversion Paths, User Engagement Metrics Main Topic 2: Email Marketing & AI Tools — Automated Email Drip Campaigns (Mailchimp/Klaviyo), ChatGPT for Ad Copywriting Practical Capstone: Building a unified Marketing ROI Performance Dashboard in Looker Studio"
+      },
+      {
+        "title": "Module 07\r\n              Social Media Marketing (SMM) & Paid Ads - Part 1\r\n               1-2 Weeks",
+        "content": "Facebook, Instagram and LinkedIn marketing strategies Creating high-converting social media content Brand growth and engagement techniques"
+      },
+      {
+        "title": "Module 08\r\n              Social Media Marketing (SMM) & Paid Ads - Part 2\r\n               1-2 Weeks",
+        "content": "Meta Ads Manager and paid social campaigns Influencer marketing and community building"
+      }
+    ]
+  },
+  {
+    "slug": "django-course",
+    "rawSlug": "django",
+    "name": "Best Python Django & REST Framework Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/python-fullstack.webp",
+    "overview": "Master Django MVT Architecture, ORM Database Queries, Django REST Framework (DRF) Serializers, JWT Auth, PostgreSQL & Production Gunicorn Deployment at SSSAM Academy, Sector 14, Gurugram. Live Python web projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Django MVT Architecture, Models, ORM & Admin Panel\r\n               2 Weeks",
+        "content": "Main Topic 1: Django Project Setup & MVT Pattern — Virtual Environments, `manage.py`, URL Dispatcher, Views & Jinja2 Templates Main Topic 2: Django ORM & Migrations — Model Fields, ForeignKeys, ManyToMany, Migrations, Django Admin Interface Customization Practical Capstone: Building a Full Blog & Content Management Portal in Django"
+      },
+      {
+        "title": "Module 02\r\n              Django REST Framework (DRF), Serializers & JWT Authentication\r\n               3 Weeks",
+        "content": "Main Topic 1: DRF API Views & Serializers — ModelSerializers, APIView, Generic Views, ViewSets, Routers, Filtering & Pagination Main Topic 2: Authentication & Permissions — Token Auth, SimpleJWT (JSON Web Tokens), Custom Permission Classes, CORS Setup Practical Capstone: Developing a Secured E-Commerce REST API Engine with DRF & JWT"
+      },
+      {
+        "title": "Module 03\r\n              PostgreSQL Integration, Celery Background Tasks & Deployment\r\n               2 Weeks",
+        "content": "Main Topic 1: PostgreSQL & Async Celery — Connecting PostgreSQL, Asynchronous Email Sending with Celery & Redis Queue Main Topic 2: Production Hosting (Gunicorn & Nginx) — Static File Handling (WhiteNoise/S3), Gunicorn WSGI Server, Docker Containerization Practical Capstone: Deploying a Production Django Web App with PostgreSQL & Gunicorn on AWS"
+      }
+    ]
+  },
+  {
+    "slug": "dotnet-course",
+    "rawSlug": "dotnet",
+    "name": ".NET ASP.NET & C# Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/dotnet.webp",
+    "overview": "Learn enterprise software development with the .NET Developer Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This job-oriented training program helps students, freshers, and working professionals master C# programming, ASP.NET development, .NET Core, and SQL Server while building real-world web applications used in modern software companies.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              C# 12 Programming & .NET 8 Core Architecture\r\n               2 Weeks",
+        "content": "Main Topic 1: C# OOP & Type System — Classes, Interfaces, Inheritance, Delegates, Events, LINQ & Lambda Expressions Main Topic 2: Memory & Async Programming — Garbage Collection, Async/Await Pattern, Multithreading & Tasks Practical Capstone: Building a High-Performance Console Banking Engine in C#"
+      },
+      {
+        "title": "Module 02\r\n              ASP.NET Core MVC, Razor Pages & Dependency Injection\r\n               3 Weeks",
+        "content": "Main Topic 1: MVC Architecture & Routing — Controllers, Models, Razor Views, Tag Helpers, Custom Validation Main Topic 2: Dependency Injection & Middleware — Built-in IoC Container, Custom Middleware Pipelines, Configuration & AppSettings Practical Capstone: Developing an Enterprise Portal with ASP.NET Core MVC"
+      },
+      {
+        "title": "Module 03\r\n              Entity Framework Core (EF Core), SQL Server & Web API\r\n               3 Weeks",
+        "content": "Main Topic 1: Entity Framework Core ORM — Code-First Migrations, DB-First Mappings, DbContext, LINQ Queries to SQL Server Main Topic 2: RESTful Web API & JWT Auth — Swagger UI, ASP.NET Core Identity, JWT Bearer Token Security, CORS Practical Capstone: Deploying a Secure Microservice REST API with EF Core & Azure Cloud"
+      },
+      {
+        "title": "Module 07\r\n              Real-World Application Development - Part 1\r\n               1-2 Weeks",
+        "content": "Building a complete ASP.NET web application User authentication and login systems Implementing role-based access control RESTful API development using ASP.NET"
+      },
+      {
+        "title": "Module 08\r\n              Real-World Application Development - Part 2\r\n               1-2 Weeks",
+        "content": "Version control with Git and GitHub Code optimization and debugging Application testing and deployment Final project development and code review"
+      }
+    ]
+  },
+  {
+    "slug": "dsa-course",
+    "rawSlug": "dsa",
+    "name": "Best Data Structures & Algorithms (DSA) Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/c-cpp.webp",
+    "overview": "Master Arrays, Linked Lists, Stacks, Queues, Binary Trees, Graphs, Greedy Algorithms, Dynamic Programming (DP) & LeetCode Problem Solving in C++ / Java / Python at SSSAM Academy, Sector 14, Gurugram. Clear product company coding rounds.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Big-O Time Complexity, Linear Data Structures & Recursion\r\n               3 Weeks",
+        "content": "Main Topic 1: Complexity & Array Techniques — Big-O Notation, Space Complexity, Two-Pointer Technique, Sliding Window, Prefix Sum Main Topic 2: Linked Lists, Stacks & Queues — Singly/Doubly Linked Lists, Monotonic Stack, Queue Implementation, Recursion & Backtracking Practical Capstone: Solving 50+ LeetCode Medium Problems on Arrays, Linked Lists & Sliding Window"
+      },
+      {
+        "title": "Module 02\r\n              Non-Linear Data Structures: Trees, Binary Search Trees & Heaps\r\n               3 Weeks",
+        "content": "Main Topic 1: Binary Trees & BST Traversal — Inorder, Preorder, Postorder Traversals, Level Order (BFS), BST Insertion/Deletion, LCA Main Topic 2: Heaps, Priority Queues & Hashing — Min Heap / Max Heap Construction, Heap Sort, Hash Maps, Collision Handling Practical Capstone: Solving Tree Traversals & Top-K Frequent Elements Problems on LeetCode"
+      },
+      {
+        "title": "Module 03\r\n              Graphs (BFS/DFS), Greedy Algorithms & Dynamic Programming (DP)\r\n               4 Weeks",
+        "content": "Main Topic 1: Graph Algorithms — BFS, DFS, Topological Sort, Dijkstra Shortest Path, Disjoint Set Union (DSU) Main Topic 2: Dynamic Programming & Greedy — Memoization vs Tabulation, 0/1 Knapsack, Longest Common Subsequence (LCS), Kadane's Algorithm Practical Capstone: Mock Technical Coding Interviews & timed LeetCode Hard Problem Sprints"
+      }
+    ]
+  },
+  {
+    "slug": "ethical-hacking-course",
+    "rawSlug": "ethical-hacking",
+    "name": "Ethical Hacking Cyber Security Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ethical-hacking.webp",
+    "overview": "Learn cyber security with the Ethical Hacking Course  at SSSAM Academy, a trusted computer institute  located in Old DLF, Sector 14. This practical program helps students, freshers, and professionals understand real-world cyber threats, network security, vulnerability assessment, and penetration testing techniques used by security professionals to protect modern digital systems.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Ethical Hacking Methodology, OSINT Reconnaissance & Footprinting\r\n               3 Weeks",
+        "content": "Main Topic 1: Information Gathering & Passive Recon — Shodan Search Engine, Maltego, Google Dorking, Subdomain Enumeration Main Topic 2: Active Network Reconnaissance — Nmap Port Scanning, Zenmap, Wireshark Traffic Capture & Nessus Scans Practical Capstone: Performing complete passive and active target reconnaissance on CTF lab servers"
+      },
+      {
+        "title": "Module 02\r\n              Metasploit Framework, System Exploitation & Privilege Escalation\r\n               3 Weeks",
+        "content": "Main Topic 1: System Hacking & Payload Crafting — MSFvenom, Reverse Shells, Meterpreter Sessions, Buffer Overflow Basics Main Topic 2: Post-Exploitation & Privilege Escalation — Linux/Windows Local Privilege Escalation, Password Hash Dumping & Cracking Practical Capstone: Penetration Testing and Root Privilege Escalation on VulnHub Targets"
+      },
+      {
+        "title": "Module 03\r\n              Web Application Pentesting (OWASP Top 10) & CEH v12 Preparation\r\n               3 Weeks",
+        "content": "Main Topic 1: OWASP Web Attacks — Burp Suite Pro, SQL Injection, Reflected/Stored XSS, CSRF, File Upload Vulnerabilities Main Topic 2: Wireless Security & CEH Certification — Aircrack-ng Suite, Evil Twin Attacks, CEH Exam Mock Tests & Report Generation Practical Capstone: Submitting a Professional VAPT Report for a simulated Corporate Client"
+      },
+      {
+        "title": "Module 06\r\n              System &amp; Web Application Security - Part 2\r\n               1-2 Weeks",
+        "content": "Cross-site scripting (XSS) Session hijacking concepts Vulnerability scanning tools Secure coding awareness"
+      },
+      {
+        "title": "Module 07\r\n              Penetration Testing &amp; Security Tools - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to penetration testing methodology Working with Kali Linux Metasploit framework basics Wireless network security testing"
+      },
+      {
+        "title": "Module 08\r\n              Penetration Testing &amp; Security Tools - Part 2\r\n               1-2 Weeks",
+        "content": "Password auditing tools Vulnerability assessment reports Security testing documentation Final cyber security lab project"
+      }
+    ]
+  },
+  {
+    "slug": "flutter-app-development-course",
+    "rawSlug": "flutter-app-development",
+    "name": "Best Flutter & Dart Mobile App Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/fullstack.webp",
+    "overview": "Build Cross-Platform iOS & Android Mobile Apps using Dart 3, Flutter Material 3 Widgets, BLoC / Provider State Management, REST APIs, Firebase Auth & Database at SSSAM Academy, Sector 14, Gurugram. Live app projects & placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Dart 3 Language, Flutter Material 3 UI & Widget Tree\r\n               2 Weeks",
+        "content": "Main Topic 1: Dart 3 Core Syntax & Null Safety — OOP Classes, Mixins, Async/Await, Futures, Sound Null Safety Main Topic 2: Flutter Widgets & Layouts — Container, Row/Column, ListView, GridView, Material 3 Themes & Custom Styling Practical Capstone: Building a Responsive Cross-Platform Food Delivery App UI"
+      },
+      {
+        "title": "Module 02\r\n              State Management (Provider/BLoC), Navigation & REST APIs\r\n               3 Weeks",
+        "content": "Main Topic 1: State Management Patterns — Provider, Riverpod, BLoC (Business Logic Component) Architecture Main Topic 2: Navigator 2.0 & REST HTTP Integration — Named Routes, Dio / Http Package, JSON Serialization & SharedPreferences Practical Capstone: Developing a Full Weather Forecast App with BLoC State & OpenWeather API"
+      },
+      {
+        "title": "Module 03\r\n              Firebase Cloud Integration, Push Notifications & App Publishing\r\n               3 Weeks",
+        "content": "Main Topic 1: Firebase Auth & Firestore DB — Google/Email Authentication, Cloud Firestore Real-time DB, Firebase Storage Main Topic 2: Push Notifications & Deployment — Firebase Cloud Messaging (FCM), App Signing, Building APK/IPA, Play Store & App Store Publishing Practical Capstone: Publishing a Production E-Commerce Flutter App to Google Play Store"
+      }
+    ]
+  },
+  {
+    "slug": "fullstack-course",
+    "rawSlug": "fullstack",
+    "name": "Best Full Stack MERN | Job Oriented Web Development Course",
+    "category": "Programming & Web Development",
+    "duration": "6 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/fullstack.webp",
+    "overview": "Learn React.js, Node.js, Express, MongoDB, REST APIs and full web application development at SSSAM Academy, a trusted computer institute  located in Old DLF, Sector 14, Haryana. Our practical training includes live projects, portfolio building, certification, and interview preparation to help you become job-ready.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Modern Frontend Web Development (HTML5, CSS3, ES6+ JS & Flex/Grid)\r\n               3 Weeks",
+        "content": "Main Topic 1: Semantic HTML5 & Responsive CSS3 — Flexbox, CSS Grid, Media Queries, Mobile-first Layouts, Glassmorphism Main Topic 2: ES6+ JavaScript & DOM Manipulation — Arrow functions, Promises, Async/Await, Fetch API, Event Delegation Practical Capstone: Building a fully responsive SaaS Landing Page & Interactive Dashboard UI"
+      },
+      {
+        "title": "Module 02\r\n              Frontend Single Page Applications with React.js 19\r\n               3 Weeks",
+        "content": "Main Topic 1: React Architecture & Hooks — Components, JSX, Props, State, `useState`, `useEffect`, `useContext`, Custom Hooks Main Topic 2: Client-side Routing & State Management — React Router v6, Redux Toolkit, Context API, Axios Interceptors Practical Capstone: Dynamic E-Commerce Product Catalog with Cart Management in React"
+      },
+      {
+        "title": "Module 03\r\n              Backend Architecture with Node.js & Express.js\r\n               2-3 Weeks",
+        "content": "Main Topic 1: Server-Side Node.js & Event Loop — Event-driven architecture, NPM packages, FS module, Streams Main Topic 2: RESTful Web Service Engineering — Express Routing, Middleware pipeline, Error Handlers, CORS, Rate Limiting Practical Capstone: Developing a secure scalable REST API back-end for blogging & user accounts"
+      },
+      {
+        "title": "Module 04\r\n              NoSQL Database Engineering with MongoDB & Mongoose ORM\r\n               2 Weeks",
+        "content": "Main Topic 1: MongoDB NoSQL Modeling — BSON documents, Collections, Indexing, Aggregation Framework Main Topic 2: Mongoose ORM & Schema Validation — Models, Virtuals, Middleware hooks, Population (`.populate()`) Practical Capstone: Designing a multi-tenant relational MongoDB schema for enterprise apps"
+      },
+      {
+        "title": "Module 05\r\n              JWT Authentication, Security & Production Cloud Deployment\r\n               2-3 Weeks",
+        "content": "Main Topic 1: User Security & Authorization — Password Hashing with Bcrypt, JWT Bearer Tokens, Cookie Sessions Main Topic 2: Deployment & DevOps Tools — Git/GitHub workflow, Render/Vercel hosting, AWS S3 image storage Practical Capstone: Production-Ready Full Stack MERN Application Deployed on Live Cloud Server"
+      },
+      {
+        "title": "Module 09\r\n              Authentication, APIs and Full Stack Integration - Part 1\r\n               1-2 Weeks",
+        "content": "User authentication with JWT and secure login systems Connecting React frontend with backend APIs Role-based access and protected routes"
+      }
+    ]
+  },
+  {
+    "slug": "game-development-course",
+    "rawSlug": "game-development",
+    "name": "Best Unity 3D & C# Game Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/game-dev.webp",
+    "overview": "Build 2D & 3D games using Unity Game Engine, C# Object-Oriented Scripting, Physics Rigidbodies, Particle Systems, Mobile UI Canvas, Animator Controllers & Google Play / App Store Publishing at SSSAM Academy, Sector 14, Gurugram.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Unity Editor, C# OOP Scripting & 2D Game Mechanics\r\n               3 Weeks",
+        "content": "Main Topic 1: Unity Editor Workflow & C# Basics — GameObjects, Components, Scenes, Prefabs, C# Classes, Variables, Input System, MonoBehaviour Events Main Topic 2: 2D Game Core Mechanics — Sprites, Tilemaps, Rigidbody2D Physics, Colliders, Coroutines, Animator State Machines Practical Capstone: Building a Complete 2D Side-Scrolling Platformer Game with Enemy AI"
+      },
+      {
+        "title": "Module 02\r\n              3D Game Development, Lighting, Shaders & VFX Particles\r\n               3 Weeks",
+        "content": "Main Topic 1: 3D World Design & Camera — 3D Terrain Generation, Mesh Colliders, Third-Person Character Controller, Cinemachine Camera Main Topic 2: Lighting, Shaders & Particle FX — Global Illumination, Universal Render Pipeline (URP), Shader Graph, VFX Particle Explosions Practical Capstone: Developing a 3D Third-Person Action Shooter with Visual Effects & Enemy Pathfinding (NavMesh)"
+      },
+      {
+        "title": "Module 03\r\n              Mobile Game UI, Monetization & Google Play Publishing\r\n               2 Weeks",
+        "content": "Main Topic 1: Mobile UI Canvas & Touch Controls — Unity Canvas System, Mobile Joystick Controls, Game Menus, Health Bars & HUD Elements Main Topic 2: AdMob Monetization & Publishing — Unity Ads & Google AdMob Integration, In-App Purchases, Android Build Settings & Play Store Submission Practical Capstone: Publishing a Monetized Mobile Hyper-Casual Game to Google Play Store"
+      }
+    ]
+  },
+  {
+    "slug": "gcp-cloud-course",
+    "rawSlug": "gcp-cloud",
+    "name": "Best Google Cloud Platform (GCP) Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/gcp.webp",
+    "overview": "Master Compute Engine, BigQuery Data Warehouse, Google Kubernetes Engine (GKE), Cloud Run, Cloud Storage, VPC & GCP Associate Cloud Engineer Certification at SSSAM Academy, Sector 14, Gurugram. Live cloud labs & 100% placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              GCP Resource Hierarchy, IAM & Compute Engine VMs\r\n               2 Weeks",
+        "content": "Main Topic 1: GCP Resource Structure & IAM — Organization, Folders, Projects, Service Accounts, IAM Roles (Primitive, Predefined, Custom) Main Topic 2: Compute Engine & Cloud Storage — VM Instances, Machine Types, Instance Groups, Cloud Storage Buckets, Lifecycle Rules Practical Capstone: Provisioning Auto-Scaling Compute Engine Instance Groups with Cloud Load Balancing"
+      },
+      {
+        "title": "Module 02\r\n              Google Kubernetes Engine (GKE), Cloud Run & BigQuery Analytics\r\n               3 Weeks",
+        "content": "Main Topic 1: GKE & Serverless Cloud Run — Managed Kubernetes Clusters, Pod Deployments, Serverless Container Execution on Cloud Run Main Topic 2: BigQuery Data Warehouse & Pub/Sub — Serverless SQL Analytics, Partitioned Tables, Cloud Pub/Sub Messaging Engine Practical Capstone: Running BigQuery Analytical Queries & Deploying Microservices on GKE"
+      },
+      {
+        "title": "Module 03\r\n              GCP Networking (VPC), Cloud Monitoring & ACE Certification\r\n               3 Weeks",
+        "content": "Main Topic 1: Virtual Private Cloud (VPC) & Firewalls — VPC Networks, Subnets, Firewall Rules, Cloud VPN, Shared VPC Architecture Main Topic 2: Cloud Operations & Certification — Cloud Monitoring, Cloud Logging, gcloud CLI Commands & Associate Cloud Engineer Exam Review Practical Capstone: Building a Secure Multi-Subnet Custom VPC Network with Firewall Rule Policy Enforcement"
+      }
+    ]
+  },
+  {
+    "slug": "genai-course",
+    "rawSlug": "genai",
+    "name": "Best Generative AI & LLM Engineering Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ai-ml.webp",
+    "overview": "Build Enterprise Generative AI Applications using LangChain, RAG Architecture, OpenAI GPT APIs, Vector Databases (Pinecone/FAISS), Llama 3 & Model Fine-Tuning at SSSAM Academy, Sector 14, Gurugram. Hands-on AI projects & career support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              LLM Architecture, OpenAI API, Prompt Engineering & Embeddings\r\n               3 Weeks",
+        "content": "Main Topic 1: Transformer Models & APIs — Self-Attention Mechanism, GPT-4o / Claude 3 APIs, Tokenization, System vs User Prompts Main Topic 2: Prompt Engineering & Text Embeddings — Few-Shot Prompting, Chain-of-Thought (CoT), OpenAI Embeddings (`text-embedding-3`) Practical Capstone: Developing an AI Customer Support Assistant with OpenAI Function Calling"
+      },
+      {
+        "title": "Module 02\r\n              LangChain Framework, Vector Databases & RAG Architecture\r\n               4 Weeks",
+        "content": "Main Topic 1: LangChain Chains & Agents — LCEL Expression Language, Document Loaders, Text Splitters, Custom AI Agent Tools Main Topic 2: Vector DBs & RAG Pipelines — Pinecone, ChromaDB, FAISS, Semantic Similarity Search, Re-Ranking (Cohere) Practical Capstone: Building an Enterprise Document Q&A Search Engine with LangChain & Pinecone"
+      },
+      {
+        "title": "Module 03\r\n              Open-Source LLMs (Llama 3), LoRA Fine-Tuning & AI Deployment\r\n               3 Weeks",
+        "content": "Main Topic 1: Open-Source Models & Fine-Tuning — Llama 3, Mistral, QLoRA Parameter-Efficient Fine-Tuning (PEFT), Hugging Face Transformers Main Topic 2: AI App Deployment & Guardrails — Streamlit / Chainlit Web Interfaces, NeMo Guardrails, vLLM / Ollama Local Hosting Practical Capstone: Fine-Tuning a Custom Medical LLM & Deploying as a Web Chat Application"
+      }
+    ]
+  },
+  {
+    "slug": "google-ads-course",
+    "rawSlug": "google-ads",
+    "name": "Google Ads PPC & Paid Advertising Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/google-ads.webp",
+    "overview": "Learn digital advertising with the Google Ads Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This job-oriented training program helps students, freshers, and professionals understand how to create, manage, and optimize Google Ads campaigns used by businesses to generate leads, traffic, and sales.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Google Search Ads, Keyword Match Types & Ad Rank Optimization\r\n               2 Weeks",
+        "content": "Main Topic 1: Campaign Structures & Match Types — Exact Match, Phrase Match, Broad Match, Negative Keyword Lists Main Topic 2: Ad Rank & Quality Score Factors — Expected CTR, Ad Relevance, Landing Page Experience, Assets/Extensions Practical Capstone: Building a Lead-Generation Search Ad Campaign for Local Services"
+      },
+      {
+        "title": "Module 02\r\n              Performance Max, Display Network, YouTube & Smart Bidding\r\n               2 Weeks",
+        "content": "Main Topic 1: Performance Max (PMax) Campaigns — Asset Groups, Audience Signals, Placement Exclusions, Shopping Feed Main Topic 2: Automated Smart Bidding — Target CPA, Target ROAS, Maximize Conversions vs Manual CPC Practical Capstone: Setting up YouTube Video Ads & Retargeting Audiences in Google Ads"
+      },
+      {
+        "title": "Module 03\r\n              Google Tag Manager (GTM), GA4 Conversion Tracking & ROI Audits\r\n               2 Weeks",
+        "content": "Main Topic 1: Conversion Tracking with GTM — Triggering Form Submissions, Button Clicks, Dynamic Values, Enhanced Conversions Main Topic 2: Campaign Audit & Optimization — A/B Split Testing, Search Terms Report Mining, Budget Allocation Practical Capstone: Performing a Live PPC Account Audit with Data Studio ROI Reports"
+      },
+      {
+        "title": "Module 06\r\n              Display Ads, Video Ads & Audience Targeting - Part 2\r\n               1-2 Weeks",
+        "content": "Custom audiences and intent-based targeting Placement targeting for display ads Ad creatives and visual ad formats Campaign performance monitoring"
+      },
+      {
+        "title": "Module 07\r\n              Campaign Optimization & Performance Tracking - Part 1\r\n               1-2 Weeks",
+        "content": "Understanding impressions, clicks, CTR, and conversions Conversion tracking setup Google Analytics integration A/B testing for ads and landing pages"
+      },
+      {
+        "title": "Module 08\r\n              Campaign Optimization & Performance Tracking - Part 2\r\n               1-2 Weeks",
+        "content": "Budget optimization and bid adjustments Improving ROI and reducing ad spend waste Reporting and campaign analysis Final campaign project and presentation"
+      }
+    ]
+  },
+  {
+    "slug": "graphic-design-course",
+    "rawSlug": "graphic-design",
+    "name": "Graphic Design Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/graphic-design.webp",
+    "overview": "Start your creative career with the Graphic Design Course at SSSAM Academy, a trusted computer institute . Located near Old DLF, Sector 14, Gurugram, Haryana, this practical training program helps students learn professional tools like Adobe Photoshop, Illustrator, and modern design techniques used in digital marketing, branding, and visual communication.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Design Theory, Color Psychology, Typography & Layout Principles\r\n               2 Weeks",
+        "content": "Main Topic 1: Visual Communication & Color Theory — CMYK vs RGB, Color Wheels, Contrast, Palette Harmonization Main Topic 2: Typography & Grid Systems — Font Pairing, Kerning, Leading, Tracking, Hierarchy & Layout Composition Practical Capstone: Creating Brand Guidelines & Identity Style Guides"
+      },
+      {
+        "title": "Module 02\r\n              Adobe Photoshop (Raster Editing, Retouching & Social Ad Creatives)\r\n               3 Weeks",
+        "content": "Main Topic 1: Photo Manipulation & Layer Masking — Pen Tool Selection, Smart Objects, Frequency Separation Photo Retouching Main Topic 2: Commercial Banner & Social Ad Design — Designing Posters, Instagram Posts, Banners & YouTube Thumbnails Practical Capstone: Designing a High-Converting Social Media Ad Campaign Suite"
+      },
+      {
+        "title": "Module 03\r\n              Adobe Illustrator (Vector Design, Logos & Print Collateral)\r\n               3 Weeks",
+        "content": "Main Topic 1: Vector Art & Logo Engineering — Pathfinder Tool, Pen Tool Mastery, Iconography, Vector Tracing Main Topic 2: Print Media Layouts — Business Cards, Brochures, Flex Banners, Packaging Design & Bleed/Crop Marks Practical Capstone: Designing an End-to-End Corporate Brand & Product Packaging Suite"
+      },
+      {
+        "title": "Module 04\r\n              Figma UI/UX Design & Behance Design Portfolio Building\r\n               2 Weeks",
+        "content": "Main Topic 1: Figma UI Prototyping — Frames, Auto-Layout, Components, Design Systems, Mobile App Wireframing Main Topic 2: Portfolio Presentation — Publishing Portfolios on Behance & Dribbble for Client Freelancing Practical Capstone: Launching a Behance Design Portfolio with 5 Real Client Case Studies"
+      },
+      {
+        "title": "Module 06\r\n              Adobe Illustrator & Vector Design - Part 2\r\n               1-2 Weeks",
+        "content": "Typography and text design Working with paths and pen tool Branding elements and design assets Preparing vector files for print"
+      },
+      {
+        "title": "Module 07\r\n              Real-World Projects & Portfolio Development - Part 1\r\n               1-2 Weeks",
+        "content": "Logo design project Social media creative design Business poster and flyer design Brand identity design project"
+      }
+    ]
+  },
+  {
+    "slug": "hr-analytics-course",
+    "rawSlug": "hr-analytics",
+    "name": "Best HR Analytics & Corporate Payroll Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/mis.webp",
+    "overview": "Master HR Metrics, Employee Attrition Analytics, Corporate Statutory Compliance (PF, ESI, Gratuity, TDS), Advanced Excel HR Dashboards & Power BI at SSSAM Academy, Sector 14, Gurugram. Live HR datasets & placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Corporate Payroll Structuring & Statutory Labor Laws (PF/ESI/TDS)\r\n               3 Weeks",
+        "content": "Main Topic 1: Salary Component Structuring — Basic, HRA, Special Allowance, CTC Breakdown, Attendance & LOP Calculations Main Topic 2: Statutory Compliance Regulations — Provident Fund (PF), Employee State Insurance (ESI), Gratuity Act, Professional Tax, TDS Slabs Practical Capstone: Generating Monthly Automated Employee Salary Slips & ECR PF Filing Sheets"
+      },
+      {
+        "title": "Module 02\r\n              HR Metrics, Talent Acquisition & Attrition Analysis\r\n               3 Weeks",
+        "content": "Main Topic 1: Recruitment & Retention Metrics — Cost-per-Hire, Time-to-Fill, Offer Acceptance Rate, Employee Net Promoter Score (eNPS) Main Topic 2: Attrition & Absence Predictive Modeling — Turnover Rate Calculation, Early Exit Analysis, Predictive Churn Analysis Practical Capstone: Building an Executive Employee Attrition & Talent Acquisition Tracker"
+      },
+      {
+        "title": "Module 03\r\n              Power BI HR Dashboards & HRIS System Automation\r\n               2 Weeks",
+        "content": "Main Topic 1: Power BI People Analytics — Interactive Headcount Visuals, Diversity & Inclusion Ratios, Performance Appraisal Dashboards Main Topic 2: HRIS Systems & Automation — Introduction to Darwinbox, Keka, Zoho People & Excel Macro HR Workflows Practical Capstone: Publishing an Interactive Executive HR Leadership Dashboard in Power BI"
+      }
+    ]
+  },
+  {
+    "slug": "html-css-course",
+    "rawSlug": "html-css",
+    "name": "HTML & CSS Web Development Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/html-css.webp",
+    "overview": "Learn front-end web development with the HTML &amp; CSS Foundations Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This beginner-friendly program helps students, freshers, and professionals master semantic HTML5, modern CSS styling, and responsive website layouts used in real industry projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Semantic HTML5 Markup, SEO Structure & Accessibility\r\n               2 Weeks",
+        "content": "Main Topic 1: Semantic HTML5 Elements — ` `, ` `, ` `, ` `, ` `, ` `, Meta Tags Main Topic 2: Web Forms & Accessibility — Native HTML Form Validation, ARIA Attributes, Audio/Video Media Tags Practical Capstone: Coding a Clean SEO-Optimized Web Page Wireframe"
+      },
+      {
+        "title": "Module 02\r\n              CSS3 Styling, Box Model, Flexbox & Grid Layout Systems\r\n               3 Weeks",
+        "content": "Main Topic 1: Box Model & Positioning — Padding, Margin, Borders, Relative, Absolute, Fixed & Sticky Positioning Main Topic 2: Modern Layout Systems (Flexbox & CSS Grid) — Align-items, Justify-content, Grid Template Columns, Auto-fit/fill Practical Capstone: Building a Complex Multi-Column E-Commerce Layout"
+      },
+      {
+        "title": "Module 03\r\n              Mobile-First Responsive Web Design & CSS Animations\r\n               2 Weeks",
+        "content": "Main Topic 1: Media Queries & Breakpoints — Mobile, Tablet & Desktop Viewports, Fluid Typography (`clamp()`) Main Topic 2: Micro-Animations & Glassmorphism — Keyframes, Transitions, Transforms (2D/3D), Backdrop Blur Filters Practical Capstone: Building a Stunning Animated Responsive Agency Website"
+      },
+      {
+        "title": "Module 06\r\n              Responsive Design &amp; Modern Layouts - Part 2\r\n               1-2 Weeks",
+        "content": "Responsive images and videos Viewport units and responsive typography Cross-browser compatibility CSS frameworks overview (Bootstrap basics)"
+      },
+      {
+        "title": "Module 07\r\n              Real-World Projects &amp; Portfolio Building - Part 1\r\n               1-2 Weeks",
+        "content": "Personal portfolio website creation Business landing page design Blog layout with CSS Grid E-commerce product page"
+      },
+      {
+        "title": "Module 08\r\n              Real-World Projects &amp; Portfolio Building - Part 2\r\n               1-2 Weeks",
+        "content": "Responsive navigation menu GitHub deployment and version control Code optimization and performance Final project presentation and code review"
+      }
+    ]
+  },
+  {
+    "slug": "java-fullstack-course",
+    "rawSlug": "java-fullstack",
+    "name": "Java Full Stack Course",
+    "category": "Programming & Web Development",
+    "duration": "6 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/java-fullstack.webp",
+    "overview": "Learn professional web application development with the Java Full Stack Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This career-focused program helps students, freshers, and working professionals master Java programming, backend development with Spring Boot, modern frontend frameworks, and database management used in real industry projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Core Java Programming & Object-Oriented Programming (OOP)\r\n               3 Weeks",
+        "content": "Main Topic 1: Java 21 LTS Syntax & JVM Architecture — Variables, Data Types, Control Flow Loops, Methods, JVM/JRE/JDK Memory Model Main Topic 2: OOP Pillars & Clean Architecture — Encapsulation, Inheritance, Polymorphism, Abstraction, Interfaces & Abstract Classes Sub-topic: Strings & Exception Handling — StringBuilder, Custom Exceptions, Try-Catch-Finally, Resource Management Practical Capstone: Building a console-based Banking & Account Management Application"
+      },
+      {
+        "title": "Module 02\r\n              Advanced Java Collections, Streams API & Multithreading\r\n               2-3 Weeks",
+        "content": "Main Topic 1: Java Collections Framework — ArrayList, LinkedList, HashSet, HashMap, TreeMap, Iterators, Generics Main Topic 2: Streams API & Functional Programming — Lambda Expressions, Stream filter/map/reduce, Optional Class Sub-topic: Multithreading & Concurrency — Thread lifecycle, Runnable interface, Synchronization, Executors & Thread Pools Practical Capstone: Asynchronous batch processing system for high-volume logs"
+      },
+      {
+        "title": "Module 03\r\n              Database Engineering with MySQL & Hibernate ORM (JPA)\r\n               2 Weeks",
+        "content": "Main Topic 1: Relational Database Modeling in MySQL — Table Normalization, Primary/Foreign Keys, ACID Properties, Complex SQL Joins Main Topic 2: Hibernate ORM & Java Persistence API — Entity Mappings (@OneToMany, @ManyToMany), HQL, JPQL Queries Sub-topic: Transaction Management — Spring Data JPA Repositories, Cascading, Lazy Loading & Database Indexing Practical Capstone: Designing an enterprise-grade MySQL schema with Hibernate JPA mapping"
+      },
+      {
+        "title": "Module 04\r\n              Spring Boot Microservices & Secure REST API Development\r\n               3 Weeks",
+        "content": "Main Topic 1: Spring Core & Spring Boot Architecture — Dependency Injection (DI), Inversion of Control (IoC), Spring MVC Main Topic 2: RESTful API Engineering — @RestController, HTTP Methods (GET, POST, PUT, DELETE), Request DTOs Sub-topic: Spring Security & JWT Authentication — Role-based authorization, JWT Token Generation & API Protection Practical Capstone: Building a production-ready E-Commerce Backend Microservice"
+      },
+      {
+        "title": "Module 05\r\n              Modern Frontend Integration with React.js & Cloud Deployment (AWS & Docker)\r\n               2-3 Weeks",
+        "content": "Main Topic 1: React.js Frontend Integration — Components, Hooks (useState, useEffect), Axios API Interceptors, React Router Main Topic 2: DevOps, Docker & Cloud Deployment — Git version control, Docker containers, AWS EC2 & RDS cloud deployment Practical Capstone: Deploying Full Stack Java Application (React + Spring Boot + MySQL) to AWS Cloud"
+      },
+      {
+        "title": "Module 09\r\n              Full Stack Projects & Deployment - Part 1\r\n               1-2 Weeks",
+        "content": "Building full stack web applications Connecting frontend and backend APIs Authentication and user management systems Version control using Git and GitHub"
+      }
+    ]
+  },
+  {
+    "slug": "java-programming-course",
+    "rawSlug": "java-programming",
+    "name": "Java Programming Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/java.webp",
+    "overview": "Start your software development journey with practical training at SSSAM Academy, a trusted computer institute . This beginner-friendly Java Programming Course is conducted near Old DLF, Sector 14, Gurugram, Haryana, and helps you master Core Java, object- oriented programming concepts, and real-world coding practices used in modern software development.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Java 21 Fundamentals, JDK Setup & Control Structures\r\n               2 Weeks",
+        "content": "Main Topic 1: Java Ecosystem & Syntax — JVM, JRE, JDK 21 Setup, Bytecode Execution, Datatypes, Operators Main Topic 2: Control Logic & Arrays — IF-ELSE, Enhanced Switch Expressions, Loops, Scanner Class, 1D & 2D Arrays Practical Capstone: Building a Command-Line Financial Transaction Console Application"
+      },
+      {
+        "title": "Module 02\r\n              Object-Oriented Programming (OOP) & Exception Architecture\r\n               3 Weeks",
+        "content": "Main Topic 1: Core OOP Pillars — Encapsulation, Single/Multilevel Inheritance, Method Overriding, Abstract Classes, Interfaces Main Topic 2: Exception Handling & Packages — Try-Catch-Finally, Custom Exceptions, Java Packages & Access Modifiers Practical Capstone: Object-Oriented Banking Management System with Custom Exceptions"
+      },
+      {
+        "title": "Module 03\r\n              Java Collections Framework, Streams API & Multithreading\r\n               3 Weeks",
+        "content": "Main Topic 1: Collections Framework & Generics — ArrayList, LinkedList, HashSet, HashMap, TreeMap, Generics Main Topic 2: Streams API & Concurrency — Functional Interfaces, Lambda Expressions, Stream Operations (`filter`, `map`, `collect`), Multithreading Practical Capstone: Building a Multi-Threaded Order Processing Engine in Java"
+      },
+      {
+        "title": "Module 07\r\n              Database Connectivity &amp; Practical Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to JDBC (Java Database Connectivity) Connecting Java applications with databases Performing CRUD operations Handling database queries"
+      },
+      {
+        "title": "Module 08\r\n              Database Connectivity &amp; Practical Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Mini project development using Java Real-world programming exercises Code optimization and debugging Final project presentation and review"
+      }
+    ]
+  },
+  {
+    "slug": "linux-course",
+    "rawSlug": "linux",
+    "name": "Linux Administration Course",
+    "category": "Cloud & Cyber Security",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/linux.webp",
+    "overview": "Start your career in system administration with practical training at SSSAM Academy, a trusted computer institute . This Linux Administration Course is delivered near Old DLF, Sector 14, Gurugram, Haryana and helps you master Linux commands, server management, system configuration, shell scripting, and networking fundamentals used in modern IT infrastructure and cloud environments.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Linux CLI Fundamentals, File Systems & Vim Editor\r\n               2 Weeks",
+        "content": "Main Topic 1: Linux Directory Hierarchy — FHS (`/etc`, `/var`, `/usr`, `/proc`), Navigational Commands (`cd`, `ls -la`, `find`, `grep`) Main Topic 2: File Permissions & Vim Mastery — `chmod`, `chown`, `chgrp`, Octal Permissions, Vim Navigation & Commands Practical Capstone: Configuring File System Permissions for Multi-Tenant Enterprise Users"
+      },
+      {
+        "title": "Module 02\r\n              User Management, Systemd Services, Shell Scripting & Storage\r\n               3 Weeks",
+        "content": "Main Topic 1: User Admin & Systemd — `useradd`, Sudoers, Systemd Service Unit Files (`systemctl`, `journalctl`) Main Topic 2: Bash Shell Scripting & Storage — Automating Backups with Cron, LVM Partitioning (`fdisk`, `pvcreate`, `vgextend`) Practical Capstone: Building an Automated Daily System Health Audit Bash Script"
+      },
+      {
+        "title": "Module 03\r\n              Linux Network Administration, SSH Hardening & RHCSA Exam Prep\r\n               3 Weeks",
+        "content": "Main Topic 1: Network & Firewall Config — mcli`, IP Addressing, Firewalld Rules, SELinux Policies & SSH Key Hardening Main Topic 2: Web Server Stack & RHCSA Prep — Nginx / Apache Deployment, SSL Certificates, RHCSA Mock Lab Exams Practical Capstone: Deploying a Hardened Linux Enterprise Production Server with Nginx & SSL"
+      },
+      {
+        "title": "Module 06\r\n              Linux Networking &amp; Server Configuration - Part 2\r\n               1-2 Weeks",
+        "content": "DNS and network troubleshooting Firewall configuration and security basics Managing system services Server monitoring and maintenance"
+      },
+      {
+        "title": "Module 07\r\n              Shell Scripting &amp; Automation Basics - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to shell scripting Writing basic bash scripts Variables, loops, and conditions Automating system administration tasks"
+      },
+      {
+        "title": "Module 08\r\n              Shell Scripting &amp; Automation Basics - Part 2\r\n               1-2 Weeks",
+        "content": "Scheduling tasks using cron jobs Script debugging and execution Automating backup and monitoring tasks Final Linux administration lab exercises"
+      }
+    ]
+  },
+  {
+    "slug": "mern-stack-course",
+    "rawSlug": "mern-stack",
+    "name": "Best MERN Stack Web Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/mern.webp",
+    "overview": "Master MongoDB NoSQL, Express.js Backend APIs, React 19 Single Page Apps, Node.js Runtime, Redux Toolkit, JWT Security & Cloud Deployment at SSSAM Academy, Sector 14, Gurugram. 100% practical full-stack projects & placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Frontend React 19, Redux Toolkit & Responsive UI Design\r\n               3 Weeks",
+        "content": "Main Topic 1: React 19 Components & Hooks — Functional Components, JSX, Custom Hooks, Context API, Dynamic Form Controls Main Topic 2: Redux Toolkit State Management — Global Store, Slices, Async Thunks, Axios API Integration & Toast Notifications Practical Capstone: Building a High-Performance E-Commerce User Interface in React 19"
+      },
+      {
+        "title": "Module 02\r\n              Backend Node.js, Express.js REST APIs & MongoDB Mongoose\r\n               4 Weeks",
+        "content": "Main Topic 1: Express RESTful API Endpoints — Router Architecture, Custom Middlewares, Error Controllers, File Uploads (Multer) Main Topic 2: MongoDB Atlas & Mongoose Schemas — Document Schemas, Validation, Indexing, Aggregation Framework & Populating Relations Practical Capstone: Developing a Scalable Multi-Vendor Backend API with Express & MongoDB"
+      },
+      {
+        "title": "Module 03\r\n              JWT Auth, Payment Gateways (Razorpay/Stripe) & Cloud Deployment\r\n               3 Weeks",
+        "content": "Main Topic 1: Authentication & Payment Integration — JWT Tokens, HttpOnly Cookies, Password Encryption (Bcrypt), Razorpay Payment Gateway API Main Topic 2: CI/CD Cloud Deployment — Deploying React on Vercel/Netlify, Node Express Server on AWS EC2 / Render & PM2 Practical Capstone: Launching a Complete Production MERN Stack SaaS Application with Live Payment Gateway"
+      }
+    ]
+  },
+  {
+    "slug": "mis-course",
+    "rawSlug": "mis",
+    "name": "MIS Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/mis.webp",
+    "overview": "Start your career in business reporting and data management with the practical MIS Course at SSSAM Academy, a trusted computer institute . This beginner-friendly program is conducted near Old DLF, Sector 14, Gurugram, Haryana, and helps you master Advanced Excel, MIS reporting, data analysis, dashboards, and business data management used in real companies.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Advanced Excel MIS Functions, XLOOKUP & Data Validation\r\n               2 Weeks",
+        "content": "Main Topic 1: Dynamic Formulas & Text Processing — XLOOKUP, INDEX-MATCH, SUMIFS, COUNTIFS, AVERAGEIFS, TEXTJOIN Main Topic 2: Data Cleaning & Validation — Removing Duplicates, Text-to-Columns, Custom Dropdown Lists, Error Alert Rules Practical Capstone: Building a Corporate Employee MIS Data Entry & Validation Sheet"
+      },
+      {
+        "title": "Module 02\r\n              Executive MIS Dashboards, Pivot Tables & Power BI Reporting\r\n               3 Weeks",
+        "content": "Main Topic 1: Interactive KPI Dashboards — Pivot Tables, Slicers, Dynamic Timelines, Sparklines & Calculated Fields Main Topic 2: Power BI Business Intelligence — Connecting Power BI to Excel/SQL, DAX Measures, Interactive Visuals Practical Capstone: Automated Real-Time Executive Sales & Operations MIS Dashboard"
+      },
+      {
+        "title": "Module 03\r\n              VBA Macro Automation & SQL Database Reporting\r\n               3 Weeks",
+        "content": "Main Topic 1: VBA Code Automation — Recording Macros, Loops (For/Next, Do While), UserForms, Automated Email Sending Main Topic 2: SQL Querying for MIS — Extracting Business Data with SQL SELECT, GROUP BY & Joins into Excel Practical Capstone: One-Click Daily MIS Automated Report Generation & Email Dispatch Script"
+      },
+      {
+        "title": "Module 06\r\n              Dashboard Creation &amp; Data Visualization - Part 2\r\n               1-2 Weeks",
+        "content": "Dynamic reports using Pivot Tables Slicers and filters for dashboards Visual reporting for management Dashboard design best practices"
+      },
+      {
+        "title": "Module 07\r\n              Business Reporting &amp; Real MIS Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Sales performance reporting Inventory and operations reports Daily and monthly MIS reports Data consolidation from multiple sources"
+      },
+      {
+        "title": "Module 08\r\n              Business Reporting &amp; Real MIS Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Automating business reports Error ing and data accuracy Real corporate reporting scenarios Final MIS reporting project"
+      }
+    ]
+  },
+  {
+    "slug": "mongodb-course",
+    "rawSlug": "mongodb",
+    "name": "Best MongoDB NoSQL & Data Modeling Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/sql.webp",
+    "overview": "Master Document Database Design, Aggregation Pipelines, Mongoose Schemas, Index Optimization, Replica Sets, Sharding & MongoDB Atlas Cloud Deployment at SSSAM Academy, Sector 14, Gurugram. Practical database projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              NoSQL Principles, BSON Documents & MongoDB CRUD\r\n               2 Weeks",
+        "content": "Main Topic 1: Document Model vs Relational DBs — JSON/BSON Syntax, Collections, Embedded Documents vs References Main Topic 2: MongoDB Shell & CRUD Operations — `insertOne`, `find`, Operators (`$gt`, `$in`, `$regex`), `updateOne`, `$set`, `deleteOne` Practical Capstone: Designing & Querying a Flexible NoSQL E-Commerce Product Schema"
+      },
+      {
+        "title": "Module 02\r\n              Aggregation Framework, Indexes & Data Modeling Patterns\r\n               3 Weeks",
+        "content": "Main Topic 1: Aggregation Pipeline Stages — `$match`, `$group`, `$project`, `$lookup` (Joins), `$unwind`, `$sort` Main Topic 2: Indexing & Data Modeling — Single/Compound Indexes, Text Indexes, Geospatial (`2dsphere`), Schema Design Patterns Practical Capstone: Building Real-Time Analytics Aggregation Pipelines for Social Media Feed Data"
+      },
+      {
+        "title": "Module 03\r\n              Replica Sets, Sharded Clusters & MongoDB Atlas Cloud\r\n               2 Weeks",
+        "content": "Main Topic 1: High Availability & Sharding — Primary/Secondary Nodes, Oplog, Automatic Failover, Shard Keys & Horizontal Scaling Main Topic 2: MongoDB Atlas & Security — Atlas Cloud Cluster Setup, Network Peering, User Authentication & Backup Triggers Practical Capstone: Provisioning a High-Availability Multi-Region MongoDB Atlas Production Cluster"
+      }
+    ]
+  },
+  {
+    "slug": "msoffice-course",
+    "rawSlug": "msoffice",
+    "name": "MS Office &amp; Advanced Excel Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ms-office.webp",
+    "overview": "Build essential computer and business productivity skills with the MS Office &amp; Advanced Excel Course at SSSAM Academy, a trusted computer institute . Located near Old DLF, Sector 14, Gurugram, Haryana, this practical training program helps students and professionals master Microsoft Excel, Word, PowerPoint, and essential office tools used in modern workplaces.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              MS Word Advanced Document Design & Mail Merge\r\n               2 Weeks",
+        "content": "Main Topic 1: Document Formatting & Styles — Multilevel Lists, Table of Contents, Page Breaks, Header/Footer, Watermarks Main Topic 2: Automated Mail Merge & Collaboration — Recipient Databases, Custom Envelopes/Labels, Track Changes & Comments Practical Capstone: Generating Automated Personalizes Offer Letters via Mail Merge"
+      },
+      {
+        "title": "Module 02\r\n              MS Excel Data Analytics, XLOOKUP, Formulas & Pivot Tables\r\n               3 Weeks",
+        "content": "Main Topic 1: Lookup & Logical Formulas — VLOOKUP, XLOOKUP, Dynamic Nested IF-ELSE, SUMIFS, COUNTIFS Main Topic 2: Data Summarization & Pivot Tables — Pivot Charts, Slicers, Data Validation Dropdowns & Heatmaps Practical Capstone: Building an Executive Interactive Financial Performance Dashboard"
+      },
+      {
+        "title": "Module 03\r\n              MS PowerPoint Corporate Presentations & Outlook Management\r\n               2 Weeks",
+        "content": "Main Topic 1: PowerPoint Presentation Design — Slide Master Customization, Morph Transitions, SmartArt Graphics, Audio/Video Embedding Main Topic 2: MS Outlook Email & Calendar Admin — Email Rules, Automated Out-of-Office, Meeting Scheduling, Signature Config Practical Capstone: Delivering a Pitch Deck Presentation & Managing Corporate Outlook Calendar"
+      },
+      {
+        "title": "Module 06\r\n              Advanced Excel Functions &amp; Analysis - Part 2\r\n               1-2 Weeks",
+        "content": "Pivot tables and pivot charts Data analysis and reporting techniques Managing large datasets Creating dashboards using Excel"
+      },
+      {
+        "title": "Module 07\r\n              Practical Office Projects &amp; Reporting - Part 1\r\n               1-2 Weeks",
+        "content": "Creating sales and expense reports Employee data management spreadsheets Business performance tracking sheets Professional presentation creation in PowerPoint"
+      },
+      {
+        "title": "Module 08\r\n              Practical Office Projects &amp; Reporting - Part 2\r\n               1-2 Weeks",
+        "content": "Report preparation using Excel charts Office documentation workflows Productivity tips for office tasks Final practical assignments and review"
+      }
+    ]
+  },
+  {
+    "slug": "mysql-course",
+    "rawSlug": "mysql",
+    "name": "SQL Database Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/sql.webp",
+    "overview": "Learn database management and data querying with the SQL Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This job-oriented program helps students, freshers, and professionals master relational database concepts and work with industry tools such as MySQL, PostgreSQL, Microsoft SQL Server, Oracle Database, and PL/SQL through real-world database projects and hands-on training.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              MySQL Relational Database Architecture & DDL/DML Queries\r\n               2 Weeks",
+        "content": "Main Topic 1: Database Setup & DDL Commands — MySQL Workbench, `CREATE`, `ALTER`, `DROP`, Constraints (`PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`) Main Topic 2: Data Manipulation (DML) & Filtering — `INSERT`, `UPDATE`, `DELETE`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY` Practical Capstone: Designing a Normalized E-Commerce Relational Database Schema"
+      },
+      {
+        "title": "Module 02\r\n              Complex SQL Joins, Window Functions & Query Performance\r\n               3 Weeks",
+        "content": "Main Topic 1: Multi-Table Joins & CTEs — `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `FULL JOIN`, Common Table Expressions (CTEs) Main Topic 2: Window Functions & Indexing — `RANK()`, `DENSE_RANK()`, `LEAD()`, `LAG()`, Indexes (B-Tree) & `EXPLAIN` Query Plans Practical Capstone: Optimizing Slow-Running Enterprise Sales Queries with Indexing"
+      },
+      {
+        "title": "Module 03\r\n              Stored Procedures, Triggers, Transactions & Security\r\n               3 Weeks",
+        "content": "Main Topic 1: Stored Procedures & Triggers — Writing `DELIMITER` Procedures, IN/OUT Parameters, BEFORE/AFTER Triggers Main Topic 2: ACID Transactions & Backup Security — `COMMIT`, `ROLLBACK`, Savepoints, Mysqldump Backups & User Privileges (`GRANT`/`REVOKE`) Practical Capstone: Building an Automated Audit Log System with MySQL Triggers & Procedures"
+      },
+      {
+        "title": "Module 06\r\n              Database Design & Schema Management - Part 2\r\n               1-2 Weeks",
+        "content": "Indexing for faster queries Constraints and data validation Working with Microsoft SQL Server Database backup and restore basics"
+      },
+      {
+        "title": "Module 07\r\n              Oracle SQL, PL/SQL & Database Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Introduction to Oracle Database PL/SQL fundamentals and syntax Stored procedures and functions Database triggers and automation"
+      },
+      {
+        "title": "Module 08\r\n              Oracle SQL, PL/SQL & Database Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Query performance tuning Building real database systems Database reporting queries Final database project implementation"
+      }
+    ]
+  },
+  {
+    "slug": "nocode-development-course",
+    "rawSlug": "nocode-development",
+    "name": "Best No-Code Web & App Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/graphic-design.webp",
+    "overview": "Build fully functional web apps, mobile apps & automated workflows without writing a single line of code using Bubble.io, Webflow, FlutterFlow & Zapier at SSSAM Academy, Sector 14, Gurugram. Perfect for entrepreneurs, product managers & freelancers.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Webflow CMS Design & Responsive Website Building\r\n               2 Weeks",
+        "content": "Main Topic 1: Webflow Visual Designer — CSS Flexbox/Grid (visual), Responsive Breakpoints, Interactions & Scroll Animations Main Topic 2: Webflow CMS & SEO — Collections, Dynamic Templates, Collection Lists, Meta Tags & Publishing to Webflow Domain Practical Capstone: Building a Professional Agency Portfolio Website with Webflow CMS & Scroll Animations"
+      },
+      {
+        "title": "Module 02\r\n              Bubble.io Full-Stack Web App & Database Workflows\r\n               3 Weeks",
+        "content": "Main Topic 1: Bubble Visual Programming — Data Types, Workflows, Conditional Logic, User Authentication, Dynamic Lists & API Connectors Main Topic 2: Bubble Marketplace & Payments — Stripe Payment Integration, Email Sending, File Uploads & Deploying SaaS to Production Practical Capstone: Launching a Full-Featured SaaS Subscription Product on Bubble.io with Stripe Checkout"
+      },
+      {
+        "title": "Module 03\r\n              FlutterFlow Mobile Apps & Zapier No-Code Automation\r\n               3 Weeks",
+        "content": "Main Topic 1: FlutterFlow Mobile App Builder — Drag-and-Drop UI Components, Firebase Auth & Firestore, Navigation & Custom Actions Main Topic 2: Zapier & Make.com Automation — Multi-Step Zap Workflows, Webhook Triggers, CRM Automation, Email Sequence Automation Practical Capstone: Publishing a FlutterFlow E-Commerce Mobile App to Google Play Store"
+      }
+    ]
+  },
+  {
+    "slug": "node-js-course",
+    "rawSlug": "node-js",
+    "name": "Best Node.js & Backend Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/javascript.webp",
+    "overview": "Master Asynchronous Node.js, Express.js Framework, MongoDB NoSQL Databases, Mongoose ORM, JWT Authentication, Security & AWS EC2 Deployment at SSSAM Academy, Sector 14, Gurugram. Hands-on backend API projects & placement assistance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Node.js Runtime Architecture, Event Loop & File System (fs)\r\n               2 Weeks",
+        "content": "Main Topic 1: Node.js Architecture & Event Loop — Non-blocking I/O, V8 Engine, Thread Pool (libuv), Modules (CommonJS vs ES Modules) Main Topic 2: File System & Streams — `fs` Module, Buffers, Streams (Readable, Writable, Transform), Event Emitters Practical Capstone: Building a High-Performance File Compression CLI Utility in Node.js"
+      },
+      {
+        "title": "Module 02\r\n              Express.js Framework, RESTful Routing & MongoDB Mongoose\r\n               3 Weeks",
+        "content": "Main Topic 1: Express Middleware & Routing — Express App Setup, Custom Middleware, Request/Response Lifecycle, Error Handling Main Topic 2: MongoDB Atlas & Mongoose ORM — NoSQL Schemas, CRUD Queries, Aggregation Pipelines, Indexes & Relationships Practical Capstone: Developing a Scalable E-Commerce Backend REST API with Express & MongoDB"
+      },
+      {
+        "title": "Module 03\r\n              JWT Authentication, Security Hardening & AWS Cloud Deployment\r\n               3 Weeks",
+        "content": "Main Topic 1: Auth & API Security — JSON Web Tokens (JWT), Bcrypt Password Hashing, Helmet Security, Rate Limiting & CORS Main Topic 2: Deployment & PM2 Process Manager — Environment Variables (`.env`), PM2 Cluster Mode, Nginx Reverse Proxy, AWS EC2 Deployment Practical Capstone: Deploying a Hardened JWT-Authenticated Microservice to AWS EC2"
+      }
+    ]
+  },
+  {
+    "slug": "oracle-database-course",
+    "rawSlug": "oracle-database",
+    "name": "Best Oracle Database DBA & PL/SQL Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/oracle.webp",
+    "overview": "Master Oracle 19c/21c Architecture, PL/SQL Stored Procedures & Triggers, Database Administration (DBA), RMAN Backups, Oracle Data Guard & Performance Tuning at SSSAM Academy, Sector 14, Gurugram. Hands-on DBA labs & placement support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Oracle 19c Architecture, User Privileges & SQL Fundamentals\r\n               3 Weeks",
+        "content": "Main Topic 1: Oracle Memory & Process Architecture — SGA, PGA, Background Processes (DBWn, LGWR, CKPT), Multitenant Architecture (CDB/PDB) Main Topic 2: Tablespaces & User Management — Creating Tablespaces, Datafiles, Roles, User Privileges (`GRANT`/`REVOKE`), Tablespace Quotas Practical Capstone: Provisioning an Enterprise Multitenant Container & Pluggable Oracle Database"
+      },
+      {
+        "title": "Module 02\r\n              PL/SQL Programming, Stored Packages, Triggers & Cursors\r\n               4 Weeks",
+        "content": "Main Topic 1: PL/SQL Blocks & Cursors — Anonymous Blocks, %TYPE, %ROWTYPE, Explicit Cursors, REF CURSORs, Exception Handling Main Topic 2: Procedures, Packages & Triggers — Stored Procedures, Functions, Package Specs/Bodies, Database Event Triggers Practical Capstone: Developing an Automated Banking Transaction Audit System with PL/SQL Packages"
+      },
+      {
+        "title": "Module 03\r\n              RMAN Backup & Recovery, Data Guard & Performance Tuning\r\n               3 Weeks",
+        "content": "Main Topic 1: RMAN Backups & Disaster Recovery — Recovery Manager (RMAN) Full/Incremental Backups, Point-in-Time Recovery, Data Guard Standby Main Topic 2: Performance Tuning & AWR Reports — Execution Plans, Index Tuning, AWR (Automatic Workload Repository) & ADDM Analysis Practical Capstone: Executing a Point-in-Time Database Disaster Recovery & AWR Performance Tuning"
+      }
+    ]
+  },
+  {
+    "slug": "php-course",
+    "rawSlug": "php",
+    "name": "PHP Web Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/php.webp",
+    "overview": "Start your web development journey with practical training at SSSAM Academy, a trusted computer institute . This beginner-friendly PHP Web Development Course is conducted near Old DLF, Sector 14, Gurugram, Haryana, and helps you learn PHP programming, server-side scripting, and database-driven website development used in modern web applications.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              PHP 8 Core Fundamentals, Control Flow & Form Processing\r\n               2 Weeks",
+        "content": "Main Topic 1: PHP 8 Syntax & Environment — XAMPP/WAMP Server, Superglobals (`$_GET`, `$_POST`, `$_SERVER`), Data Types Main Topic 2: Form Handling & Sanitization — Form Processing, Input Validation, `htmlspecialchars()`, Session & Cookie Management Practical Capstone: Building a Secure User Registration & Dynamic Login Authentication System"
+      },
+      {
+        "title": "Module 02\r\n              Object-Oriented PHP (OOP) & MySQL Database Integration (PDO)\r\n               3 Weeks",
+        "content": "Main Topic 1: OOP Principles in PHP — Classes, Objects, Inheritance, Interfaces, Abstract Classes, Namespaces & Autoloading Main Topic 2: MySQL Database Access with PDO — Prepared Statements, Preventing SQL Injection, Transactions, Prepared Queries Practical Capstone: Building an Object-Oriented Content Management System (CMS) Backend"
+      },
+      {
+        "title": "Module 03\r\n              Laravel 11 MVC Framework & RESTful API Engineering\r\n               3 Weeks",
+        "content": "Main Topic 1: Laravel MVC Architecture — Artisan CLI, Blade Templating Engine, Eloquent ORM Mappings, Migrations & Middleware Main Topic 2: RESTful APIs & Authentication — Laravel Breeze/Sanctum, API Endpoints, JSON Responses & Postman Testing Practical Capstone: Deploying a Full-Featured E-Commerce Application Built on Laravel & MySQL"
+      },
+      {
+        "title": "Module 07\r\n              Dynamic Website Development &amp; Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Creating dynamic web pages using PHP Integrating frontend with backend logic Managing user sessions and authentication Handling file uploads and data processing"
+      },
+      {
+        "title": "Module 08\r\n              Dynamic Website Development &amp; Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Developing small web applications Real-world website project development Debugging and improving application performance Final project presentation and review"
+      }
+    ]
+  },
+  {
+    "slug": "power-bi-course",
+    "rawSlug": "power-bi",
+    "name": "Best Power BI & Data Visualization Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-analytics.webp",
+    "overview": "Master Power Query ETL Data Transformation, Advanced DAX Measures, Star Schema Modeling, Dynamic Dashboards & Power BI Cloud Service at SSSAM Academy, Sector 14, Gurugram. Real business datasets & job support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Power Query ETL Data Extraction & Data Modeling\r\n               2 Weeks",
+        "content": "Main Topic 1: Data Extraction & Power Query M-Code — Connecting to SQL Server, Excel, Web APIs, Cleaning Dirty Data, Unpivoting Columns Main Topic 2: Data Modeling & Relationships — Star Schema vs Snowflake Schema, Fact Tables vs Dimension Tables, Active/Inactive Relationships Practical Capstone: Building a Clean Star Schema Data Model from Disparate Data Sources"
+      },
+      {
+        "title": "Module 02\r\n              Advanced DAX Calculations, Time Intelligence & Measures\r\n               3 Weeks",
+        "content": "Main Topic 1: DAX Aggregations & Evaluation Context — `CALCULATE`, `FILTER`, `ALL`, `ALLEXCEPT`, Calculated Columns vs Measures Main Topic 2: Time Intelligence DAX Functions — `YTD`, `QTD`, `MTD`, `SAMEPERIODLASTYEAR`, `DATEADD`, Moving Averages Practical Capstone: Developing Year-over-Year (YoY) Growth & Dynamic KPI Measures in DAX"
+      },
+      {
+        "title": "Module 03\r\n              Interactive Visualizations, Power BI Cloud Service & RLS Security\r\n               2 Weeks",
+        "content": "Main Topic 1: Visual Design & Bookmarks — Dynamic Slicers, Bookmarks, Drill-Through Actions, Custom Tooltips & Visual Formatting Main Topic 2: Power BI Service & Row-Level Security — Workspaces, Scheduled Gateway Refreshes, Row-Level Security (RLS) Roles Practical Capstone: Publishing a Secure Executive Financial Dashboard to Power BI Cloud Service"
+      }
+    ]
+  },
+  {
+    "slug": "prompt-engineering-course",
+    "rawSlug": "prompt-engineering",
+    "name": "Best Prompt Engineering & ChatGPT Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ai-ml.webp",
+    "overview": "Master Advanced Prompting Techniques, Zero-Shot & Few-Shot Prompting, Custom GPT Creation, Midjourney AI Art, Claude 3.5 Sonnet & Business AI Automation at SSSAM Academy, Sector 14, Gurugram. Hands-on AI labs.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Advanced Prompt Frameworks (CoT, ReAct) & ChatGPT 4o\r\n               2 Weeks",
+        "content": "Main Topic 1: Core Prompt Engineering Formulas — Persona Assignment, Context Setting, Zero-Shot, Few-Shot, Chain-of-Thought (CoT), Tree-of-Thoughts Main Topic 2: Custom GPTs & Actions — Building Custom ChatGPT Assistants, Uploading Knowledge Files, Configuring Web API Actions Practical Capstone: Designing an Automated Custom GPT Assistant for Corporate Sales Lead Qualification"
+      },
+      {
+        "title": "Module 02\r\n              AI Coding (GitHub Copilot), Claude 3 & Generative Design (Midjourney)\r\n               2 Weeks",
+        "content": "Main Topic 1: AI Code Generation & Claude 3.5 — GitHub Copilot, Cursor Editor, Writing Code Specs with Claude 3.5 Sonnet, Refactoring Main Topic 2: Generative AI Images & Media — Midjourney v6 Parameters, DALL-E 3 Prompt Modifiers, Stable Diffusion Prompt Engineering Practical Capstone: Building a Complete Web Application using AI Coding Assistants & Midjourney Graphics"
+      },
+      {
+        "title": "Module 03\r\n              Business AI Automation, Zapier Integration & AI Security\r\n               1 Week",
+        "content": "Main Topic 1: No-Code AI Automation — Connecting OpenAI to Zapier / Make.com, Automated Email Autoresponders, Notion AI Workflows Main Topic 2: Prompt Injection Security & Ethics — Preventing Jailbreaks, Data Privacy, Hallucination Verification Strategies Practical Capstone: Building a 100% Automated AI Content & Social Media Publishing Pipeline"
+      }
+    ]
+  },
+  {
+    "slug": "pyspark-databricks-course",
+    "rawSlug": "pyspark-databricks",
+    "name": "Best PySpark, Databricks & Apache Kafka Course",
+    "category": "Data Science & AI",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-engineering.webp",
+    "overview": "Master Apache PySpark Distributed DataFrames, Databricks Lakehouse Architecture (Delta Lake), Real-Time Apache Kafka Streaming Pipelines & Snowflake Data Warehouse at SSSAM Academy, Sector 14, Gurugram. Live Big Data engineering projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Apache Spark Architecture, PySpark DataFrames & Spark SQL\r\n               3 Weeks",
+        "content": "Main Topic 1: Spark Cluster Architecture — Driver & Executor Model, DAG Scheduler, Lazy Evaluation, RDDs vs DataFrames, Partitioning Main Topic 2: PySpark DataFrames & Spark SQL — Schema Inference, `select`, `filter`, `groupBy`, `join`, Window Functions, User Defined Functions (UDFs) Practical Capstone: Processing a 10 GB E-Commerce Transaction Dataset with PySpark DataFrames"
+      },
+      {
+        "title": "Module 02\r\n              Databricks Lakehouse, Delta Lake & Medallion Architecture\r\n               3 Weeks",
+        "content": "Main Topic 1: Databricks Platform & Delta Lake — Databricks Notebooks, Unity Catalog, Delta Lake ACID Transactions, Time Travel, Z-Ordering Main Topic 2: Medallion Architecture (Bronze/Silver/Gold) — Incremental Data Ingestion, Autoloader, Data Quality Rules & Delta Live Tables (DLT) Practical Capstone: Building a Production Medallion Lakehouse Pipeline on Databricks with Delta Tables"
+      },
+      {
+        "title": "Module 03\r\n              Apache Kafka Real-Time Streaming & Snowflake Data Warehouse\r\n               2 Weeks",
+        "content": "Main Topic 1: Kafka Producers, Consumers & Kafka Connect — Kafka Topics, Partitions, Consumer Groups, Schema Registry (Avro), Kafka Streams Main Topic 2: Snowflake Cloud DWH & dbt — Snowflake Virtual Warehouses, Time Travel, Zero-Copy Cloning, dbt Models & Tests Practical Capstone: Real-Time IoT Sensor Streaming Pipeline from Kafka to Snowflake"
+      }
+    ]
+  },
+  {
+    "slug": "python-course",
+    "rawSlug": "python",
+    "name": "Python Programming Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/python-fullstack.webp",
+    "overview": "Start your programming journey with the Python Programming Course at SSSAM Academy, a trusted computer institute  located  Haryana. This beginner-friendly training program helps students and professionals learn Python fundamentals, problem solving, automation, and real-world programming concepts through practical coding sessions and industry-focused projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Python 3.12 Syntax, Control Flow & Data Structures\r\n               2 Weeks",
+        "content": "Main Topic 1: Python Fundamentals — Variables, Data Types (int, float, str, bool), Operators & Interactive REPL Main Topic 2: Control Flow & Loops — IF-ELIF-ELSE logic, FOR loops, WHILE loops, break/continue/pass Sub-topic: Native Collections — Lists, Tuples, Sets, Dictionaries, Slicing & Comprehensions Practical Capstone: Building a console-based Inventory & Billing Management CLI script"
+      },
+      {
+        "title": "Module 02\r\n              Functions, Modules, Exception Handling & File I/O\r\n               2 Weeks",
+        "content": "Main Topic 1: Modular Functional Programming — Custom Functions, `*args`, `**kwargs`, Lambda Expressions, Scope (LEGB) Main Topic 2: File Operations & Serialization — Reading/Writing TXT, CSV, JSON, OpenPyXL Excel processing Sub-topic: Robust Exception Handling — Try-Except-Finally, Custom Exceptions, Virtual Environments (venv) & PIP Practical Capstone: Automated CSV/JSON Data Extractor & Report Generator"
+      },
+      {
+        "title": "Module 03\r\n              Object-Oriented Programming (OOP) & Design Patterns\r\n               2-3 Weeks",
+        "content": "Main Topic 1: OOP Paradigms — Classes, Instantiation, `__init__` constructor, Instance vs Class Attributes Main Topic 2: Inheritance & Polymorphism — Multiple Inheritance, `super()`, Method Overriding, Encapsulation Sub-topic: Magic Methods & Decorators — Dunder methods (`__str__`, `__repr__`), Custom Decorators & Generators Practical Capstone: Object-Oriented Banking System with Transaction History"
+      },
+      {
+        "title": "Module 04\r\n              Database Integration (SQLite/MySQL) & Web Automation\r\n               2 Weeks",
+        "content": "Main Topic 1: SQL Database Connectivity — Connecting Python to MySQL/SQLite via `sqlite3` and `mysql-connector` Main Topic 2: Web Scraping & API Automation — Parsing websites with Beautiful Soup, Requests library & API JSON integration Practical Capstone: Automated Web Price Scraper & Database Archiver"
+      },
+      {
+        "title": "Module 07\r\n              Real-World Python Projects &amp; Practical Applications - Part 1\r\n               1-2 Weeks",
+        "content": "Building small automation scripts Data processing and file manipulation Command-line Python applications API data handling and basic integration"
+      },
+      {
+        "title": "Module 08\r\n              Real-World Python Projects &amp; Practical Applications - Part 2\r\n               1-2 Weeks",
+        "content": "Creating practical coding mini projects Version control with Git and GitHub Code optimization and debugging practice Final project review and portfolio preparation"
+      }
+    ]
+  },
+  {
+    "slug": "python-fullstack-course",
+    "rawSlug": "python-fullstack",
+    "name": "Python Full Stack Course",
+    "category": "Programming & Web Development",
+    "duration": "6 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/python-fullstack.webp",
+    "overview": "Build real software development skills with the Python Full Stack Developer Course  at SSSAM Academy, a trusted computer institute  located in Old DLF, Sector 14. This career-focused program helps students, freshers, and professionals learn Python programming, backend development with Django, modern frontend technologies, and database management used in real industry projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Python 3.12 Core Syntax, OOP & Advanced Data Structures\r\n               3 Weeks",
+        "content": "Main Topic 1: Core Python & Control Flow — Datatypes, Lists, Dictionaries, Sets, Tuples, List Comprehensions, Generator Functions Main Topic 2: Object-Oriented Programming (OOP) — Classes, Polymorphism, Inheritance, Encapsulation, Decorators, Exception Handling Practical Capstone: Building a Command-Line Multi-threaded Python File Processing Engine"
+      },
+      {
+        "title": "Module 02\r\n              Frontend Mastery (HTML5, CSS3, ES6 JavaScript & React 19)\r\n               3 Weeks",
+        "content": "Main Topic 1: Responsive Layouts & ES6 JavaScript — Flexbox, CSS Grid, Async/Await, Promises, DOM Manipulation, Fetch API Main Topic 2: React.js Components & State Management — JSX, Hooks (`useState`, `useEffect`), React Router v6 & Context API Practical Capstone: Interactive Single Page Application (SPA) Web Store in React"
+      },
+      {
+        "title": "Module 03\r\n              Backend Engineering with Django, REST Framework & PostgreSQL\r\n               4 Weeks",
+        "content": "Main Topic 1: Django MVT & ORM Architecture — Models, Views, Templates, Migrations, Django Admin Customization Main Topic 2: Django REST Framework (DRF) & Auth — Serializers, ViewSets, JWT Authentication, PostgreSQL DB Connection Practical Capstone: Full-Stack E-Commerce Platform Deployed on AWS with React & Django REST API"
+      },
+      {
+        "title": "Module 06\r\n              Backend Development with Django - Part 2\r\n               1-2 Weeks",
+        "content": "Database integration and ORM REST API development basics Backend security and best practices Building scalable backend systems"
+      },
+      {
+        "title": "Module 07\r\n              Real-World Projects &amp; Application Deployment - Part 1\r\n               1-2 Weeks",
+        "content": "Personal developer portfolio website Full stack blog or content management system Authentication-based web application REST API based application"
+      },
+      {
+        "title": "Module 08\r\n              Real-World Projects &amp; Application Deployment - Part 2\r\n               1-2 Weeks",
+        "content": "Database-driven business application Git version control and GitHub workflow Application deployment and hosting basics Final project presentation and code review"
+      }
+    ]
+  },
+  {
+    "slug": "reactjs-course",
+    "rawSlug": "reactjs",
+    "name": "Best React.js & Modern Frontend Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/javascript.webp",
+    "overview": "Learn React 19, JSX, Custom Hooks, Context API, Redux Toolkit State Management, React Router v6 & Next.js 15 App Router at SSSAM Academy, Sector 14, Gurugram. Build modern single page web apps with live projects & career assistance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              ES6+ JavaScript, React 19 JSX & Component Architecture\r\n               2 Weeks",
+        "content": "Main Topic 1: ES6+ Refresher & Virtual DOM — Arrow Functions, Destructuring, Promises, Virtual DOM Reconciliation, JSX Syntax Main Topic 2: Functional Components & Props — Component Composition, Props Validation, Conditional Rendering, Controlled Forms Practical Capstone: Building an Interactive Dynamic E-Commerce Product Catalog UI"
+      },
+      {
+        "title": "Module 02\r\n              React Hooks, Context API & Redux Toolkit Global State\r\n               3 Weeks",
+        "content": "Main Topic 1: React Hooks Mastery — `useState`, `useEffect`, `useRef`, `useMemo`, `useCallback`, Writing Custom Hooks Main Topic 2: State Management (Redux Toolkit) — Context API vs Redux Toolkit, Slices, Async Thunks, Store Middleware Practical Capstone: Developing a Full Shopping Cart & User Auth App with Redux Toolkit"
+      },
+      {
+        "title": "Module 03\r\n              React Router v6, Next.js 15 App Router & Vercel Deployment\r\n               3 Weeks",
+        "content": "Main Topic 1: Routing & REST API Integration — React Router v6 Nested Routes, Axios Requests, Loading Spinners & Error Boundaries Main Topic 2: Next.js 15 SSR & Vercel Deployment — App Router, Server Components (RSC), Static Site Generation (SSG), Vercel CI/CD Practical Capstone: Building & Deploying a Production-Grade Next.js 15 SaaS Dashboard"
+      }
+    ]
+  },
+  {
+    "slug": "revit-architecture-course",
+    "rawSlug": "revit-architecture",
+    "name": "Best Autodesk Revit Architecture & BIM Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/autocad.webp",
+    "overview": "Master Building Information Modeling (BIM), 3D Architectural Walls, Roofs, Floors, Families, Structural Detailing, Material Materials, Solar Studies & Realistic Rendering at SSSAM Academy, Sector 14, Gurugram. Hands-on architectural projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              BIM Overview, Revit UI & 3D Building Element Creation\r\n               2 Weeks",
+        "content": "Main Topic 1: BIM Principles & Revit Workspace — Levels, Grids, Wall Types, Doors, Windows, Floors, Ceilings & Roofs Main Topic 2: Vertical Circulation & Components — Stairs, Railings, Ramps, Curtain Wall Systems, Furniture Components Practical Capstone: Modeling a Multi-Story Residential Building 3D Frame in Revit"
+      },
+      {
+        "title": "Module 02\r\n              Custom Parametric Families, Materials & Rendering\r\n               3 Weeks",
+        "content": "Main Topic 1: Custom Revit Families — Family Editor, Extrusions, Blends, Revolves, Parametric Dimensions & Shared Parameters Main Topic 2: Materials, Lighting & Renderings — Material Maps, Artificial Lights, Sun & Solar Walkthroughs, Realistic Cloud Rendering Practical Capstone: Creating Custom Parametric Furniture Families & High-Resolution Architectural Renders"
+      },
+      {
+        "title": "Module 03\r\n              Schedules, Construction Sheets & DWG Export\r\n               2 Weeks",
+        "content": "Main Topic 1: Quantity Schedules & Tagging — Door/Window Schedules, Room Quantities, Material Takeoffs, Keynotes Main Topic 2: Construction Documentation — Title Blocks, Callouts, Sections, Elevations, Exporting to AutoCAD (DWG) & PDF Practical Capstone: Generating a Complete Set of Approved Architectural Construction Documents"
+      }
+    ]
+  },
+  {
+    "slug": "rhcsa-course",
+    "rawSlug": "rhcsa",
+    "name": "Best RHCSA Red Hat Linux Administrator Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/linux.webp",
+    "overview": "Master Red Hat Enterprise Linux 9 (RHEL 9), System Boot & Recovery, User/Group Administration, LVM Storage, SELinux Policies, Firewalld Networking & EX200 RHCSA Certification at SSSAM Academy, Sector 14, Gurugram. 100% hands-on Linux labs.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              RHEL 9 System Architecture, File Systems & Shell Scripting\r\n               3 Weeks",
+        "content": "Main Topic 1: RHEL 9 Boot Process & systemd — GRUB2 Boot Loader, systemd Targets, Journal Logging (`journalctl`), System Recovery in Rescue Mode Main Topic 2: File System & Bash Shell Scripting — FHS Hierarchy, XFS/ext4 Filesystem, `find`, `grep`, `awk`, `sed`, Bash Script Loops & Functions Practical Capstone: Writing a Shell Script for Automated System Health Monitoring & Log Rotation"
+      },
+      {
+        "title": "Module 02\r\n              User/Group Admin, LVM Storage & Package Management (DNF)\r\n               3 Weeks",
+        "content": "Main Topic 1: User Management & Permissions — `useradd`, `usermod`, `passwd`, `chmod`, `chown`, `ACL`, `sudo` Policies, Password Aging Main Topic 2: LVM & DNF Package Manager — Physical Volumes, Volume Groups, Logical Volumes, `lvextend`, `vgcreate`, DNF Repos & Package Groups Practical Capstone: Configuring LVM Thin Provisioning & Extending Root Partition without Data Loss"
+      },
+      {
+        "title": "Module 03\r\n              SELinux Security, Firewalld Networking & EX200 Exam Prep\r\n               2 Weeks",
+        "content": "Main Topic 1: SELinux & Firewalld Configuration — SELinux Enforcing Mode, Contexts, Booleans, `semanage`, Firewalld Zones & Service Rules Main Topic 2: NFS, SSH & RHCSA EX200 Exam — NFS Server/Client Setup, Autofs, SSH Key Authentication, Timed Practice EX200 Exam Simulations Practical Capstone: Full RHCSA EX200 Mock Exam Environment with Live Evaluator Feedback"
+      }
+    ]
+  },
+  {
+    "slug": "ruby-programming-course",
+    "rawSlug": "ruby-programming",
+    "name": "Ruby Programming Backend Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/ruby.webp",
+    "overview": "Learn modern backend development with the Ruby Programming Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This beginner-friendly program helps students, freshers, and professionals understand Ruby programming fundamentals, object oriented programming concepts, and real-world software development practices used in modern web applications.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Ruby Syntax, Object Orientation, Blocks & Metaprogramming\r\n               3 Weeks",
+        "content": "Main Topic 1: Ruby Core & OOP — Classes, Objects, Modules, Mixins, Blocks, Procs, Lambdas, Symbol Operations Main Topic 2: Dynamic Metaprogramming — `method_missing`, `define_method`, `send`, Monkey Patching & Reflection Practical Capstone: Developing a Custom Ruby Gem for Data Analytics"
+      },
+      {
+        "title": "Module 02\r\n              Ruby on Rails (RoR 7) Web Framework & Active Record ORM\r\n               4 Weeks",
+        "content": "Main Topic 1: Rails MVC & Active Record — Scaffolding, Migrations, Associations (`has_many`, `belongs_to`), Validations Main Topic 2: RESTful Routing & Auth — Action Controller, ERB Templates, Devise Authentication Gem & PostgreSQL Practical Capstone: Building a Full-Featured Enterprise Web Application with Ruby on Rails 7"
+      },
+      {
+        "title": "Module 06\r\n              Data Handling & Programming Logic - Part 2\r\n               1-2 Weeks",
+        "content": "Writing reusable methods Program optimization techniques Writing efficient logic for real applications Code testing and debugging"
+      },
+      {
+        "title": "Module 07\r\n              Real Programming Projects & Portfolio Development - Part 1\r\n               1-2 Weeks",
+        "content": "Building console-based Ruby applications Creating real programming mini-projects Problem solving and algorithm practice Developing structured programming solutions"
+      },
+      {
+        "title": "Module 08\r\n              Real Programming Projects & Portfolio Development - Part 2\r\n               1-2 Weeks",
+        "content": "Version control using Git Code optimization and performance improvement Final project implementation Code review and project presentation"
+      }
+    ]
+  },
+  {
+    "slug": "salesforce-course",
+    "rawSlug": "salesforce",
+    "name": "Best Salesforce Admin & Developer Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-engineering.webp",
+    "overview": "Master Salesforce CRM Configuration, Flows Automation, Apex Code, SOQL Queries, Lightning Web Components (LWC) & ADM-201/PD-1 Certification at SSSAM Academy, Sector 14, Gurugram. Hands-on CRM projects & job support.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Salesforce Admin, Data Security, Objects & Flow Builder\r\n               3 Weeks",
+        "content": "Main Topic 1: Custom Objects & Data Security — Custom Fields, Master-Detail Relationships, Profiles, Roles, Org-Wide Defaults (OWD) Main Topic 2: Flow Builder Automation — Record-Triggered Flows, Screen Flows, Validation Rules, Approval Processes Practical Capstone: Configuring an Enterprise Sales CRM Pipeline with Automated Flow Routing"
+      },
+      {
+        "title": "Module 02\r\n              Apex OOP Programming, SOQL/SOSL Queries & Triggers\r\n               4 Weeks",
+        "content": "Main Topic 1: Apex Classes & SOQL Database Queries — Apex Syntax, Governor Limits, SOQL SELECT Statements, SOSL Search Main Topic 2: Apex Triggers & Test Classes — Before/After Insert & Update Triggers, Trigger Frameworks, Unit Test Classes (>75% Coverage) Practical Capstone: Developing Bulkified Apex Triggers for Automated Lead Scoring"
+      },
+      {
+        "title": "Module 03\r\n              Lightning Web Components (LWC), REST Integration & Certifications\r\n               3 Weeks",
+        "content": "Main Topic 1: Lightning Web Components (LWC) — HTML/JS/CSS LWC Architecture, Wire Service, Component Events, Apex Controller Callouts Main Topic 2: REST APIs & ADM-201/PD-1 Prep — Salesforce REST Callouts, JSON Parsing, Certification Dumps & Mock Exam Reviews Practical Capstone: Building a Custom LWC Customer Portal with Real-Time External API Integration"
+      }
+    ]
+  },
+  {
+    "slug": "sap-fico-course",
+    "rawSlug": "sap-fico",
+    "name": "SAP ERP Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/sap-fico.webp",
+    "overview": "Build strong enterprise software skills with the SAP ERP Course at SSSAM Academy, a trusted computer institute  located in Old DLF, Sector 14, Haryana. This practical training program helps students and professionals understand SAP business processes, enterprise resource planning systems, and real-world ERP workflows used by companies across finance, operations, supply chain, and management.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              SAP S/4HANA Enterprise Structure, General Ledger (FI-GL) & Company Code\r\n               3 Weeks",
+        "content": "Main Topic 1: Enterprise Structure & Chart of Accounts — Company Code, Fiscal Year Variant (FYV), Posting Period Variant (PPV), Chart of Accounts (COA) Main Topic 2: General Ledger Accounting (FI-GL) — Master Data, Document Types, Number Ranges, Posting Journal Entries (`FB50`/`F-02`) Practical Capstone: Enterprise SAP Financial Organization Setup & GL Posting Workflow"
+      },
+      {
+        "title": "Module 02\r\n              Accounts Payable (FI-AP), Accounts Receivable (FI-AR) & Asset Accounting\r\n               4 Weeks",
+        "content": "Main Topic 1: Accounts Payable & Automatic Payment (APP) — Vendor Master Data, Invoice Posting (`FB60`), APP Run (`F110`), Down Payments Main Topic 2: Accounts Receivable & Asset Accounting (FI-AA) — Customer Master Data (`FB70`), Dunning Run (`F150`), Asset Classes, Depreciation Run (`AFAB`) Practical Capstone: End-to-End Vendor P2P & Customer O2C Financial Cycle Execution"
+      },
+      {
+        "title": "Module 03\r\n              SAP Controlling (CO: Cost Center & Profit Center) & Financial Reporting\r\n               3 Weeks",
+        "content": "Main Topic 1: Cost & Profit Center Accounting — Controlling Area, Primary/Secondary Cost Elements, Cost Center Hierarchy (`KS01`), Profit Centers (`KM01`) Main Topic 2: Financial Closing & Balance Sheet Reporting — Month-End & Year-End Closing, Financial Statement Versions (FSV), Balance Sheet / P&L Generation Practical Capstone: Generating Financial Balance Sheet Reports & Internal Cost Allocations"
+      },
+      {
+        "title": "Module 06\r\n              SAP Sales and Distribution Overview - Part 2\r\n               1-2 Weeks",
+        "content": "Delivery and shipment processes Integration with financial accounting Sales reporting and analytics basics Business scenario demonstrations"
+      },
+      {
+        "title": "Module 07\r\n              SAP Materials Management and Operations - Part 1\r\n               1-2 Weeks",
+        "content": "Procurement and purchasing processes Vendor management concepts Inventory and stock management Material master data understanding"
+      },
+      {
+        "title": "Module 08\r\n              SAP Materials Management and Operations - Part 2\r\n               1-2 Weeks",
+        "content": "Purchase order workflow Goods receipt and invoice verification Supply chain management overview Real-world enterprise process examples"
+      }
+    ]
+  },
+  {
+    "slug": "search-engine-marketing-course",
+    "rawSlug": "search-engine-marketing",
+    "name": "Search Engine Marketing Google Ads & PPC Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/sem.webp",
+    "overview": "Learn paid advertising with the Search Engine Marketing Course  at SSSAM Academy, a leading computer institute  located in Old DLF, Sector 14. This practical training program helps students, freshers, and professionals master Google Ads, PPC campaign management, keyword targeting, and performance marketing strategies used by modern digital businesses.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Google Ads Search Campaigns, Match Types & Quality Score\r\n               2 Weeks",
+        "content": "Main Topic 1: Google Search Ads Setup — Keyword Match Types (Exact, Phrase, Broad), Negative Keyword Lists, Responsive Search Ads (RSA) Main Topic 2: Quality Score & Ad Assets — Expected CTR, Ad Relevance, Landing Page Experience, Sitelinks, Callouts, Structured Snippets Practical Capstone: Building a 10/10 Quality Score Google Search Campaign for High-Intent Buyers"
+      },
+      {
+        "title": "Module 02\r\n              Performance Max (PMax), Display Network & Bidding Strategies\r\n               3 Weeks",
+        "content": "Main Topic 1: Smart Bidding Algorithms — Target CPA, Target ROAS, Maximize Conversions vs Manual CPC, Auction Insights Main Topic 2: PMax & Display Retargeting — Performance Max Asset Groups, Audience Signals, Display Banners, Remarketing Lists (RLSA) Practical Capstone: Managing an Automated Multi-Channel Performance Max E-Commerce Campaign"
+      },
+      {
+        "title": "Module 03\r\n              Google Analytics 4 (GA4) Tag Manager Conversion Tracking & ROI Audit\r\n               3 Weeks",
+        "content": "Main Topic 1: GTM & GA4 Conversion Triggers — Google Tag Manager Custom Events, Form Submission Triggers, GA4 Enhanced Measurement Main Topic 2: PPC Budget Scaling & ROI Reporting — Attribution Models (Data-Driven), Looker Studio Reports, A/B Landing Page Testing Practical Capstone: End-to-End GA4 Conversion Tracking Setup & Looker Studio PPC ROI Report"
+      },
+      {
+        "title": "Module 06\r\n              Campaign Optimization & Performance Analysis - Part 2\r\n               1-2 Weeks",
+        "content": "A/B testing for ads Budget optimization techniques Campaign performance reports ROI analysis and conversion improvement"
+      },
+      {
+        "title": "Module 07\r\n              Real Campaign Projects & Practical Training - Part 1\r\n               1-2 Weeks",
+        "content": "Live Google Ads campaign creation Business lead generation campaigns Landing page optimization basics Keyword targeting for local businesses"
+      },
+      {
+        "title": "Module 08\r\n              Real Campaign Projects & Practical Training - Part 2\r\n               1-2 Weeks",
+        "content": "Ad performance tracking dashboards Campaign troubleshooting techniques Portfolio project development Final campaign presentation and review"
+      }
+    ]
+  },
+  {
+    "slug": "seo-course",
+    "rawSlug": "seo",
+    "name": "SEO Search Engine Optimization Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/seo.webp",
+    "overview": "Learn practical digital marketing skills with the SEO Course  at SSSAM Academy, a leading computer institute  located in Old DLF, Sector 14. This job-oriented program helps students, freshers, and professionals understand how websites rank on Google using keyword research, on-page SEO, technical optimization, and modern search engine strategies used in real industry projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Keyword Intent, Competitive Analysis & On-Page SEO\r\n               3 Weeks",
+        "content": "Main Topic 1: Keyword Research & Intent — Ahrefs/SEMrush Mining, Search Intent Categorization (Informational, Transactional), Keyword Mapping Main Topic 2: On-Page Element Optimization — Meta Titles/Descriptions, Heading Hierarchy (H1-H6), URL Slugs, Internal Linking Silos Practical Capstone: Ranking a High-Competition Commercial Keyword on Google Page 1"
+      },
+      {
+        "title": "Module 02\r\n              Technical SEO, Core Web Vitals, Schema.org & Local GBP\r\n               3 Weeks",
+        "content": "Main Topic 1: Technical Site Audits & Performance — Google Search Console, Screaming Frog Crawls, Core Web Vitals (LCP, FID, CLS), Canonicalization Main Topic 2: Schema Structured Data & Local SEO — JSON-LD Schema (LocalBusiness, Course, FAQ), Google Business Profile (GBP) Map Pack Ranking Practical Capstone: Performing a Full 100-Point Technical & Local SEO Audit on a Live Client Website"
+      },
+      {
+        "title": "Module 03\r\n              Off-Page Authority Building, Content Silos & AI Search (SGE/GEO)\r\n               2 Weeks",
+        "content": "Main Topic 1: Backlink Acquisition & Outreach — Guest Blogging, Skyscraper Technique, Editorial Links, Disavow File Audits Main Topic 2: AI Search Engine Optimization (GEO/SGE) — Optimizing Content for ChatGPT, Perplexity & Google Search Generative Experience Practical Capstone: Executing a High-Authority Link Building Campaign with Outreach Email Sequences"
+      },
+      {
+        "title": "Module 07\r\n              Technical SEO & Website Performance - Part 1\r\n               1-2 Weeks",
+        "content": "Website crawling and indexing XML sitemaps and robots.txt Page speed optimization basics Mobile-friendly website structure"
+      },
+      {
+        "title": "Module 08\r\n              Technical SEO & Website Performance - Part 2\r\n               1-2 Weeks",
+        "content": "Fixing crawl errors and broken links Core Web Vitals overview Technical SEO audit techniques Structured data basics"
+      }
+    ]
+  },
+  {
+    "slug": "soc-analyst-course",
+    "rawSlug": "soc-analyst",
+    "name": "Best SOC Analyst & SIEM Cyber Security Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/cyber-security.webp",
+    "overview": "Master Security Operations Center (SOC) Workflows, SIEM Log Analysis with Splunk & QRadar, Wireshark Network Packet Forensics, Phishing Investigation, Threat Intelligence & Incident Response at SSSAM Academy, Sector 14, Gurugram.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              SOC Operations, MITRE ATT&CK & Wireshark PCAP Analysis\r\n               3 Weeks",
+        "content": "Main Topic 1: SOC Framework & MITRE Matrix — SOC Architecture, Incident Response Lifecycle, MITRE ATT&CK Framework Tactics & Techniques Main Topic 2: Network Forensics with Wireshark — Packet Capture Analysis, TCP Handshake Verification, Detecting Port Scans & Malicious Traffic Practical Capstone: Investigating Network PCAP Captures for Malware Beaconing & Exfiltration"
+      },
+      {
+        "title": "Module 02\r\n              Splunk SIEM Log Analysis, Dashboards & Alert Rules\r\n               3 Weeks",
+        "content": "Main Topic 1: Splunk Search Processing Language (SPL) — Log Ingestion, Searching, Filtering, Stats Aggregations, Extracting Custom Fields Main Topic 2: SIEM Alerts & Security Dashboards — Creating Correlation Rules, Triggering Email Alerts, Monitoring Brute-Force & Ransomware Logs Practical Capstone: Building a Live Real-Time SOC Security Operations Dashboard in Splunk"
+      },
+      {
+        "title": "Module 03\r\n              Phishing Email Forensics, Threat Hunting & Incident Reports\r\n               2 Weeks",
+        "content": "Main Topic 1: Email Header & Payload Investigation — SPF/DKIM/DMARC Analysis, VirusTotal Hashes, Sandbox File Analysis (Any.Run) Main Topic 2: Incident Response Playbooks — Containment, Eradication, Post-Incident Root Cause Analysis & Security Incident Ticketing Practical Capstone: Investigating Live Phishing Email Incidents & Drafting Executive Threat Reports"
+      }
+    ]
+  },
+  {
+    "slug": "social-media-marketing-course",
+    "rawSlug": "social-media-marketing",
+    "name": "Social Media Marketing SMM Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/smm.webp",
+    "overview": "Master digital brand growth with the Social Media Marketing Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This industry-focused training helps students, freshers, entrepreneurs, and professionals learn Instagram marketing, Facebook advertising, and content strategies used by modern brands to grow online.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Instagram Reels Strategy, Content Calendars & Canva Branding\r\n               2 Weeks",
+        "content": "Main Topic 1: Organic Content Planning — Content Pillars, Reels Scripting & Editing, Notion Content Calendars, Hashtag Strategy Main Topic 2: Graphic Design in Canva — Brand Kits, Carousels, Stories Templates & AI Copywriting (ChatGPT/Copy.ai) Practical Capstone: Designing & Scheduling a 30-Day Organic Viral Instagram Growth Strategy"
+      },
+      {
+        "title": "Module 02\r\n              Meta Ads Manager (Facebook/Instagram), Retargeting & Lookalikes\r\n               3 Weeks",
+        "content": "Main Topic 1: Meta Campaign Setup — Meta Pixel Setup, CBO vs ABO, Custom Audiences, Lookalike Audiences (1%-5%) Main Topic 2: Dynamic Ad Creatives & Scaling — Carousel Ads, Instant Experience, ROAS Optimization, A/B Testing Creatives Practical Capstone: Running a High-ROAS Lead Generation Ad Campaign for E-Commerce"
+      },
+      {
+        "title": "Module 03\r\n              LinkedIn B2B Marketing, YouTube Organic SEO & Influencer Campaigns\r\n               3 Weeks",
+        "content": "Main Topic 1: LinkedIn B2B Lead Gen — Company Page Growth, Thought Leadership Posts, InMail Outreach & Sponsored Content Main Topic 2: YouTube Growth & Influencer PR — Channel SEO, Thumbnails, Influencer Contract Negotiation & ROI Tracking Practical Capstone: Planning an Enterprise B2B LinkedIn Lead Generation & Influencer PR Blitz"
+      },
+      {
+        "title": "Module 06\r\n              Paid Social Media Advertising - Part 2\r\n               1-2 Weeks",
+        "content": "Budget planning and campaign optimization A/B testing and ad performance improvement Conversion tracking and campaign metrics Retargeting strategies for better ROI"
+      },
+      {
+        "title": "Module 07\r\n              Content Creation & Campaign Projects - Part 1\r\n               1-2 Weeks",
+        "content": "Social media content planning Creating engaging posts and captions Visual content design basics Hashtag research and trend analysis"
+      },
+      {
+        "title": "Module 08\r\n              Content Creation & Campaign Projects - Part 2\r\n               1-2 Weeks",
+        "content": "Campaign strategy development Managing brand pages professionally Social media analytics and reporting Final campaign project and portfolio creation"
+      }
+    ]
+  },
+  {
+    "slug": "software-testing-course",
+    "rawSlug": "software-testing",
+    "name": "Software Testing Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/software-testing.webp",
+    "overview": "Start your career in software quality assurance with the practical Software Testing Course  at SSSAM Academy. As a trusted computer institute  located in Old DLF, Sector 14, Haryana, we provide hands-on training in manual testing, automation testing fundamentals, bug tracking, and real-world QA practices. This program is designed to help students, freshers, and working professionals gain industry-ready testing skills with mentor guidance and practical project experience.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Manual Testing Principles, SDLC, STLC & Defect Lifecycle\r\n               2 Weeks",
+        "content": "Main Topic 1: Software Development Life Cycle (SDLC) — Agile Scrum, Waterfall, V-Model, User Stories & Acceptance Criteria Main Topic 2: Test Case Design Techniques — Boundary Value Analysis (BVA), Equivalence Class Partitioning (ECP), Decision Tables Sub-topic: JIRA Defect Management — Defect Life Cycle (New, Assigned, Open, Fixed, Closed), Bug Reporting, Test Case Execution Logs Practical Capstone: Writing comprehensive Test Suites and Bug Logs in JIRA for an E-Commerce web app"
+      },
+      {
+        "title": "Module 02\r\n              API Testing with Postman & RESTful Services\r\n               2 Weeks",
+        "content": "Main Topic 1: HTTP Protocol & Postman Workspace — HTTP Methods (GET, POST, PUT, DELETE), Status Codes (200, 201, 400, 401, 500) Main Topic 2: Automated API Test Scripts — Writing JavaScript Assertions, Environment Variables, Collection Runner, Newman CLI Practical Capstone: Building an automated REST API Regression Test Suite in Postman"
+      },
+      {
+        "title": "Module 03\r\n              Automation Testing with Selenium WebDriver & Java / Python\r\n               3-4 Weeks",
+        "content": "Main Topic 1: Locators & WebDriver Architecture — Locating elements via XPath, CSS Selectors, ID, Name, Action Classes Main Topic 2: Test Automation Frameworks — TestNG / PyTest Annotations, Data-driven Framework, Page Object Model (POM) Sub-topic: Cross-Browser & Continuous Testing — Selenium Grid, Headless Execution, Extent HTML Reports & Jenkins CI Integration Practical Capstone: Building an Enterprise Page Object Model (POM) Automation Framework"
+      },
+      {
+        "title": "Module 07\r\n              Practical Testing Projects &amp; Industry Workflow - Part 1\r\n               1-2 Weeks",
+        "content": "Real application testing practice Writing test cases for web applications Testing user interfaces and workflows Performing end-to-end testing"
+      },
+      {
+        "title": "Module 08\r\n              Practical Testing Projects &amp; Industry Workflow - Part 2\r\n               1-2 Weeks",
+        "content": "Reporting and managing bugs in projects QA documentation for real projects Project review with mentor feedback Final project presentation and QA workflow demonstration"
+      }
+    ]
+  },
+  {
+    "slug": "spoken-english-course",
+    "rawSlug": "spoken-english",
+    "name": "Best Spoken English & Personality Development Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/basic-computer.webp",
+    "overview": "Master English Fluency, Accent Neutralization, Vocabulary, Public Speaking, Group Discussions, Body Language & Corporate HR Interview Clearing Techniques at SSSAM Academy, Sector 14, Gurugram. 100% practical speaking practice.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Grammar Fundamentals, Daily Fluency Drills & Pronunciation\r\n               2 Weeks",
+        "content": "Main Topic 1: Functional English Grammar — Sentence Construction, Tenses (Past/Present/Future), Active vs Passive Voice, Prepositions Main Topic 2: Vocabulary & Pronunciation — Daily Usage Idioms, Phrasal Verbs, Phonetics, Accent Neutralization & Hesitation Removal Practical Capstone: 5-Minute Extempore Speech & Daily Conversation Roleplays"
+      },
+      {
+        "title": "Module 02\r\n              Corporate Communication, Business Email Writing & Presentation Skills\r\n               3 Weeks",
+        "content": "Main Topic 1: Professional Email & Phone Etiquette — Business Email Drafting, Corporate Jargon, Phone Calling Etiquette, Active Listening Main Topic 2: Public Speaking & Body Language — Overcoming Stage Fear, Eye Contact, Hand Gestures, Slide Deck Presentation Skills Practical Capstone: Delivering a Corporate Business Presentation to a Live Audience"
+      },
+      {
+        "title": "Module 03\r\n              Group Discussions (GD), Personality Grooming & Mock HR Interviews\r\n               3 Weeks",
+        "content": "Main Topic 1: Group Discussion (GD) Techniques — Opening/Closing GDs, Assertive vs Aggressive Speaking, Handling Controversial Topics Main Topic 2: HR Interview Clearing Strategies — \"Tell Me About Yourself\", STAR Method for Behavioral Questions, Resume Building Practical Capstone: Participating in Mock HR Panel Interviews with Detailed Video Feedback"
+      }
+    ]
+  },
+  {
+    "slug": "spring-boot-course",
+    "rawSlug": "spring-boot",
+    "name": "Best Spring Boot 3 & Java Microservices Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/java.webp",
+    "overview": "Master Spring Boot 3, Dependency Injection, Spring Data JPA / Hibernate, Spring Security JWT, Microservices Gateway, Eureka Discovery, Apache Kafka & Docker at SSSAM Academy, Sector 14, Gurugram. 100% practical Java projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Spring Core IoC, Annotations & REST Controllers\r\n               2 Weeks",
+        "content": "Main Topic 1: Spring Framework Core — Inversion of Control (IoC), Dependency Injection (`@Autowired`), Component Scanning, Beans Main Topic 2: RESTful Web Services — `@RestController`, `@GetMapping`, `@PostMapping`, Request Validation (`@Valid`), ResponseEntity Practical Capstone: Developing a Scalable RESTful E-Commerce Product Catalog Microservice"
+      },
+      {
+        "title": "Module 02\r\n              Spring Data JPA/Hibernate, MySQL & Spring Security JWT\r\n               3 Weeks",
+        "content": "Main Topic 1: Database ORM (Spring Data JPA) — Entity Mappings (`@OneToMany`, `@ManyToMany`), JpaRepository, Custom JPQL Queries Main Topic 2: Security & JWT Authentication — Spring Security Filter Chain, Password Encoders (BCrypt), JWT Token Generation & Validation Practical Capstone: Securing Enterprise Microservices with Spring Security 6 & JWT Tokens"
+      },
+      {
+        "title": "Module 03\r\n              Microservices Architecture (Eureka, Spring Cloud Gateway & Kafka)\r\n               3 Weeks",
+        "content": "Main Topic 1: Microservices Service Discovery — Eureka Naming Server, Spring Cloud API Gateway, OpenFeign Inter-Service Communication Main Topic 2: Event-Driven Architecture with Kafka — Apache Kafka Topics, Producers, Consumers, Docker Containerization of Spring Apps Practical Capstone: Building a Multi-Service Event-Driven Banking System with Kafka & Eureka"
+      }
+    ]
+  },
+  {
+    "slug": "system-design-course",
+    "rawSlug": "system-design",
+    "name": "Best System Design (LLD & HLD) Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/fullstack.webp",
+    "overview": "Master Low-Level Design (Design Patterns, SOLID Principles), High-Level Distributed Architecture (Microservices, Redis Caching, Load Balancing, Database Sharding, Message Queues) at SSSAM Academy, Sector 14, Gurugram. Clear Senior SDE interviews.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Low-Level Design (LLD), SOLID Principles & Design Patterns\r\n               3 Weeks",
+        "content": "Main Topic 1: Object-Oriented Design & SOLID — Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion Main Topic 2: GoF Design Patterns — Factory, Singleton, Observer, Strategy, Decorator, Adapter & State Patterns Practical Capstone: Designing LLD Schemas for Parking Lot, Elevator System & BookMyShow in UML"
+      },
+      {
+        "title": "Module 02\r\n              High-Level Design (HLD) Building Blocks & Distributed Infrastructure\r\n               3 Weeks",
+        "content": "Main Topic 1: Scalability & Load Balancing — Vertical vs Horizontal Scaling, Consistent Hashing, DNS, CDN, Reverse Proxies Main Topic 2: Caching & Distributed Databases — Redis Memcached Eviction Strategies, SQL vs NoSQL, CAP Theorem, Database Sharding Practical Capstone: Architecting a Scalable Distributed Cache & Rate Limiter System"
+      },
+      {
+        "title": "Module 03\r\n              Real-World Case Studies (Uber, WhatsApp, YouTube System Design)\r\n               3 Weeks",
+        "content": "Main Topic 1: Real-Time Messaging & Geo-Location — Designing WhatsApp / Messenger (WebSockets), Uber Geo-Matching (QuadTrees) Main Topic 2: Video Streaming & URL Shortener — Designing YouTube Video Transcoding Pipeline, TinyURL Shortener System Architecture Practical Capstone: Interactive Mock System Design Interviews with Detailed Architectural Feedback"
+      }
+    ]
+  },
+  {
+    "slug": "tableau-course",
+    "rawSlug": "tableau",
+    "name": "Best Tableau Desktop & Visual Analytics Course",
+    "category": "Programming & Web Development",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/data-analytics.webp",
+    "overview": "Master Data Source Connections, Calculated Fields, Level of Detail (LOD) Expressions, Storytelling Dashboards & Tableau Public/Server Publishing at SSSAM Academy, Sector 14, Gurugram. Live projects & job assistance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Tableau Data Architecture, Joins & Visual Chart Types\r\n               2 Weeks",
+        "content": "Main Topic 1: Data Connection & Blending — Live vs Extract Connections, Relationships vs Joins, Data Blending, Custom SQL Main Topic 2: Visual Charting & Mapping — Bar Charts, Heatmaps, Dual Axis Charts, Geographical Maps, Scatter Plots & Trend Lines Practical Capstone: Designing an Interactive Sales & Marketing Geo-Map Dashboard"
+      },
+      {
+        "title": "Module 02\r\n              Calculated Fields, Table Calculations & LOD Expressions\r\n               3 Weeks",
+        "content": "Main Topic 1: Calculated Fields & Table Calcs — String/Date Functions, Logical IF-THEN, Running Totals, Percent of Total, Rank Main Topic 2: Level of Detail (LOD) Expressions — `FIXED`, `INCLUDE`, `EXCLUDE` LOD Calcs, Cohort Analysis & Top N Filters Practical Capstone: Customer Churn & Lifetime Value (LTV) Cohort Analysis using FIXED LOD Expressions"
+      },
+      {
+        "title": "Module 03\r\n              Interactive Dashboard Actions, Story Points & Tableau Server\r\n               2 Weeks",
+        "content": "Main Topic 1: Dashboard Actions & Parameters — Filter Actions, Highlight Actions, Parameter Controls, Story Point Presentations Main Topic 2: Publishing & Permissions — Tableau Public / Server Publishing, Automatic Extracts, Role Permissions & Mobile Layouts Practical Capstone: Building & Publishing an Executive Business Intelligence Story Deck"
+      }
+    ]
+  },
+  {
+    "slug": "tally-course",
+    "rawSlug": "tally",
+    "name": "Tally ERP with GST | Best Tally Institute Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/tally.webp",
+    "overview": "Start your accounting and business management journey with practical training at SSSAM Academy, a trusted computer institute . This beginner-friendly Tally ERP with GST course is delivered near Old DLF, Sector 14, Gurugram, Haryana, and helps you master computerized accounting, GST billing, inventory management, and financial reporting used by modern businesses.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Tally Prime Financial Setup, Group Ledgers & Voucher Entries\r\n               2 Weeks",
+        "content": "Main Topic 1: Company Creation & Ledger Hierarchy — Company Features (`F11`), Chart of Accounts, Group Ledgers, Sub-Ledgers Main Topic 2: Voucher Transaction Entries — Accounting Vouchers (`F4` Contra, `F5` Payment, `F6` Receipt, `F7` Journal, `F8` Sales, `F9` Purchase) Practical Capstone: Setting up a Complete Corporate Accounting Chart of Accounts & Daily Voucher Posting"
+      },
+      {
+        "title": "Module 02\r\n              GST Compliance (CGST/SGST/IGST), E-Way Bills & Tax Filing\r\n               3 Weeks",
+        "content": "Main Topic 1: GST Setup & Invoicing — Enabling Statutory GST, HSN/SAC Codes, Tax Rate Setup, Inter-State vs Intra-State Invoicing Main Topic 2: GST Returns & E-Way Generation — GSTR-1, GSTR-3B Auto Generation, E-Way Bill Integration, Reconciling Input Tax Credit (ITC) Practical Capstone: Generating Monthly GST Tax Returns & E-Invoices in Tally Prime"
+      },
+      {
+        "title": "Module 03\r\n              TDS/TCS Deductions, Inventory Management & Payroll Processing\r\n               3 Weeks",
+        "content": "Main Topic 1: TDS Tax & Stock Inventory — Tax Deducted at Source (TDS), Stock Groups, Units of Measure, Reorder Levels, Batch-wise Storage Main Topic 2: Corporate Payroll & MIS Reports — Employee Masters, Attendance Vouchers, Pay Slips, PF/ESI Calculations, Trial Balance & Balance Sheet Practical Capstone: Running Automated Monthly Employee Payroll & Financial Audit in Tally Prime"
+      },
+      {
+        "title": "Module 06\r\n              GST Accounting in Tally - Part 2\r\n               1-2 Weeks",
+        "content": "Input tax credit management GST invoice creation GST reports and summaries GST return preparation basics"
+      },
+      {
+        "title": "Module 07\r\n              Inventory & Business Reporting - Part 1\r\n               1-2 Weeks",
+        "content": "Inventory creation and stock groups Stock categories and units Purchase and sales inventory entries Stock reports and tracking"
+      },
+      {
+        "title": "Module 08\r\n              Inventory & Business Reporting - Part 2\r\n               1-2 Weeks",
+        "content": "Profit and loss reports Balance sheet generation Business financial analysis Practical case studies and reporting"
+      }
+    ]
+  },
+  {
+    "slug": "ui-ux-design-course",
+    "rawSlug": "ui-ux-design",
+    "name": "Best UI/UX Design & Figma Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/graphic-design.webp",
+    "overview": "Master User Research, Wireframing, Interactive Figma Prototyping, Design Tokens, Micro-Animations & Portfolio Building at SSSAM Academy, Sector 14, Gurugram. Hands-on design projects & job interview guidance.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              UX Research, User Personas, User Flows & Wireframing\r\n               2 Weeks",
+        "content": "Main Topic 1: User Research & Empathy Mapping — Qualitative User Interviews, Survey Design, Competitive Analysis, User Personas Main Topic 2: Information Architecture & Wireframing — Card Sorting, Site Maps, Low-Fidelity Paper & Digital Wireframing (Balsamiq/Figma) Practical Capstone: Conducting UX Research & Building Wireframes for a FinTech Mobile App"
+      },
+      {
+        "title": "Module 02\r\n              Figma UI Design, Auto-Layout, Components & Design Systems\r\n               3 Weeks",
+        "content": "Main Topic 1: Figma Tool Mastery & Layout Grid — Frame Setup, Auto-Layout 5.0, Constraints, Typography Hierarchy & Color Palettes Main Topic 2: Reusable Design Systems & Tokens — Component Variants, Component Sets, Interactive States (Hover/Active), Variables & Tokens Practical Capstone: Building a Complete Scalable Mobile E-Commerce Design System in Figma"
+      },
+      {
+        "title": "Module 03\r\n              Interactive Prototyping, Usability Testing & Behance Portfolio\r\n               3 Weeks",
+        "content": "Main Topic 1: Prototyping & Smart Animate — Micro-Animations, Smart Animate Transitions, Drag Events, Scroll Overflow Main Topic 2: Usability Testing & Portfolio Prep — A/B Testing, Maze Usability Reports, Handoff to Developers (Dev Mode), Behance Case Study Practical Capstone: Publishing a Professional Behance & Dribbble UX Case Study Portfolio"
+      }
+    ]
+  },
+  {
+    "slug": "vba-excel-macros-course",
+    "rawSlug": "vba-excel-macros",
+    "name": "Best Advanced VBA Macros & Excel Automation Course",
+    "category": "Accounting & Office Productivity",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/advanced-excel.webp",
+    "overview": "Master Visual Basic for Applications (VBA), Excel Object Model, UserForms, Loops, Custom Functions, Automated Outlook Mail Dispatch & Data Cleaning Scripts at SSSAM Academy, Sector 14, Gurugram. Practical office automation projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Visual Basic Editor (VBE), Variables & Logic Loop Control\r\n               2 Weeks",
+        "content": "Main Topic 1: VBE Environment & Syntax — Developer Tab, Module Creation, Sub Procedures vs User-Defined Functions (UDFs), Variables (Dim, Option Explicit) Main Topic 2: Control Logic Loops & Conditions — `If-Then-Else`, `Select Case`, `For Next`, `Do While`, `For Each` Cell Looping Practical Capstone: Building an Automated Daily Multi-Sheet Data Aggregation VBA Script"
+      },
+      {
+        "title": "Module 02\r\n              UserForms, Event-Driven Code & Error Handling\r\n               3 Weeks",
+        "content": "Main Topic 1: UserForms & Controls — Designing Custom GUI Dialogs, Textboxes, Dropdown Comboboxes, Command Buttons, Input Validations Main Topic 2: Event Handling & Debugging — `Worksheet_Change`, `Workbook_Open` Events, Error Handling (`On Error Resume Next`, `On Error GoTo`) Practical Capstone: Developing an Interactive UserForm Data Entry Application for Corporate Billing"
+      },
+      {
+        "title": "Module 03\r\n              Outlook Integration, File System Object (FSO) & Automated Reports\r\n               2 Weeks",
+        "content": "Main Topic 1: Automated Email Dispatch — Controlling MS Outlook from Excel VBA, Attaching Reports, Automated Bulk Custom Emails Main Topic 2: File System Object & Text Files — `Scripting.FileSystemObject`, Merging External CSV/Text Files into Master Workbooks Practical Capstone: Creating a One-Click Daily PDF Report Generator & Automated Outlook Email Dispatch Tool"
+      }
+    ]
+  },
+  {
+    "slug": "video-editing-course",
+    "rawSlug": "video-editing",
+    "name": "Video Editing Professional Editing Course",
+    "category": "Design & Digital Marketing",
+    "duration": "3 Months",
+    "mode": "Classroom & Online Live Interactive",
+    "image": "assets/courses/video-editing.webp",
+    "overview": "Learn professional video production with the Video Editing Course  at SSSAM Academy, a practical computer institute  located in Old DLF, Sector 14. This beginner-friendly program helps students, creators, and professionals master modern editing tools, cinematic storytelling, transitions, and color grading used in real industry projects.",
+    "modules": [
+      {
+        "title": "Module 01\r\n              Adobe Premiere Pro Timeline Editing, Cuts & Multicam\r\n               3 Weeks",
+        "content": "Main Topic 1: Premiere Pro Timeline & Cuts — Ripple Edit, Rolling Edit, Slip & Slide Tools, Multicam Editing, Keyframe Animations Main Topic 2: Audio Engineering & Essential Sound — Dialogue Cleanup, Background Noise Reduction, Essential Sound Panel & Ducking Practical Capstone: Editing a High-Paced Commercial Commercial Reel & Multi-Camera Interview"
+      },
+      {
+        "title": "Module 02\r\n              After Effects Motion Graphics, VFX Masking & Green Screen Keying\r\n               3 Weeks",
+        "content": "Main Topic 1: After Effects Motion Graphics — Lower Thirds, Kinetic Typography, Camera Tracking, Title Animations & Expressions Main Topic 2: Chroma Keying & Compositing — Ultra Key / Keylight, Rotoscoping, Motion Blur, Mask Tracking & VFX Transitions Practical Capstone: Creating a 3D Animated Title Sequence & Green Screen Compositing Shot"
+      },
+      {
+        "title": "Module 03\r\n              DaVinci Resolve Cinematic Color Grading (LUTs) & YouTube Reels Export\r\n               2 Weeks",
+        "content": "Main Topic 1: Color Grading in DaVinci Resolve — Primary/Secondary Wheels, Lumetri Color, Cinematic LUTs, Scopes (Parade/Vectorscope) Main Topic 2: Short-Form Video Export & Encoding — 9:16 Vertical Reels/Shorts Formatting, H.264/H.265 Encoding & Bitrate Optimization Practical Capstone: Color Grading a Cinematic Short Film & Exporting Viral Vertical Reels"
+      },
+      {
+        "title": "Module 06\r\n              Color Correction & Visual Effects - Part 2\r\n               1-2 Weeks",
+        "content": "Working with LUTs Visual effects basics Green screen editing Motion tracking fundamentals"
+      },
+      {
+        "title": "Module 07\r\n              Real Projects & Portfolio Building - Part 1\r\n               1-2 Weeks",
+        "content": "Editing YouTube videos Social media short-form videos Promotional business videos Travel or cinematic video edit"
+      },
+      {
+        "title": "Module 08\r\n              Real Projects & Portfolio Building - Part 2\r\n               1-2 Weeks",
+        "content": "Video storytelling techniques Portfolio creation for clients Video optimization for YouTube and social media Final project presentation and review"
+      }
+    ]
+  }
+]
