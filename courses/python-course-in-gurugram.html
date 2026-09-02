@@ -704,5 +704,59 @@
   <script src="../components/script.js?v=1.5"></script>
   <script src="../components/course.js"></script>
     <div id="footer-placeholder"></div>
+
+  <!-- COUNSELING & ENQUIRY POPUP MODAL (Auto and Click Triggered) -->
+  <div id="counseling-popup" class="counseling-popup-backdrop" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.7); z-index:99999; justify-content:center; align-items:center; backdrop-filter:blur(5px); padding: 16px;">
+    <div class="popup-content" style="background:#181818; border:1px solid #333; border-radius:16px; width:100%; max-width:440px; padding:26px 24px; position:relative; box-shadow:0 20px 50px rgba(0,0,0,0.6); color:#fff; font-family:inherit;">
+      
+      <button onclick="closeCounselingPopup()" style="position:absolute; top:12px; right:14px; background:transparent; border:none; color:#888; font-size:1.6rem; cursor:pointer; line-height:1;" aria-label="Close popup">&times;</button>
+      
+      <div style="text-align:center; margin-bottom:16px;">
+        <span style="background:rgba(224,167,48,0.15); color:#e0a730; font-size:0.75rem; font-weight:700; padding:4px 10px; border-radius:20px; text-transform:uppercase; letter-spacing:0.5px;">🎓 Free Counseling &amp; Demo</span>
+        <h3 style="color:#fff; font-size:1.35rem; margin:8px 0 4px 0;">Enquire for Python Programming Course</h3>
+        <p style="color:#aaa; font-size:0.85rem; margin:0;">Special batch for students from <strong>Sector 14, Gurugram</strong></p>
+      </div>
+      
+      <div id="counseling-form">
+        <div style="margin-bottom:12px;">
+          <input type="text" id="cp-name" placeholder="Your Full Name *" style="width:100%; padding:11px 14px; border-radius:8px; border:1px solid #333; background:#222; color:#fff; font-size:0.9rem; outline:none; box-sizing:border-box;" required />
+        </div>
+        
+        <div style="margin-bottom:12px;">
+          <input type="tel" id="cp-mobile" placeholder="Mobile Number * (10 digits)" maxlength="11" inputmode="numeric" oninput="let v = this.value.replace(/\D/g, '').slice(0,10); this.value = v.length > 5 ? v.slice(0,5) + ' ' + v.slice(5) : v;" style="width:100%; padding:11px 14px; border-radius:8px; border:1px solid #333; background:#222; color:#fff; font-size:0.9rem; outline:none; box-sizing:border-box;" required />
+        </div>
+        
+        <div style="margin-bottom:12px; position:relative;">
+          <input type="text" id="cp-course-search" value="Python Programming Course" placeholder="Course Interested In *" autocomplete="off" oninput="cpFilterCourses(this.value)" onfocus="cpShowDropdown()" style="width:100%; padding:11px 14px; border-radius:8px; border:1px solid #e0a730; background:#222; color:#fff; font-size:0.9rem; outline:none; box-sizing:border-box;" required />
+          <div id="cp-course-dd" style="display:none; position:absolute; top:100%; left:0; right:0; background:#222; border:1px solid #444; border-radius:8px; max-height:180px; overflow-y:auto; z-index:200; margin-top:4px; box-shadow:0 8px 20px rgba(0,0,0,0.5);"></div>
+        </div>
+        
+        <div style="margin-bottom:14px;">
+          <input type="email" id="cp-email" placeholder="Email Address (Optional)" style="width:100%; padding:11px 14px; border-radius:8px; border:1px solid #333; background:#222; color:#fff; font-size:0.9rem; outline:none; box-sizing:border-box;" />
+        </div>
+        
+        <div id="cp-error" style="color:#ff6b6b; font-size:0.85rem; margin-bottom:10px; display:none; padding:8px 12px; background:rgba(255,107,107,0.1); border-radius:6px;"></div>
+        
+        <button onclick="cpSubmit()" id="cp-submit" style="width:100%; padding:13px; background:#e0a730; color:#000; border:none; border-radius:8px; font-size:1rem; font-weight:700; cursor:pointer; transition:background 0.3s; letter-spacing:0.3px;">
+          Get Free Counseling 🎓
+        </button>
+
+        <p style="text-align:center; font-size:0.75rem; color:#777; margin-top:10px; margin-bottom:0;">
+          🔒 100% Privacy Guaranteed. No Spam.
+        </p>
+      </div>
+      
+      <div id="counseling-success" style="display:none; text-align:center; padding:25px 0;">
+        <div style="font-size:3.2rem; margin-bottom:10px;">✅</div>
+        <h4 style="color:#e0a730; font-size:1.3rem; margin:0 0 8px 0;">Thank You!</h4>
+        <p style="color:#ccc; font-size:0.95rem; line-height:1.5;">
+          Our academic counselor will contact you shortly regarding <strong>Python Programming Course</strong> batches.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/counseling-popup.js" defer></script>
+
 </body>
 </html>
