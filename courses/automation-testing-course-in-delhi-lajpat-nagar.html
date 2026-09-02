@@ -219,49 +219,311 @@
       transform: translateY(-2px);
       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     }
+    /* ===== MODERN CONTENT-FIRST ANIMATED HERO (IMAGE-FREE) ===== */
+    .course-hero-section {
+      position: relative;
+      padding: 46px 0 50px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% -10%, rgba(224, 167, 48, 0.16) 0%, #161b26 55%, #0d1117 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      color: #fff;
+    }
+    body.light-mode .course-hero-section {
+      background: radial-gradient(circle at 50% -15%, rgba(224, 167, 48, 0.18) 0%, #fdfdfd 55%, #f4f6f8 100%);
+      border-bottom: 1px solid #e2e8f0;
+      color: #1a202c;
+    }
+
+    /* Ambient animated CSS glow shape (Zero external assets) */
+    .hero-ambient-glow {
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 760px;
+      height: 380px;
+      background: radial-gradient(ellipse at center, rgba(224, 167, 48, 0.2) 0%, rgba(100, 200, 255, 0.08) 45%, transparent 70%);
+      filter: blur(60px);
+      pointer-events: none;
+      z-index: 1;
+      animation: floatGlow 8s ease-in-out infinite alternate;
+    }
+    @keyframes floatGlow {
+      0% { transform: translateX(-50%) translateY(0) scale(1); opacity: 0.65; }
+      100% { transform: translateX(-48%) translateY(22px) scale(1.06); opacity: 0.95; }
+    }
+
+    .hero-content-wrap {
+      position: relative;
+      z-index: 2;
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
     .badge-location-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
       background: rgba(224, 167, 48, 0.15);
-      color: #b7791f;
+      border: 1px solid rgba(224, 167, 48, 0.4);
+      color: #e0a730;
       font-weight: 700;
-      font-size: 0.85rem;
-      padding: 4px 12px;
-      border-radius: 20px;
-      margin-bottom: 12px;
+      font-size: 0.88rem;
+      padding: 6px 16px;
+      border-radius: 30px;
     }
-    body:not(.light-mode) .badge-location-pill {
-      color: #ecc94b;
+    body.light-mode .badge-location-pill {
+      background: rgba(224, 167, 48, 0.12);
+      border-color: rgba(224, 167, 48, 0.45);
+      color: #975a16;
+    }
+    .pulse-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #48bb78;
+      box-shadow: 0 0 0 0 rgba(72, 187, 120, 0.7);
+      animation: pulseDot 2s infinite;
+    }
+    @keyframes pulseDot {
+      0% { box-shadow: 0 0 0 0 rgba(72, 187, 120, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(72, 187, 120, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(72, 187, 120, 0); }
     }
 
-    /* ===== COMPREHENSIVE RESPONSIVENESS (MOBILE, TABLET, DESKTOP) ===== */
-    @media (max-width: 768px) {
-      .hero-split-grid {
-        grid-template-columns: 1fr !important;
-        gap: 25px !important;
-        text-align: center;
+    .badge-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e0;
+    }
+    body.light-mode .badge-tag {
+      background: #edf2f7;
+      border-color: #e2e8f0;
+      color: #4a5568;
+    }
+
+    .hero-title {
+      font-family: inherit;
+      font-size: clamp(2rem, 3.8vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px 0;
+      color: #fff;
+    }
+    body.light-mode .hero-title {
+      color: #1a202c;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 1.3vw, 1.16rem);
+      line-height: 1.65;
+      color: #cbd5e0;
+      max-width: 860px;
+      margin: 0 auto 24px auto;
+    }
+    body.light-mode .hero-subtitle {
+      color: #4a5568;
+    }
+
+    /* Location & Commute Card inside Hero */
+    .hero-location-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 16px 22px;
+      max-width: 840px;
+      margin: 0 auto 28px auto;
+      text-align: left;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 18px;
+    }
+    body.light-mode .hero-location-card {
+      background: #ffffff;
+      border-color: #e2e8f0;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+    .hero-location-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+    .hero-location-item i {
+      color: #e0a730;
+      font-size: 1.15rem;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+    .hero-location-item strong {
+      display: block;
+      color: #fff;
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+    body.light-mode .hero-location-item strong {
+      color: #1a202c;
+    }
+    .hero-location-item span {
+      color: #a0aec0;
+      font-size: 0.88rem;
+    }
+    body.light-mode .hero-location-item span {
+      color: #718096;
+    }
+
+    /* Actions Row */
+    .hero-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .btn-hero-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #e0a730 0%, #d49520 100%);
+      color: #000 !important;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 28px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(224, 167, 48, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-hero-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(224, 167, 48, 0.5);
+    }
+    .btn-hero-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: #e0a730 !important;
+      border: 1.5px solid #e0a730;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 13px 26px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .btn-hero-outline:hover {
+      background: rgba(224, 167, 48, 0.1);
+      transform: translateY(-2px);
+    }
+    .btn-hero-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: #a0aec0 !important;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 13px 18px;
+      border-radius: 8px;
+      transition: color 0.2s ease;
+    }
+    .btn-hero-ghost:hover {
+      color: #e0a730 !important;
+    }
+    body.light-mode .btn-hero-ghost {
+      color: #718096 !important;
+    }
+    body.light-mode .btn-hero-ghost:hover {
+      color: #b7791f !important;
+    }
+
+    /* Trust Pill Strip */
+    .hero-trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: #a0aec0;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    body.light-mode .hero-trust-strip {
+      color: #718096;
+      border-top-color: #edf2f7;
+    }
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .trust-pill i {
+      color: #48bb78;
+    }
+
+    /* Accessibility: Respect Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      .hero-ambient-glow,
+      .pulse-dot,
+      .btn-hero-primary,
+      .btn-hero-outline {
+        animation: none !important;
+        transition: none !important;
       }
-      .hero-split-content h1 {
+    }
+
+    /* ===== RESPONSIVENESS (MOBILE, TABLET, DESKTOP) ===== */
+    @media (max-width: 768px) {
+      .course-hero-section {
+        padding: 32px 0 34px;
+      }
+      .hero-title {
         font-size: 1.75rem !important;
         line-height: 1.25 !important;
       }
-      .hero-split-actions {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        width: 100%;
+      .hero-location-card {
+        grid-template-columns: 1fr !important;
+        padding: 14px 16px !important;
+        gap: 12px !important;
+        text-align: left;
       }
-      .hero-split-actions button,
-      .hero-split-actions a {
+      .hero-actions-row {
+        flex-direction: column !important;
         width: 100% !important;
-        text-align: center;
-        justify-content: center;
+        gap: 10px !important;
       }
-      .hero-split-image img {
-        max-width: 280px;
-        margin: 0 auto;
-        display: block;
+      .hero-actions-row button,
+      .hero-actions-row a {
+        width: 100% !important;
+        justify-content: center !important;
+      }
+      .hero-trust-strip {
+        gap: 10px !important;
+        flex-direction: column !important;
+        align-items: center !important;
       }
       .highlights-grid {
         grid-template-columns: 1fr !important;
@@ -282,10 +544,6 @@
       }
     }
     @media (min-width: 769px) and (max-width: 1024px) {
-      .hero-split-grid {
-        grid-template-columns: 1.2fr 0.8fr !important;
-        gap: 20px !important;
-      }
       .highlights-grid {
         grid-template-columns: repeat(2, 1fr) !important;
       }
@@ -306,35 +564,60 @@
       </nav>
     </div>
 
-    <!-- ===== HERO SECTION ===== -->
-    <header class="hero-split-section">
-      <div class="container">
-        <div class="hero-split-grid">
-          <div class="hero-split-content">
-            <div class="badge-wrapper">
-              <span class="badge-location-pill">📍 Serving Lajpat Nagar, Delhi</span>
-              <span class="course-badge">Job-Oriented Training</span>
+    <!-- ===== CONTENT-FIRST ANIMATED HERO SECTION (IMAGE-FREE) ===== -->
+    <header class="course-hero-section">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content-wrap">
+          
+          <div class="hero-eyebrow-row">
+            <span class="badge-location-pill">
+              <i class="pulse-dot"></i> Serving Lajpat Nagar, Delhi
+            </span>
+            <span class="badge-tag"><i class="fas fa-certificate"></i> ISO 9001:2015 Recognized</span>
+            <span class="badge-tag"><i class="fas fa-briefcase"></i> 100% Placement Support</span>
+          </div>
+
+          <h1 class="hero-title">Best Software Automation Testing Course in Lajpat Nagar, Delhi</h1>
+
+          <p class="hero-subtitle">Advance your professional career with the Best Software Automation Testing Course at SSSAM Academy. Specially tailored for students and working professionals from Lajpat Nagar (Delhi), featuring hands-on live projects, industry-standard toolchains, and 100% placement support.</p>
+
+          <div class="hero-location-card">
+            <div class="hero-location-item">
+              <i class="fas fa-school"></i>
+              <div>
+                <strong>SSSAM Academy Gurugram Center</strong>
+                <span>M24 Ground Floor, Old DLF Colony, Sector 14</span>
+              </div>
             </div>
-            <h1>Best Software Automation Testing Course in Lajpat Nagar, Delhi</h1>
-            <p class="hero-subtitle">Advance your professional career with the Best Software Automation Testing Course at SSSAM Academy. Specially tailored for students and working professionals from Lajpat Nagar (Delhi), featuring hands-on live projects, industry-standard toolchains, and 100% placement support.</p>
-            
-            <p class="hero-address">
-              🏢 <strong>SSSAM Academy Center:</strong> M24 Ground floor, Old DLF, Sector 14, Gurugram (Classroom &amp; Live Interactive Online for Lajpat Nagar)
-              <br><span style="font-size:0.88rem; color: #a0aec0; margin-top: 6px; display: inline-block;">🚆 <strong>Commute &amp; Transit:</strong> Accessible in 25-50 minutes via Lajpat Nagar Interchange (Violet/Pink) directly connecting to the Yellow Line (Guru Dronacharya / MG Road) or via NH-48 Expressway.</span>
-            </p>
-            
-            <div class="hero-split-actions">
-              <button type="button" class="btn btn-primary" onclick="openCounselingPopup()">
-                <i class="fas fa-calendar-check"></i> Book Free Demo Class
-              </button>
-              <button type="button" class="btn btn-outline" onclick="openCounselingPopup()">
-                <i class="fas fa-phone-alt"></i> Talk to Counselor
-              </button>
+            <div class="hero-location-item">
+              <i class="fas fa-subway"></i>
+              <div>
+                <strong>Commute &amp; Batch Access for Lajpat Nagar</strong>
+                <span>Accessible in 25-50 minutes via Lajpat Nagar Interchange (Violet/Pink) directly connecting to the Yellow Line (Guru Dronacharya / MG Road) or via NH-48 Expressway.</span>
+              </div>
             </div>
           </div>
-          <div class="hero-split-image">
-            <img src="../assets/courses/software-testing.webp" alt="Best Software Automation Testing Course in Lajpat Nagar, Delhi - SSSAM Academy" onerror="this.src='../assets/courses/python-fullstack.webp'">
+
+          <div class="hero-actions-row">
+            <button type="button" class="btn btn-hero-primary" onclick="openCounselingPopup()">
+              <i class="fas fa-calendar-check"></i> Book Free Demo Class
+            </button>
+            <button type="button" class="btn btn-hero-outline" onclick="openCounselingPopup()">
+              <i class="fas fa-phone-alt"></i> Talk to Counselor
+            </button>
+            <a href="#syllabus" class="btn btn-hero-ghost">
+              <i class="fas fa-book-open"></i> Explore Syllabus &darr;
+            </a>
           </div>
+
+          <div class="hero-trust-strip">
+            <span class="trust-pill"><i class="fas fa-check-circle"></i> Industry Veteran Mentors</span>
+            <span class="trust-pill"><i class="fas fa-check-circle"></i> Live Real-Time Projects</span>
+            <span class="trust-pill"><i class="fas fa-check-circle"></i> Weekday &amp; Weekend Batches</span>
+            <span class="trust-pill"><i class="fas fa-check-circle"></i> Classroom Labs + Live Online</span>
+          </div>
+
         </div>
       </div>
     </header>
@@ -376,7 +659,7 @@
     </section>
 
     <!-- SYLLABUS SECTION -->
-    <section class="course-syllabus-section" style="padding: 50px 0; background: rgba(0,0,0,0.02);">
+    <section id="syllabus" class="course-syllabus-section" style="padding: 50px 0; background: rgba(0,0,0,0.02);">
       <div class="container">
         <header style="text-align: center; margin-bottom: 35px;">
           <h2>Best Software Automation Testing Course Detailed Curriculum &amp; Modules</h2>
