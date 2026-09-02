@@ -234,10 +234,14 @@
     }, 2500);
   };
 
+  // Auto popup counseling modal after 5 seconds on all pages (single clean trigger)
   setTimeout(function() {
     try {
-      window.openCounselingPopup();
+      const popup = document.getElementById("counseling-popup");
+      if (popup && popup.style.display !== "flex") {
+        window.openCounselingPopup();
+      }
     } catch(e) {}
-  }, 7000);
+  }, 5000);
 
 })();
