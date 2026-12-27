@@ -934,7 +934,7 @@
           <p>Name &amp; email will be used for schedule updates and certificate.</p>
         </div>
 
-        <form id="seminar-register-form" novalidate>
+        <form id="seminar-register-form" autocomplete="off" novalidate>
           <!-- Honeypot field for bot protection -->
           <div class="sr-honeypot" aria-hidden="true">
             <label for="sr_website">Website</label>
@@ -944,32 +944,32 @@
           <div class="sr-grid">
             <div class="sr-field">
               <label for="sr_fullName">Full Name *</label>
-              <input type="text" id="sr_fullName" name="fullName" required maxlength="120" autocomplete="name" placeholder="As on certificate">
+              <input type="text" id="sr_fullName" name="fullName" required maxlength="120" autocomplete="off" placeholder="As on certificate">
             </div>
 
             <div class="sr-field">
               <label for="sr_mobile">Mobile / WhatsApp *</label>
-              <input type="tel" id="sr_mobile" name="mobile" required maxlength="10" inputmode="numeric" autocomplete="tel" placeholder="10-digit number">
+              <input type="tel" id="sr_mobile" name="mobile" required maxlength="10" inputmode="numeric" autocomplete="off" placeholder="10-digit number">
             </div>
 
             <div class="sr-field full">
               <label for="sr_email">Email Address *</label>
-              <input type="email" id="sr_email" name="email" required maxlength="160" autocomplete="email" placeholder="you@example.com">
+              <input type="email" id="sr_email" name="email" required maxlength="160" autocomplete="off" placeholder="you@example.com">
             </div>
 
             <div class="sr-field full">
               <label for="sr_college">College / University Name *</label>
-              <input type="text" id="sr_college" name="college" required maxlength="200" placeholder="Enter your college name">
+              <input type="text" id="sr_college" name="college" required maxlength="200" autocomplete="off" placeholder="Enter your college name">
             </div>
 
             <div class="sr-field">
               <label for="sr_cityState">City &amp; State *</label>
-              <input type="text" id="sr_cityState" name="cityState" required maxlength="120" placeholder="e.g. Gurugram, Haryana">
+              <input type="text" id="sr_cityState" name="cityState" required maxlength="120" autocomplete="off" placeholder="e.g. Gurugram, Haryana">
             </div>
 
             <div class="sr-field">
               <label for="sr_courseYear">Course &amp; Year</label>
-              <input type="text" id="sr_courseYear" name="courseYear" maxlength="100" placeholder="e.g. B.Tech CSE, 2nd Yr">
+              <input type="text" id="sr_courseYear" name="courseYear" maxlength="100" autocomplete="off" placeholder="e.g. B.Tech CSE, 2nd Yr">
             </div>
 
             <div class="sr-field">

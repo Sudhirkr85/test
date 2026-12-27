@@ -33,13 +33,13 @@ window.__sharedEnquiryFormActive = true;
 
   function getFormFieldsMarkup(uid) {
     return `
-      <form id="home-demo-form-${uid}" class="home-demo-form" action="#" method="post" novalidate>
+      <form id="home-demo-form-${uid}" class="home-demo-form" action="#" method="post" autocomplete="off" novalidate>
         <div class="home-demo-grid">
           <input
             type="text"
             name="name"
             placeholder="Full Name *"
-            autocomplete="name"
+            autocomplete="off"
             minlength="2"
             required
           />
@@ -51,6 +51,7 @@ window.__sharedEnquiryFormActive = true;
             inputmode="numeric"
             pattern="[0-9]{10}"
             maxlength="10"
+            autocomplete="off"
             required
           />
 
@@ -58,7 +59,7 @@ window.__sharedEnquiryFormActive = true;
             type="email"
             name="email"
             placeholder="Email Address (optional)"
-            autocomplete="email"
+            autocomplete="off"
           />
 
           <div class="enquiry-course-wrap" style="position:relative; grid-column: 1 / -1;">
