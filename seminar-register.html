@@ -1236,6 +1236,38 @@
         document.getElementById("srCloseModalBtn").addEventListener("click", () => modal.remove());
       }
 
+      function showNoticeModal(title, message, focusEl) {
+        const existing = document.getElementById("sr-notice-modal");
+        if (existing) existing.remove();
+
+        const modal = document.createElement("div");
+        modal.id = "sr-notice-modal";
+        modal.style.cssText = "position:fixed;inset:0;background:rgba(15,23,42,0.68);backdrop-filter:blur(4px);z-index:100000;display:flex;align-items:center;justify-content:center;padding:20px;";
+        modal.innerHTML = `
+          <div role="alertdialog" aria-modal="true" style="background:#ffffff;border:1px solid #dbe2ea;border-radius:16px;max-width:360px;width:100%;padding:26px 22px;text-align:center;color:#0f172a;box-shadow:0 24px 60px rgba(0,0,0,0.28);font-family:'Outfit',sans-serif;animation:srFadeUp 0.2s ease both;">
+            <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:50%;background:#fef3c7;border:1px solid #fcd34d;display:flex;align-items:center;justify-content:center;font-size:22px;color:#b45309;">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h3 style="margin:0 0 6px;font-size:1.15rem;font-weight:700;color:#0f172a;">${escapeHtml(title)}</h3>
+            <p style="margin:0 0 18px;font-size:0.9rem;color:#475569;line-height:1.5;">${escapeHtml(message)}</p>
+            <button type="button" id="srNoticeOkBtn" style="width:100%;background:linear-gradient(120deg,#1d3c78 0%,#152b56 100%);color:#ffffff;border:none;border-radius:10px;padding:11px;font-family:inherit;font-size:0.94rem;font-weight:700;cursor:pointer;">
+              OK
+            </button>
+          </div>
+        `;
+        document.body.appendChild(modal);
+
+        function closeNotice() {
+          modal.remove();
+          if (focusEl && typeof focusEl.focus === "function") focusEl.focus();
+        }
+        document.getElementById("srNoticeOkBtn").addEventListener("click", closeNotice);
+        modal.addEventListener("click", (ev) => {
+          if (ev.target === modal) closeNotice();
+        });
+        document.getElementById("srNoticeOkBtn").focus();
+      }
+
       if (!form) return;
 
       form.addEventListener("submit", async function (e) {
@@ -1245,7 +1277,7 @@
         if (hp && hp.value.trim() !== "") return;
 
         if (Date.now() - lastSubmitAt < 10000) {
-          alert("Please wait a few seconds before submitting again.");
+          showNoticeModal("Please Wait", "Please wait a few seconds before submitting again.");
           return;
         }
 
@@ -1259,28 +1291,23 @@
         const mode = document.getElementById("sr_mode").value;
 
         if (!/^[a-zA-Z\s.'-]{2,120}$/.test(fullName)) {
-          alert("Please enter a valid full name (letters and spaces only).");
-          document.getElementById("sr_fullName").focus();
+          showNoticeModal("Invalid Name", "Please enter a valid full name (letters and spaces only).", document.getElementById("sr_fullName"));
           return;
         }
         if (!/^[6-9]\d{9}$/.test(mobile)) {
-          alert("Please enter a valid 10-digit Indian mobile number.");
-          document.getElementById("sr_mobile").focus();
+          showNoticeModal("Invalid Mobile Number", "Please enter a valid 10-digit Indian mobile number.", document.getElementById("sr_mobile"));
           return;
         }
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-          alert("Please enter a valid email address.");
-          document.getElementById("sr_email").focus();
+          showNoticeModal("Invalid Email Address", "Please enter a valid email address (e.g. name@gmail.com).", document.getElementById("sr_email"));
           return;
         }
         if (college.length < 2) {
-          alert("Please enter your college or institution name.");
-          document.getElementById("sr_college").focus();
+          showNoticeModal("College Required", "Please enter your college or institution name.", document.getElementById("sr_college"));
           return;
         }
         if (cityState.length < 2) {
-          alert("Please enter your city and state.");
-          document.getElementById("sr_cityState").focus();
+          showNoticeModal("Location Required", "Please enter your city and state.", document.getElementById("sr_cityState"));
           return;
         }
 
@@ -1313,7 +1340,7 @@
           });
           form.reset();
         } catch (err) {
-          alert(err && err.message ? err.message : "Network error. Please try again in a moment.");
+          showNoticeModal("Submission Failed", err && err.message ? err.message : "Network error. Please try again in a moment.");
         } finally {
           submitBtn.disabled = false;
           submitBtn.innerHTML = originalHtml;
