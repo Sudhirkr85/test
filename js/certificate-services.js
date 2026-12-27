@@ -4,6 +4,13 @@
 document.addEventListener("DOMContentLoaded", () => {
   const BASE_URL = (window.APP_BASE_URL || "https://api.sssamacademy.com").replace(/\/+$/, "");
 
+  const escapeHtml = (value) => String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+
   // Tab switching logic
   const tabs = document.querySelectorAll(".service-tab-btn");
   const panels = document.querySelectorAll(".tab-panel");
@@ -112,18 +119,18 @@ document.addEventListener("DOMContentLoaded", () => {
         verifyResult.innerHTML = `
           <div class="result-title" style="margin-bottom: 20px;">Verification Successful</div>
           <div class="result-grid" style="margin-top: 15px; display: grid; gap: 12px; font-size: 0.95rem; line-height: 1.5;">
-            <div class="verify-row"><span>Student Name:</span> <strong>${data.studentName}</strong></div>
-            <div class="verify-row"><span>Course:</span> <strong>${data.course}</strong></div>
-            <div class="verify-row"><span>Training Type:</span> <strong>${data.certificateType}</strong></div>
-            <div class="verify-row"><span>Certificate Number:</span> <strong>${data.certificateNumber}</strong></div>
-            <div class="verify-row"><span>Start Date:</span> <strong>${startDate}</strong></div>
-            <div class="verify-row"><span>End Date:</span> <strong>${endDate}</strong></div>
-            <div class="verify-row"><span>Duration:</span> <strong>${data.duration}</strong></div>
-            <div class="verify-row"><span>Issue Date:</span> <strong>${data.issueDate}</strong></div>
-            <div class="verify-row"><span>Organization:</span> <strong>${data.organization || "SSSAM Academy"}</strong></div>
+            <div class="verify-row"><span>Student Name:</span> <strong>${escapeHtml(data.studentName)}</strong></div>
+            <div class="verify-row"><span>Course:</span> <strong>${escapeHtml(data.course)}</strong></div>
+            <div class="verify-row"><span>Training Type:</span> <strong>${escapeHtml(data.certificateType)}</strong></div>
+            <div class="verify-row"><span>Certificate Number:</span> <strong>${escapeHtml(data.certificateNumber)}</strong></div>
+            <div class="verify-row"><span>Start Date:</span> <strong>${escapeHtml(startDate)}</strong></div>
+            <div class="verify-row"><span>End Date:</span> <strong>${escapeHtml(endDate)}</strong></div>
+            <div class="verify-row"><span>Duration:</span> <strong>${escapeHtml(data.duration)}</strong></div>
+            <div class="verify-row"><span>Issue Date:</span> <strong>${escapeHtml(data.issueDate)}</strong></div>
+            <div class="verify-row"><span>Organization:</span> <strong>${escapeHtml(data.organization || "SSSAM Academy")}</strong></div>
             <div class="status-row" style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 15px; display: flex; align-items: center; justify-content: space-between;">
               <span style="font-weight: 600;">Verification Status:</span> 
-              <span class="status-badge verified" style="font-size: 0.9rem; padding: 6px 14px; border-radius: 20px;">${statusText}</span>
+              <span class="status-badge verified" style="font-size: 0.9rem; padding: 6px 14px; border-radius: 20px;">${escapeHtml(statusText)}</span>
             </div>
             ${isLegacy ? `
               <div style="margin-top: 12px; font-size: 0.85rem; color: #ffc857; font-style: italic; background: rgba(255,200,87,0.05); padding: 8px 12px; border-radius: 6px; border: 1px solid rgba(255,200,87,0.15);">
@@ -147,7 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
         verifyResult.innerHTML = `
           <div class="result-title" style="color: #ef5350;">Verification Failed</div>
           <div class="result-grid" style="margin-top: 10px;">
-            <div>${err.message}</div>
+            <div>${escapeHtml(err.message)}</div>
           </div>
         `;
         verifyResult.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -224,7 +231,7 @@ document.addEventListener("DOMContentLoaded", () => {
             downloadResult.innerHTML = `
               <div class="result-title" style="color: #ffc857;">Manual Reissue Required</div>
               <div class="result-grid" style="margin-top: 10px;">
-                <p style="color: #bbb; line-height: 1.5;">${jsonData.message}</p>
+                <p style="color: #bbb; line-height: 1.5;">${escapeHtml(jsonData.message)}</p>
                 <div style="margin-top: 15px;">
                   <a href="/contact.html?subject=Legacy%20Certificate%20Reissue&message=Hi,%20I%20would%20like%20to%20request%20a%20digitized%20copy%20for%20my%20legacy%20certificate%20number%20${encodeURIComponent(certNo)}." class="btn-primary" style="display: inline-block;">Contact Academy Support</a>
                 </div>
@@ -238,9 +245,9 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
           }
 
-          if (jsonData.pdfUrl) {
+          if (jsonData.pdfUrl && /^https?:\/\//i.test(jsonData.pdfUrl)) {
             // Open or download the url
-            window.open(jsonData.pdfUrl, "_blank");
+            window.open(jsonData.pdfUrl, "_blank", "noopener,noreferrer");
             downloadResult.hidden = false;
             downloadResult.innerHTML = `
               <div class="result-title">Download Completed</div>
@@ -285,7 +292,7 @@ document.addEventListener("DOMContentLoaded", () => {
         downloadResult.innerHTML = `
           <div class="result-title" style="color: #ef5350;">Download Failed</div>
           <div class="result-grid" style="margin-top: 10px;">
-            <div>${err.message}</div>
+            <div>${escapeHtml(err.message)}</div>
           </div>
         `;
         showToast("Error", err.message, true);

@@ -477,6 +477,158 @@
       </div>
     </section>
 
+    <!-- Free All-India Seminar Banner (Responsive, animated scan border, high-contrast) -->
+    <style>
+      @keyframes sssamBannerScan {
+        0%   { background-position: 0% 50%; }
+        100% { background-position: 200% 50%; }
+      }
+      @keyframes sssamBannerPulse {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50%      { transform: scale(1.45); opacity: 0.5; }
+      }
+      .sssam-sem-banner {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(120deg, #0f254f 0%, #1d3c78 58%, #162d59 100%) !important;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 16px;
+        padding: 26px 28px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        box-shadow: 0 14px 36px rgba(15, 37, 79, 0.22);
+      }
+      .sssam-sem-banner::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3.5px;
+        background: linear-gradient(90deg, #1d3c78 0%, #f5c842 50%, #1d3c78 100%);
+        background-size: 200% 100%;
+        animation: sssamBannerScan 3.5s linear infinite;
+      }
+      .sssam-sem-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.74rem;
+        font-weight: 800;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #86efac !important;
+        margin-bottom: 8px;
+      }
+      .sssam-sem-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #22c55e;
+        box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+        animation: sssamBannerPulse 1.8s ease-in-out infinite;
+      }
+      .sssam-sem-banner h2.sssam-sem-title,
+      body.light-mode .sssam-sem-banner h2.sssam-sem-title,
+      body .sssam-sem-banner h2.sssam-sem-title {
+        margin: 0 !important;
+        color: #ffffff !important;
+        font-size: clamp(1.2rem, 2.5vw, 1.55rem) !important;
+        font-weight: 800 !important;
+        line-height: 1.25 !important;
+        text-align: left !important;
+      }
+      .sssam-sem-banner h2.sssam-sem-title span,
+      body.light-mode .sssam-sem-banner h2.sssam-sem-title span {
+        color: #f5c842 !important;
+      }
+      .sssam-sem-sub {
+        margin: 6px 0 0 !important;
+        color: #dbeafe !important;
+        font-size: 0.94rem !important;
+        line-height: 1.5 !important;
+        text-align: left !important;
+      }
+      .sssam-sem-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .sssam-sem-btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 20px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #e0a730 0%, #f5c842 100%);
+        color: #0f172a !important;
+        font-weight: 800;
+        font-size: 0.92rem;
+        text-decoration: none;
+        white-space: nowrap;
+        box-shadow: 0 6px 18px rgba(224, 167, 48, 0.28);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .sssam-sem-btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(224, 167, 48, 0.36);
+      }
+      .sssam-sem-btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 18px;
+        border-radius: 10px;
+        border: 1.5px solid rgba(255, 255, 255, 0.35);
+        background: rgba(255, 255, 255, 0.08);
+        color: #ffffff !important;
+        font-weight: 700;
+        font-size: 0.9rem;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: background 0.2s ease, border-color 0.2s ease;
+      }
+      .sssam-sem-btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.16);
+        border-color: rgba(255, 255, 255, 0.55);
+      }
+      @media (max-width: 640px) {
+        .sssam-sem-banner {
+          padding: 22px 18px;
+        }
+        .sssam-sem-actions {
+          width: 100%;
+        }
+        .sssam-sem-btn-primary,
+        .sssam-sem-btn-secondary {
+          flex: 1;
+          min-width: 130px;
+        }
+      }
+    </style>
+    <section aria-label="Free All-India Seminar Announcement" style="padding: 0 16px; margin: 28px auto 12px; max-width: 1180px;">
+      <div class="sssam-sem-banner">
+        <div style="min-width: 220px; flex: 1;">
+          <div class="sssam-sem-eyebrow">
+            <span class="sssam-sem-dot" aria-hidden="true"></span>
+            Free All-India Technical Seminar
+          </div>
+          <h2 class="sssam-sem-title" style="color: #ffffff !important;"><span style="color: #f5c842 !important;">Ethical Hacking with AI</span> &amp; Emerging Tech Seminars</h2>
+          <p class="sssam-sem-sub">Open for students &amp; colleges across India. Free registration — schedule shared via email.</p>
+        </div>
+        <div class="sssam-sem-actions">
+          <a href="seminar-register.html" class="sssam-sem-btn-primary">Student Register <i class="fas fa-arrow-right"></i></a>
+          <a href="college-training.html" class="sssam-sem-btn-secondary">For Colleges</a>
+        </div>
+      </div>
+    </section>
+
     <section class="courses-section" id="courses">
       <h2 class="courses-title">Job-Oriented Computer Courses in Gurugram</h2>
 

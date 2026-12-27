@@ -8,6 +8,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const BASE_URL = (window.APP_BASE_URL || "https://api.sssamacademy.com").replace(/\/+$/, "");
 
+  const escapeHtml = (value) => String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+
   let currentStep = 1;
   const totalSteps = 4;
 
@@ -817,14 +824,14 @@ document.addEventListener("DOMContentLoaded", () => {
           <div class="success-id-box">
             <span class="success-id-label">Your Application ID:</span>
             <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px;">
-              <strong id="applicationIdVal" class="success-id-val">${data.applicationId}</strong>
+              <strong id="applicationIdVal" class="success-id-val">${escapeHtml(data.applicationId)}</strong>
               <button type="button" id="copyAppIdBtn" class="copy-btn" title="Copy Application ID" style="background: none; border: none; cursor: pointer; color: #e0a730; padding: 4px; display: flex; align-items: center;">
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
               </button>
             </div>
           </div>
           <p class="success-note">Please copy and save this ID to track your status later.</p>
-          <a href="/check-status.html?appId=${data.applicationId}" class="btn-primary" style="display: inline-block;">Check Status</a>
+          <a href="/check-status.html?appId=${encodeURIComponent(data.applicationId || "")}" class="btn-primary" style="display: inline-block;">Check Status</a>
         </div>
       `;
 
