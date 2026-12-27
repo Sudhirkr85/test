@@ -1,4 +1,86 @@
 const staticBlogs = {
+  "autocad-trainer-hiring-sssam-2026": {
+    "title": "AutoCAD Trainer (2D & 3D) — Permanent Faculty Opening (Gurugram)",
+    "type": "Hiring",
+    "author": "SSSAM Academy",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "summary": "SSSAM Academy is hiring a permanent AutoCAD Trainer (2D & 3D Drafting, Civil/Mechanical/Architecture) for our Sector 14, Gurugram center.",
+    "imageUrl": "/assets/courses/autocad.webp",
+    "hiringDetails": {
+      "company": "SSSAM Academy",
+      "role": "AutoCAD Trainer (Permanent / Full-Time)",
+      "location": "Gurugram, Sector 14",
+      "applyLink": "/contact.html"
+    },
+    "content": `
+      <p>SSSAM Academy is hiring a dedicated, experienced <strong>AutoCAD Trainer</strong> (Permanent / Full-Time) to lead practical CAD batches at our Sector 14, Gurugram campus. If you have strong hands-on drafting experience and enjoy mentoring students, we would love to meet you.</p>
+
+      <h2>Job Overview &amp; Responsibilities:</h2>
+      <ul>
+        <li>Deliver practical classroom and lab training in AutoCAD 2D Drafting, 3D Modeling, Layouts, Plotting, and Blueprint Reading.</li>
+        <li>Guide Civil, Mechanical, Electrical, and Architecture students on live industry drawings and portfolio projects.</li>
+        <li>Support learners with doubts, assessments, and interview preparation.</li>
+        <li>Collaborate with the academic team to keep CAD exercises aligned with industry standards.</li>
+      </ul>
+
+      <h2>Key Requirements:</h2>
+      <ul>
+        <li>Proven hands-on experience in AutoCAD (2D &amp; 3D). Knowledge of Revit or SolidWorks is a plus.</li>
+        <li>Degree or Diploma in Civil, Mechanical, Architecture, or equivalent practical experience.</li>
+        <li>Clear communication skills in Hindi and English.</li>
+        <li>Prior teaching or corporate training experience is preferred.</li>
+      </ul>
+
+      <h2>Employment Type &amp; Benefits:</h2>
+      <ul>
+        <li><strong>Position Type:</strong> Permanent (Full-Time)</li>
+        <li><strong>Location:</strong> Old DLF Colony, Sector 14, Gurugram, Haryana</li>
+        <li>Competitive salary package with growth opportunities and supportive faculty environment.</li>
+      </ul>
+    `
+  },
+  "sap-trainer-hiring-sssam-2026": {
+    "title": "SAP Trainer (SAP FICO / ERP) — Permanent Faculty Opening (Gurugram)",
+    "type": "Hiring",
+    "author": "SSSAM Academy",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "summary": "SSSAM Academy is hiring a permanent SAP Trainer (SAP FICO / MM / SD / S/4HANA) to train students and working professionals in Gurugram.",
+    "imageUrl": "/assets/courses/sap-fico.webp",
+    "hiringDetails": {
+      "company": "SSSAM Academy",
+      "role": "SAP Trainer (Permanent / Full-Time)",
+      "location": "Gurugram, Sector 14",
+      "applyLink": "/contact.html"
+    },
+    "content": `
+      <p>SSSAM Academy is seeking a skilled and passionate <strong>SAP Trainer</strong> (Permanent / Full-Time) to deliver practical SAP ERP training at our Gurugram center. This is a permanent role for professionals who want to shape finance, commerce, and corporate IT careers.</p>
+
+      <h2>Job Overview &amp; Responsibilities:</h2>
+      <ul>
+        <li>Deliver hands-on training in SAP FICO (and/or MM, SD, S/4HANA) with real-time business scenarios.</li>
+        <li>Guide students through configuration, end-user workflows, case studies, and certification preparation.</li>
+        <li>Mentor commerce graduates and working professionals for SAP interviews and placements.</li>
+        <li>Maintain updated training materials, assignments, and practical lab exercises.</li>
+      </ul>
+
+      <h2>Key Requirements:</h2>
+      <ul>
+        <li>Practical industry or training experience in SAP FICO / ERP modules (S/4HANA exposure is a strong advantage).</li>
+        <li>Good understanding of accounting, financial processes, and enterprise workflows.</li>
+        <li>Strong presentation and communication skills in Hindi and English.</li>
+        <li>Ability to teach both freshers and working professionals patiently and practically.</li>
+      </ul>
+
+      <h2>Employment Type &amp; Benefits:</h2>
+      <ul>
+        <li><strong>Position Type:</strong> Permanent (Full-Time)</li>
+        <li><strong>Location:</strong> Old DLF Colony, Sector 14, Gurugram, Haryana</li>
+        <li>Competitive compensation, stable permanent role, and collaborative work culture.</li>
+      </ul>
+    `
+  },
   "full-stack-web-development-roadmap-2026": {
     "title": "Full Stack Web Development Roadmap 2026 — React, Node.js & MongoDB",
     "type": "Blog",
