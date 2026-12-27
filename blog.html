@@ -687,6 +687,33 @@
 
         try {
           // Add nocache query parameter to bypass 304 caching during local tests
+      const PERMANENT_STATIC_JOBS = [
+        {
+          slug: "autocad-trainer-hiring-sssam-2026",
+          customUrl: "/blog-detail.html?slug=autocad-trainer-hiring-sssam-2026",
+          title: "AutoCAD Trainer (2D & 3D) — Permanent Faculty Opening (Gurugram)",
+          type: "Hiring",
+          author: "SSSAM Academy",
+          createdAt: "2026-12-27T00:00:00.000Z",
+          summary: "SSSAM Academy is hiring a permanent AutoCAD Trainer (2D & 3D Drafting, Civil/Mechanical/Architecture) for our Sector 14, Gurugram center.",
+          imageUrl: "/assets/courses/autocad.webp",
+          tags: ["autocad", "permanent", "gurugram"],
+          hiringDetails: { company: "SSSAM Academy", location: "Gurugram, Sector 14" }
+        },
+        {
+          slug: "sap-trainer-hiring-sssam-2026",
+          customUrl: "/blog-detail.html?slug=sap-trainer-hiring-sssam-2026",
+          title: "SAP Trainer (SAP FICO / ERP) — Permanent Faculty Opening (Gurugram)",
+          type: "Hiring",
+          author: "SSSAM Academy",
+          createdAt: "2026-12-27T00:00:00.000Z",
+          summary: "SSSAM Academy is hiring a permanent SAP Trainer (SAP FICO / MM / SD / S/4HANA) to train students and working professionals in Gurugram.",
+          imageUrl: "/assets/courses/sap-fico.webp",
+          tags: ["sap-fico", "permanent", "gurugram"],
+          hiringDetails: { company: "SSSAM Academy", location: "Gurugram, Sector 14" }
+        }
+      ];
+
           const res = await fetch(`${BASE_URL}/api/blogs?nocache=${Date.now()}`);
           if (!res.ok) throw new Error("API error");
 
@@ -695,10 +722,11 @@
           // API might return { data: [...] } or direct list [...]
           const rawPosts = Array.isArray(data) ? data : (data.data || []);
 
-          // Sort: newest first (createdAt descending)
-          allPosts = rawPosts.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+          // Sort API posts: newest first, and always keep permanent static jobs at the top
+          const sortedApiPosts = rawPosts.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+          allPosts = [...PERMANENT_STATIC_JOBS, ...sortedApiPosts];
 
-          renderPosts(allPosts);
+          renderPosts(allPosts, "all");
 
           // Inject JSON-LD for individual posts dynamically
           injectPostsStructuredData(allPosts);
@@ -730,7 +758,7 @@
         }).join("");
       }
 
-      function renderPosts(posts) {
+      function renderPosts(posts, currentFilter = "all") {
         const grid = document.getElementById("blogsGrid");
 
         if (!posts || posts.length === 0) {
@@ -810,15 +838,15 @@
                 <h2 class="blog-card-title" itemprop="${item.type === 'Hiring' ? 'title' : 'headline'}">${formattedTitle}</h2>
                 ${tagsHtml ? `<div class="blog-card-tags">${tagsHtml}</div>` : ''}
                 <p class="blog-card-desc" itemprop="description">${item.summary}</p>
-                <a href="/blog/${item.slug}.html" class="blog-card-btn" itemprop="url">
+                <a href="${item.customUrl || `/blog/${item.slug}.html`}" class="blog-card-btn" itemprop="url">
                   ${btnText} <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
               </div>
             </article>`;
         }).join("");
 
-        // Append static fallback cards at the bottom of dynamic database posts
-        grid.innerHTML = dynamicHTML + staticFallbackHTML;
+        // Show static fallback cards only on "All Posts" view (keeps Hiring/Blog filters clean)
+        grid.innerHTML = currentFilter === "all" ? (dynamicHTML + staticFallbackHTML) : dynamicHTML;
       }
 
       function injectPostsStructuredData(posts) {
@@ -856,7 +884,7 @@
         // If dynamic posts loaded, filter using array data
         if (allPosts && allPosts.length > 0) {
           const filtered = type === 'all' ? allPosts : allPosts.filter(p => p.type === type);
-          renderPosts(filtered);
+          renderPosts(filtered, type);
           return;
         }
 
