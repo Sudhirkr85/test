@@ -622,6 +622,8 @@
       <div style="margin-bottom:14px;">
         <input type="text" id="cp-name" 
           placeholder="Your Full Name *" 
+          autocomplete="new-password" data-lpignore="true" readonly
+          onfocus="this.removeAttribute('readonly')" ontouchstart="this.removeAttribute('readonly')"
           style="width:100%; padding:12px 14px; border-radius:8px; 
           font-size:0.95rem; outline:none; box-sizing:border-box;
           transition:border-color 0.2s;" 
@@ -632,7 +634,9 @@
         <input type="tel" id="cp-mobile" 
           placeholder="Mobile Number * (10 digits)" 
           maxlength="11" inputmode="numeric"
-          oninput="let v = this.value.replace(/\D/g, '').slice(0,10); this.value = v.length > 5 ? v.slice(0,5) + ' ' + v.slice(5) : v;"
+          autocomplete="new-password" data-lpignore="true" readonly
+          onfocus="this.removeAttribute('readonly')" ontouchstart="this.removeAttribute('readonly')"
+          oninput="let v = this.value.replace(/\D/g, '').replace(/^0+/, '').slice(0,10); this.value = v.length > 5 ? v.slice(0,5) + ' ' + v.slice(5) : v;"
           style="width:100%; padding:12px 14px; border-radius:8px; 
           font-size:0.95rem; outline:none; box-sizing:border-box;
           transition:border-color 0.2s;"
@@ -642,9 +646,9 @@
       <div style="margin-bottom:14px; position:relative;">
         <input type="text" id="cp-course-search" 
           placeholder="Course Interested In * (type to search)" 
-          autocomplete="off"
+          autocomplete="new-password" data-lpignore="true" readonly
           oninput="cpFilterCourses(this.value)"
-          onfocus="cpShowDropdown()"
+          onfocus="this.removeAttribute('readonly'); cpShowDropdown()" ontouchstart="this.removeAttribute('readonly')"
           style="width:100%; padding:12px 14px; border-radius:8px; 
           font-size:0.95rem; outline:none; box-sizing:border-box;
           transition:border-color 0.2s;"
@@ -660,6 +664,8 @@
       <div style="margin-bottom:20px;">
         <input type="email" id="cp-email" 
           placeholder="Email Address (Optional)" 
+          autocomplete="new-password" data-lpignore="true" readonly
+          onfocus="this.removeAttribute('readonly')" ontouchstart="this.removeAttribute('readonly')"
           style="width:100%; padding:12px 14px; border-radius:8px; 
           font-size:0.95rem; outline:none; box-sizing:border-box;
           transition:border-color 0.2s;"

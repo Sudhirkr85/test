@@ -39,7 +39,11 @@ window.__sharedEnquiryFormActive = true;
             type="text"
             name="name"
             placeholder="Full Name *"
-            autocomplete="off"
+            autocomplete="new-password"
+            data-lpignore="true"
+            readonly
+            onfocus="this.removeAttribute('readonly')"
+            ontouchstart="this.removeAttribute('readonly')"
             minlength="2"
             required
           />
@@ -51,7 +55,12 @@ window.__sharedEnquiryFormActive = true;
             inputmode="numeric"
             pattern="[0-9]{10}"
             maxlength="10"
-            autocomplete="off"
+            autocomplete="new-password"
+            data-lpignore="true"
+            readonly
+            onfocus="this.removeAttribute('readonly')"
+            ontouchstart="this.removeAttribute('readonly')"
+            oninput="this.value = this.value.replace(/\D/g, '').replace(/^0+/, '').slice(0, 10)"
             required
           />
 
@@ -59,7 +68,11 @@ window.__sharedEnquiryFormActive = true;
             type="email"
             name="email"
             placeholder="Email Address (optional)"
-            autocomplete="off"
+            autocomplete="new-password"
+            data-lpignore="true"
+            readonly
+            onfocus="this.removeAttribute('readonly')"
+            ontouchstart="this.removeAttribute('readonly')"
           />
 
           <div class="enquiry-course-wrap" style="position:relative; grid-column: 1 / -1;">
@@ -69,7 +82,11 @@ window.__sharedEnquiryFormActive = true;
               name="course"
               class="enquiry-course-input"
               placeholder="Course Interested In * (type to search)"
-              autocomplete="off"
+              autocomplete="new-password"
+              data-lpignore="true"
+              readonly
+              onfocus="this.removeAttribute('readonly')"
+              ontouchstart="this.removeAttribute('readonly')"
               required
             />
             <div id="enquiry-course-dd-${uid}" class="enquiry-course-dd"></div>
@@ -241,7 +258,7 @@ window.__sharedEnquiryFormActive = true;
 
       const formData    = Object.fromEntries(new FormData(form).entries());
       const fullName    = String(formData.name  || "").trim();
-      const phoneNumber = String(formData.phone || "").replace(/\D/g, "");
+      const phoneNumber = String(formData.phone || "").replace(/\D/g, "").replace(/^0+/, "");
       const email       = String(formData.email || "").trim();
       const course      = String(formData.course || "").trim();
 
